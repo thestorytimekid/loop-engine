@@ -1,0 +1,1109 @@
+# Pairwise judge brief
+
+You compare two pieces and choose the stronger one on a single criterion. Who wrote them doesn't matter. Being shown first or second means nothing: judges who favour whichever piece comes first are thrown out.
+
+## Criterion
+Which plan has the stronger long loop (a question a stranger would stop for, with a true payoff they wouldn't guess) and a ledger where every answer raises a higher-stakes question?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each line make sense the moment it lands, heard once? Does the ending land?"
+
+## Context (may be empty)
+These are plans (question ledgers) for a 10-line spoken storytelling reel, not finished pieces. Topic: A lighthouse keeper receives a letter addressed to someone who died 50 years ago. Material: fiction.
+
+
+You are judging 3 separate pairs in this one call. Judge each pair on its own; the names are different in every pair.
+
+# Pair 1
+
+## Piece "Heron"
+```
+{
+  "angle": "the object: tell it through one concrete thing (an object, a number, a document, a place) that carries the whole story, and reveal what it really means last",
+  "long_loop": {
+    "question": "Who would write to a lighthouse keeper fifty years dead, and why?",
+    "payoff": "Davey Pask, the nine-year-old boy Ellis Marr pulled onto the rocks the night he drowned. The pencilled number in every envelope isn't how long Ellis has been dead: it's how many nights of life Ellis bought him, sent to the light each November as a running total.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "Nell Garrow, in her first winter as keeper of Skerrow Light, a rock lighthouse, gets a letter off the supply boat addressed to Ellis Marr, a keeper who drowned there in 1976.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Who would write to a man who's been dead for fifty years, and why?",
+        "w": 2
+      },
+      "held_back": [
+        "what's inside",
+        "who sent it",
+        "how Ellis died",
+        "that this isn't the first one"
+      ]
+    },
+    {
+      "i": 2,
+      "beat": "She opens it. No message, no name: one sheet with a single number in pencil, 18,262.",
+      "closes": [
+        "Q1 (partly: what the letter says)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "What is 18,262 counting?",
+        "w": 2
+      },
+      "held_back": [
+        "sender",
+        "that there are older letters",
+        "what the number really means"
+      ]
+    },
+    {
+      "i": 3,
+      "beat": "In the stores cupboard she finds a biscuit tin holding forty-nine more envelopes to Ellis, one every November, kept by the keepers before her. The oldest says 365, and each one after is a year of days higher.",
+      "closes": [
+        "Q2 (it's a count of days)"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Counting days from when?",
+        "w": 2
+      },
+      "held_back": [
+        "the start date",
+        "sender",
+        "what the days stand for"
+      ]
+    },
+    {
+      "i": 4,
+      "beat": "Counting back from the oldest lands on 14 November 1976: the night Ellis drowned.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "What happened to Ellis that night?",
+        "w": 2
+      },
+      "held_back": [
+        "the rescue",
+        "the boy",
+        "sender"
+      ]
+    },
+    {
+      "i": 5,
+      "beat": "The 1976 logbook: in a gale, a fishing boat hit the rocks below the light. Ellis went down on a rope, got a boy onto the ledge, and the next wave took him.",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "What happened to the boy?",
+        "w": 3
+      },
+      "held_back": [
+        "the boy's name",
+        "whether he lived",
+        "that he's the sender"
+      ]
+    },
+    {
+      "i": 6,
+      "beat": "The boy was Davey Pask, nine years old. The last line in the log that night, in the assistant keeper's hand: \"Boy safe.\"",
+      "closes": [
+        "Q5"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "Is Davey Pask still alive, fifty years on?",
+        "w": 3
+      },
+      "held_back": [
+        "where he is",
+        "that he's the one writing"
+      ]
+    },
+    {
+      "i": 7,
+      "beat": "Nell takes the supply boat ashore and finds Davey, 59, in a harbour cottage whose front window looks straight out at the light.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "Is he the one who's been sending the letters?",
+        "w": 3
+      },
+      "held_back": [
+        "his answer",
+        "what the number means to him"
+      ]
+    },
+    {
+      "i": 8,
+      "beat": "He is, every November since he was ten. Nell says she's sorry he's spent fifty years counting since Ellis died. He shakes his head: that's not what the number is.",
+      "closes": [
+        "Q7",
+        "Q1 (partly: who)"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "If it isn't counting Ellis's death, what is it counting?",
+        "w": 3
+      },
+      "held_back": [
+        "what the number really counts",
+        "why he sends it to a dead man"
+      ]
+    },
+    {
+      "i": 9,
+      "beat": "Every night at bedtime he stands at that window, adds one to the total, and once a year he posts it to Ellis at the light.",
+      "closes": [
+        "Q8 (partly: how he counts it)"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "Why does a dead man need to know the total?",
+        "w": 3
+      },
+      "held_back": [
+        "the real meaning of the number"
+      ]
+    },
+    {
+      "i": 10,
+      "beat": "Because 18,262 isn't how long Ellis has been dead. It's how many nights Ellis bought him, and Davey wants him to have the receipt.",
+      "closes": [
+        "Q8",
+        "Q9",
+        "Q1"
+      ],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}
+```
+
+## Piece "Kestrel"
+```
+{
+  "angle": "the person: tell it through one person at one moment of decision, and what it cost them",
+  "long_loop": {
+    "question": "Why is someone still writing to a lighthouse keeper fifty years after he died?",
+    "payoff": "Because the keeper, Tomas Hale, let the light go out the night a fisherman drowned on his rock, then wrote 'light normal' in the log, and the inquiry blamed the dead fisherman for being drunk. His son wants the truth. The keeper who opens the letter is Hale's granddaughter, Nell; she sends the son her grandfather's own confession, signed with her name, and the town takes down the brass plaque that said Hale never let the light fail. The next letter to 'Keeper Hale' is addressed to her.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "Present day, Skerry Rock lighthouse. The keeper, Nell, gets a letter addressed to Head Keeper Tomas Hale, who died on this rock in December 1976.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Why is someone writing to a man who's been dead fifty years?",
+        "w": 1
+      },
+      "held_back": [
+        "who sent it",
+        "what it asks",
+        "the 1976 wreck",
+        "that Nell's surname is Hale and he was her grandfather",
+        "the plaque"
+      ]
+    },
+    {
+      "i": 2,
+      "beat": "The sender is Callum Reid, 61. His father, Ewan, a fisherman, drowned when his boat hit Skerry Rock on 9 November 1976.",
+      "closes": [
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "What does a drowned fisherman's son want from a dead keeper?",
+        "w": 2
+      },
+      "held_back": [
+        "what he's asking",
+        "the inquiry's verdict",
+        "Nell's link to Hale"
+      ]
+    },
+    {
+      "i": 3,
+      "beat": "He asks one thing: was the light burning that night?",
+      "closes": [
+        "Q2"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Why would it matter, fifty years on, whether the light was lit?",
+        "w": 2
+      },
+      "held_back": [
+        "the inquiry's verdict",
+        "the word 'drunk'",
+        "what the log says"
+      ]
+    },
+    {
+      "i": 4,
+      "beat": "The 1977 inquiry, held after Hale's death, went on his logbook: light lit. So it ruled Ewan was drunk and steered onto a lit rock. The Reids have carried 'drunk' for fifty years.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "Was the light really lit that night?",
+        "w": 2
+      },
+      "held_back": [
+        "what the logbook actually says",
+        "Hale's private notebook",
+        "Nell's surname"
+      ]
+    },
+    {
+      "i": 5,
+      "beat": "Nell takes the 1976 logbook down from the lamp room shelf. 9 November, in Hale's handwriting: 'Light normal all night.'",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "So was Ewan Reid drunk after all?",
+        "w": 2
+      },
+      "held_back": [
+        "the notebook in the wick tin",
+        "that the log is a lie"
+      ]
+    },
+    {
+      "i": 6,
+      "beat": "In the lamp room's old tin of spare wicks, Hale's own pocket notebook, same date: 'Lamp out 23:10 to 01:40. Fell asleep. My fault.' The boat struck at 23:50.",
+      "closes": [
+        "Q5",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "Does anyone else alive know?",
+        "w": 3
+      },
+      "held_back": [
+        "that Nell is his granddaughter",
+        "what telling would cost her"
+      ]
+    },
+    {
+      "i": 7,
+      "beat": "Nobody else. Only Nell. And her surname is Hale too: Tomas was her grandfather, and he's the reason she took this post.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "What would telling the truth cost her?",
+        "w": 3
+      },
+      "held_back": [
+        "the plaque",
+        "what she decides"
+      ]
+    },
+    {
+      "i": 8,
+      "beat": "On the harbour wall there's a brass plaque: 'Tomas Hale kept this light 31 years and never let it fail.' Her mother polishes it every Sunday.",
+      "closes": [
+        "Q7"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "So what does she write back to Callum?",
+        "w": 3
+      },
+      "held_back": [
+        "her choice",
+        "how she signs it"
+      ]
+    },
+    {
+      "i": 9,
+      "beat": "She posts Callum the notebook page itself, not a copy, with one line: 'Your father wasn't drunk. The light was out.' Signed: Nell Hale, Keeper.",
+      "closes": [
+        "Q8"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "What happened to her grandfather's plaque?",
+        "w": 3
+      },
+      "held_back": [
+        "the plaque coming down",
+        "the next letter"
+      ]
+    },
+    {
+      "i": 10,
+      "beat": "By spring the council had unscrewed the plaque; four screw holes are left on the harbour wall. And another letter came, addressed to Keeper Hale. This one meant her.",
+      "closes": [
+        "Q9",
+        "Q1"
+      ],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}
+```
+
+## Steps
+1. Two pieces of evidence about Heron. Each starts with an exact quote of at least 4 words copied from Heron, then says what it does or fails to do.
+2. The same for Kestrel, quoting Kestrel.
+3. Only then the verdict: "Heron", "Kestrel" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+The object for pair 1:
+```json
+{"names": {"Heron": "planner-B", "Kestrel": "planner-A"}, "first": "Heron", "a": "planner-A", "b": "planner-B", "order": "ba", "judge": "opus",
+ "evidence": {"Heron": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}],
+              "Kestrel": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}]},
+ "winner": "Heron|Kestrel|tie", "margin": "slight|clear|decisive"}
+```
+
+# Pair 2
+
+## Piece "Wren"
+```
+{
+  "angle": "the outcome nobody bets on: open with an ending or an event that seems impossible, then walk back to why it happened",
+  "long_loop": {
+    "question": "Why has a lighthouse keeper who drowned in 1974 kept answering his post for fifty years?",
+    "payoff": "Both ends were protecting each other. Every keeper at Skerrin Point wrote back as Tom so the girl he drowned saving would never blame herself, and Iris, who had known the truth since she was twelve, kept writing so the keepers would keep saying his name. The last keeper, Ada, finally answers under her own name, ending the way every reply had: the light's on.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "The impossible event, stated flat: the keeper of Skerrin Point lighthouse drowned in 1974, and he has answered a letter every Christmas since.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Why has a keeper who drowned in 1974 been answering his post for fifty years?",
+        "w": 1
+      },
+      "held_back": [
+        "who writes to him",
+        "who writes back",
+        "how he died",
+        "why anyone would keep it going"
+      ]
+    },
+    {
+      "i": 2,
+      "beat": "December 2024. Ada Quayle, in her first winter as keeper, gets a Christmas card addressed to 'Tom Rennick, Keeper'.",
+      "closes": [
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "Who is still writing to a man fifty years dead?",
+        "w": 1
+      },
+      "held_back": [
+        "the sender's name",
+        "that there are replies",
+        "Tom's death"
+      ]
+    },
+    {
+      "i": 3,
+      "beat": "In the keeper's desk Ada finds a biscuit tin: forty-nine cards in the same hand, one every Christmas since 1975, signed Iris. Pinned to each is a carbon copy of a reply signed 'Tom', and every reply ends 'The light's on.'",
+      "closes": [
+        "Q2",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Who is Iris to a dead lighthouse keeper?",
+        "w": 2
+      },
+      "held_back": [
+        "who Iris is",
+        "how Tom died",
+        "which keepers wrote the replies",
+        "why"
+      ]
+    },
+    {
+      "i": 4,
+      "beat": "The one jump back, and the turn: October 1974, Tom rowed out in a gale to a capsized dinghy, got a seven-year-old girl onto the rocks, and the sea took him. The girl was Iris.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "So why does she write to him as if he's alive?",
+        "w": 2
+      },
+      "held_back": [
+        "the promise to her mother",
+        "who wrote back first"
+      ]
+    },
+    {
+      "i": 5,
+      "beat": "Her mother made the keepers promise never to tell her he died: a seven-year-old would think it was her fault. She was told Tom had been posted to another light.",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "So who wrote back to her the first time?",
+        "w": 2
+      },
+      "held_back": [
+        "the relief keeper's name",
+        "that the job was handed on"
+      ]
+    },
+    {
+      "i": 6,
+      "beat": "Walter Pym, Tom's relief keeper, wrote the first reply as Tom. When he retired he handed the tin over with the keys, and every keeper since has written one letter a year in Tom's name.",
+      "closes": [
+        "Q5",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "How long can the keepers keep that up?",
+        "w": 2
+      },
+      "held_back": [
+        "that the light is being automated",
+        "that Iris knows"
+      ]
+    },
+    {
+      "i": 7,
+      "beat": "Until March. Skerrin Point goes automatic in the spring, and Ada is the last keeper it will ever have, so this reply is the last one.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "Does the last keeper finally tell her the truth?",
+        "w": 3
+      },
+      "held_back": [
+        "what Iris's card says this year"
+      ]
+    },
+    {
+      "i": 8,
+      "beat": "Ada writes Iris the truth, then opens this year's card before posting it. It says: 'I've known since I was twelve.' She had found his name on the drowning memorial at the harbour.",
+      "closes": [
+        "Q7"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "Then why did she keep writing for thirty-eight more years?",
+        "w": 3
+      },
+      "held_back": [
+        "her reason",
+        "what Ada sends back"
+      ]
+    },
+    {
+      "i": 9,
+      "beat": "The card gives the reason: the keepers wrote for her, so she kept writing for them, so that every Christmas somebody at Skerrin Point would still sit down and say Tom's name.",
+      "closes": [
+        "Q8",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "So what does the last keeper write back?",
+        "w": 3
+      },
+      "held_back": [
+        "Ada's reply",
+        "whose name signs it"
+      ]
+    },
+    {
+      "i": 10,
+      "beat": "Ada puts the truth aside and writes the last reply, signed for the first time with a keeper's own name, Ada, and ending like every one before it: 'The light's on.' (It still is; it just won't need a keeper.)",
+      "closes": [
+        "Q9",
+        "Q1"
+      ],
+      "opens": {},
+      "held_back": []
+    }
+  ]
+}
+```
+
+## Piece "Plover"
+```
+{
+  "angle": "the person: tell it through one person at one moment of decision, and what it cost them",
+  "long_loop": {
+    "question": "Why is someone still writing to a lighthouse keeper fifty years after he died?",
+    "payoff": "Because the keeper, Tomas Hale, let the light go out the night a fisherman drowned on his rock, then wrote 'light normal' in the log, and the inquiry blamed the dead fisherman for being drunk. His son wants the truth. The keeper who opens the letter is Hale's granddaughter, Nell; she sends the son her grandfather's own confession, signed with her name, and the town takes down the brass plaque that said Hale never let the light fail. The next letter to 'Keeper Hale' is addressed to her.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "Present day, Skerry Rock lighthouse. The keeper, Nell, gets a letter addressed to Head Keeper Tomas Hale, who died on this rock in December 1976.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Why is someone writing to a man who's been dead fifty years?",
+        "w": 1
+      },
+      "held_back": [
+        "who sent it",
+        "what it asks",
+        "the 1976 wreck",
+        "that Nell's surname is Hale and he was her grandfather",
+        "the plaque"
+      ]
+    },
+    {
+      "i": 2,
+      "beat": "The sender is Callum Reid, 61. His father, Ewan, a fisherman, drowned when his boat hit Skerry Rock on 9 November 1976.",
+      "closes": [
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "What does a drowned fisherman's son want from a dead keeper?",
+        "w": 2
+      },
+      "held_back": [
+        "what he's asking",
+        "the inquiry's verdict",
+        "Nell's link to Hale"
+      ]
+    },
+    {
+      "i": 3,
+      "beat": "He asks one thing: was the light burning that night?",
+      "closes": [
+        "Q2"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Why would it matter, fifty years on, whether the light was lit?",
+        "w": 2
+      },
+      "held_back": [
+        "the inquiry's verdict",
+        "the word 'drunk'",
+        "what the log says"
+      ]
+    },
+    {
+      "i": 4,
+      "beat": "The 1977 inquiry, held after Hale's death, went on his logbook: light lit. So it ruled Ewan was drunk and steered onto a lit rock. The Reids have carried 'drunk' for fifty years.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "Was the light really lit that night?",
+        "w": 2
+      },
+      "held_back": [
+        "what the logbook actually says",
+        "Hale's private notebook",
+        "Nell's surname"
+      ]
+    },
+    {
+      "i": 5,
+      "beat": "Nell takes the 1976 logbook down from the lamp room shelf. 9 November, in Hale's handwriting: 'Light normal all night.'",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "So was Ewan Reid drunk after all?",
+        "w": 2
+      },
+      "held_back": [
+        "the notebook in the wick tin",
+        "that the log is a lie"
+      ]
+    },
+    {
+      "i": 6,
+      "beat": "In the lamp room's old tin of spare wicks, Hale's own pocket notebook, same date: 'Lamp out 23:10 to 01:40. Fell asleep. My fault.' The boat struck at 23:50.",
+      "closes": [
+        "Q5",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "Does anyone else alive know?",
+        "w": 3
+      },
+      "held_back": [
+        "that Nell is his granddaughter",
+        "what telling would cost her"
+      ]
+    },
+    {
+      "i": 7,
+      "beat": "Nobody else. Only Nell. And her surname is Hale too: Tomas was her grandfather, and he's the reason she took this post.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "What would telling the truth cost her?",
+        "w": 3
+      },
+      "held_back": [
+        "the plaque",
+        "what she decides"
+      ]
+    },
+    {
+      "i": 8,
+      "beat": "On the harbour wall there's a brass plaque: 'Tomas Hale kept this light 31 years and never let it fail.' Her mother polishes it every Sunday.",
+      "closes": [
+        "Q7"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "So what does she write back to Callum?",
+        "w": 3
+      },
+      "held_back": [
+        "her choice",
+        "how she signs it"
+      ]
+    },
+    {
+      "i": 9,
+      "beat": "She posts Callum the notebook page itself, not a copy, with one line: 'Your father wasn't drunk. The light was out.' Signed: Nell Hale, Keeper.",
+      "closes": [
+        "Q8"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "What happened to her grandfather's plaque?",
+        "w": 3
+      },
+      "held_back": [
+        "the plaque coming down",
+        "the next letter"
+      ]
+    },
+    {
+      "i": 10,
+      "beat": "By spring the council had unscrewed the plaque; four screw holes are left on the harbour wall. And another letter came, addressed to Keeper Hale. This one meant her.",
+      "closes": [
+        "Q9",
+        "Q1"
+      ],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}
+```
+
+## Steps
+1. Two pieces of evidence about Wren. Each starts with an exact quote of at least 4 words copied from Wren, then says what it does or fails to do.
+2. The same for Plover, quoting Plover.
+3. Only then the verdict: "Wren", "Plover" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+The object for pair 2:
+```json
+{"names": {"Wren": "planner-C", "Plover": "planner-A"}, "first": "Wren", "a": "planner-A", "b": "planner-C", "order": "ba", "judge": "opus",
+ "evidence": {"Wren": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}],
+              "Plover": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}]},
+ "winner": "Wren|Plover|tie", "margin": "slight|clear|decisive"}
+```
+
+# Pair 3
+
+## Piece "Finch"
+```
+{
+  "angle": "the outcome nobody bets on: open with an ending or an event that seems impossible, then walk back to why it happened",
+  "long_loop": {
+    "question": "Why has a lighthouse keeper who drowned in 1974 kept answering his post for fifty years?",
+    "payoff": "Both ends were protecting each other. Every keeper at Skerrin Point wrote back as Tom so the girl he drowned saving would never blame herself, and Iris, who had known the truth since she was twelve, kept writing so the keepers would keep saying his name. The last keeper, Ada, finally answers under her own name, ending the way every reply had: the light's on.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "The impossible event, stated flat: the keeper of Skerrin Point lighthouse drowned in 1974, and he has answered a letter every Christmas since.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Why has a keeper who drowned in 1974 been answering his post for fifty years?",
+        "w": 1
+      },
+      "held_back": [
+        "who writes to him",
+        "who writes back",
+        "how he died",
+        "why anyone would keep it going"
+      ]
+    },
+    {
+      "i": 2,
+      "beat": "December 2024. Ada Quayle, in her first winter as keeper, gets a Christmas card addressed to 'Tom Rennick, Keeper'.",
+      "closes": [
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "Who is still writing to a man fifty years dead?",
+        "w": 1
+      },
+      "held_back": [
+        "the sender's name",
+        "that there are replies",
+        "Tom's death"
+      ]
+    },
+    {
+      "i": 3,
+      "beat": "In the keeper's desk Ada finds a biscuit tin: forty-nine cards in the same hand, one every Christmas since 1975, signed Iris. Pinned to each is a carbon copy of a reply signed 'Tom', and every reply ends 'The light's on.'",
+      "closes": [
+        "Q2",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Who is Iris to a dead lighthouse keeper?",
+        "w": 2
+      },
+      "held_back": [
+        "who Iris is",
+        "how Tom died",
+        "which keepers wrote the replies",
+        "why"
+      ]
+    },
+    {
+      "i": 4,
+      "beat": "The one jump back, and the turn: October 1974, Tom rowed out in a gale to a capsized dinghy, got a seven-year-old girl onto the rocks, and the sea took him. The girl was Iris.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "So why does she write to him as if he's alive?",
+        "w": 2
+      },
+      "held_back": [
+        "the promise to her mother",
+        "who wrote back first"
+      ]
+    },
+    {
+      "i": 5,
+      "beat": "Her mother made the keepers promise never to tell her he died: a seven-year-old would think it was her fault. She was told Tom had been posted to another light.",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "So who wrote back to her the first time?",
+        "w": 2
+      },
+      "held_back": [
+        "the relief keeper's name",
+        "that the job was handed on"
+      ]
+    },
+    {
+      "i": 6,
+      "beat": "Walter Pym, Tom's relief keeper, wrote the first reply as Tom. When he retired he handed the tin over with the keys, and every keeper since has written one letter a year in Tom's name.",
+      "closes": [
+        "Q5",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "How long can the keepers keep that up?",
+        "w": 2
+      },
+      "held_back": [
+        "that the light is being automated",
+        "that Iris knows"
+      ]
+    },
+    {
+      "i": 7,
+      "beat": "Until March. Skerrin Point goes automatic in the spring, and Ada is the last keeper it will ever have, so this reply is the last one.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "Does the last keeper finally tell her the truth?",
+        "w": 3
+      },
+      "held_back": [
+        "what Iris's card says this year"
+      ]
+    },
+    {
+      "i": 8,
+      "beat": "Ada writes Iris the truth, then opens this year's card before posting it. It says: 'I've known since I was twelve.' She had found his name on the drowning memorial at the harbour.",
+      "closes": [
+        "Q7"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "Then why did she keep writing for thirty-eight more years?",
+        "w": 3
+      },
+      "held_back": [
+        "her reason",
+        "what Ada sends back"
+      ]
+    },
+    {
+      "i": 9,
+      "beat": "The card gives the reason: the keepers wrote for her, so she kept writing for them, so that every Christmas somebody at Skerrin Point would still sit down and say Tom's name.",
+      "closes": [
+        "Q8",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "So what does the last keeper write back?",
+        "w": 3
+      },
+      "held_back": [
+        "Ada's reply",
+        "whose name signs it"
+      ]
+    },
+    {
+      "i": 10,
+      "beat": "Ada puts the truth aside and writes the last reply, signed for the first time with a keeper's own name, Ada, and ending like every one before it: 'The light's on.' (It still is; it just won't need a keeper.)",
+      "closes": [
+        "Q9",
+        "Q1"
+      ],
+      "opens": {},
+      "held_back": []
+    }
+  ]
+}
+```
+
+## Piece "Swift"
+```
+{
+  "angle": "the object: tell it through one concrete thing (an object, a number, a document, a place) that carries the whole story, and reveal what it really means last",
+  "long_loop": {
+    "question": "Who would write to a lighthouse keeper fifty years dead, and why?",
+    "payoff": "Davey Pask, the nine-year-old boy Ellis Marr pulled onto the rocks the night he drowned. The pencilled number in every envelope isn't how long Ellis has been dead: it's how many nights of life Ellis bought him, sent to the light each November as a running total.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "Nell Garrow, in her first winter as keeper of Skerrow Light, a rock lighthouse, gets a letter off the supply boat addressed to Ellis Marr, a keeper who drowned there in 1976.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Who would write to a man who's been dead for fifty years, and why?",
+        "w": 2
+      },
+      "held_back": [
+        "what's inside",
+        "who sent it",
+        "how Ellis died",
+        "that this isn't the first one"
+      ]
+    },
+    {
+      "i": 2,
+      "beat": "She opens it. No message, no name: one sheet with a single number in pencil, 18,262.",
+      "closes": [
+        "Q1 (partly: what the letter says)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "What is 18,262 counting?",
+        "w": 2
+      },
+      "held_back": [
+        "sender",
+        "that there are older letters",
+        "what the number really means"
+      ]
+    },
+    {
+      "i": 3,
+      "beat": "In the stores cupboard she finds a biscuit tin holding forty-nine more envelopes to Ellis, one every November, kept by the keepers before her. The oldest says 365, and each one after is a year of days higher.",
+      "closes": [
+        "Q2 (it's a count of days)"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Counting days from when?",
+        "w": 2
+      },
+      "held_back": [
+        "the start date",
+        "sender",
+        "what the days stand for"
+      ]
+    },
+    {
+      "i": 4,
+      "beat": "Counting back from the oldest lands on 14 November 1976: the night Ellis drowned.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "What happened to Ellis that night?",
+        "w": 2
+      },
+      "held_back": [
+        "the rescue",
+        "the boy",
+        "sender"
+      ]
+    },
+    {
+      "i": 5,
+      "beat": "The 1976 logbook: in a gale, a fishing boat hit the rocks below the light. Ellis went down on a rope, got a boy onto the ledge, and the next wave took him.",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "What happened to the boy?",
+        "w": 3
+      },
+      "held_back": [
+        "the boy's name",
+        "whether he lived",
+        "that he's the sender"
+      ]
+    },
+    {
+      "i": 6,
+      "beat": "The boy was Davey Pask, nine years old. The last line in the log that night, in the assistant keeper's hand: \"Boy safe.\"",
+      "closes": [
+        "Q5"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "Is Davey Pask still alive, fifty years on?",
+        "w": 3
+      },
+      "held_back": [
+        "where he is",
+        "that he's the one writing"
+      ]
+    },
+    {
+      "i": 7,
+      "beat": "Nell takes the supply boat ashore and finds Davey, 59, in a harbour cottage whose front window looks straight out at the light.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "Is he the one who's been sending the letters?",
+        "w": 3
+      },
+      "held_back": [
+        "his answer",
+        "what the number means to him"
+      ]
+    },
+    {
+      "i": 8,
+      "beat": "He is, every November since he was ten. Nell says she's sorry he's spent fifty years counting since Ellis died. He shakes his head: that's not what the number is.",
+      "closes": [
+        "Q7",
+        "Q1 (partly: who)"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "If it isn't counting Ellis's death, what is it counting?",
+        "w": 3
+      },
+      "held_back": [
+        "what the number really counts",
+        "why he sends it to a dead man"
+      ]
+    },
+    {
+      "i": 9,
+      "beat": "Every night at bedtime he stands at that window, adds one to the total, and once a year he posts it to Ellis at the light.",
+      "closes": [
+        "Q8 (partly: how he counts it)"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "Why does a dead man need to know the total?",
+        "w": 3
+      },
+      "held_back": [
+        "the real meaning of the number"
+      ]
+    },
+    {
+      "i": 10,
+      "beat": "Because 18,262 isn't how long Ellis has been dead. It's how many nights Ellis bought him, and Davey wants him to have the receipt.",
+      "closes": [
+        "Q8",
+        "Q9",
+        "Q1"
+      ],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}
+```
+
+## Steps
+1. Two pieces of evidence about Finch. Each starts with an exact quote of at least 4 words copied from Finch, then says what it does or fails to do.
+2. The same for Swift, quoting Swift.
+3. Only then the verdict: "Finch", "Swift" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+The object for pair 3:
+```json
+{"names": {"Finch": "planner-C", "Swift": "planner-B"}, "first": "Finch", "a": "planner-B", "b": "planner-C", "order": "ba", "judge": "opus",
+ "evidence": {"Finch": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}],
+              "Swift": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}]},
+ "winner": "Finch|Swift|tie", "margin": "slight|clear|decisive"}
+```
+
+## Output
+Write all 3 objects, one per pair, as a single JSON list (pair 1 first) with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T5/run/spines/verdicts-opus.json`. Then reply only "done".

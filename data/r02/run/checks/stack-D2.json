@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "hard_problems": [],
+  "soft_problems": [
+    "line 4: closes nothing",
+    "line 9: opens nothing"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    0
+  ],
+  "diagram": "( ( )( ( )( )( )( )( )) )",
+  "unexpected_closes": 5,
+  "expected_closes": 2,
+  "vague_opens": 0,
+  "pointed_opens": 1,
+  "lines": 10
+}

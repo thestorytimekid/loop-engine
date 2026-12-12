@@ -1,0 +1,79 @@
+# Enumerator brief
+
+For each question below, list the possible answers a reader might expect, so they can be counted later.
+
+## The piece so far, up to the line that opens each question
+### Q1: What happened to the street stray who orbited Earth?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+
+### Q2: How did they get a ship built in four weeks?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+
+### Q3: What had to go?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+
+### Q4: Who would be sent up on a one-way trip?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+
+### Q5: Would a street dog's toughness against hunger and cold help her in orbit?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+
+### Q7: Was that account true?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+
+### Q8: How did she die within hours?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+
+### Q9: How long did she last in that heat?
+Lines up to and including the line that opens it:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+
+
+## Steps, for each question
+1. Write 4 to 6 distinct, concrete answers a reasonable reader might expect, given only the lines before and including the one that opens the question. Make them genuinely different from each other, not reworded versions of one answer.
+2. Don't include the real answer just because you can guess it from outside knowledge. List what a reader would expect.
+3. "other" is always added automatically as a final option, so don't write it yourself.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/enum.json`, then reply only "done". The JSON must look like this and contain one entry per question above (Q1, Q2, Q3, Q4, Q5, Q7, Q8, Q9):
+```json
+{"questions": [{"id": "Q2", "options": ["…", "…", "…", "…"]}]}
+```

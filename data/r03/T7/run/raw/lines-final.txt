@@ -1,0 +1,10 @@
+1. In 1999 NASA lost a $125 million spacecraft at Mars, and the investigators traced it to one ground file, named "Small Forces".
+2. For nine months it logged every little thruster puff the probe used to hold itself steady, and handed the numbers to the navigators in Pasadena.
+3. Every number in it was right. Every one was read about four and a half times too small.
+4. The file counted in pounds of force. The navigation software counted in newtons, so every push went into the plan at under a quarter of its real size.
+5. It wasn't a handful. The probe had a single solar wing on one side, sunlight kept twisting it, and it puffed far more often than planned: nine months of nudges, each one bigger than the ground believed.
+6. Some navigators did. Their tracking kept disagreeing with the model, and they said so, but only informally. A last optional course correction was discussed, then skipped, and the probe flew on to Mars.
+7. 23 September 1999: the engine fired to brake into orbit, the probe slipped behind Mars 49 seconds early, and it never called home again.
+8. About 57 km up, when the lowest it could survive was about 80. Which left the investigators one question: who wrote pounds?
+9. Lockheed Martin's team in Colorado wrote the file in pounds. The interface document both teams had agreed already demanded metric. The rule existed; nothing ever held the file up against it.
+10. It was in the name all along. Each push was too small to look wrong on any one day, and nine months of them carried a $125 million probe to 57 km above Mars. Small forces.

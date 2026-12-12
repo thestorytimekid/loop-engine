@@ -1,0 +1,53 @@
+# Loop parser brief
+
+You label a finished piece line by line: what each line pays off, and what question it leaves the reader holding. You judge structure only, not taste.
+
+## Definitions
+- **Open:** the line raises a question the reader now wants answered.
+  Example: "We found his car at the airport." opens "Why was his car at the airport?"
+- **Close:** the line answers a question an earlier line raised.
+  Example: "He'd bought a one-way ticket to Vegas." closes "Why the airport?"
+- **Both:** the line closes one question and opens another. This is the goal for most lines.
+- **Neither:** the line restates, explains or decorates without answering or raising anything.
+- **An honest unknown closes too.** In a true story, a line that says plainly nobody knows ("Nobody ever found out which.") pays off the question.
+
+You hear the piece as a listener would: once, at speaking pace. You can't see any plan behind it, only the words.
+
+## Steps
+1. Read the piece below once, all the way through.
+2. Go line by line and keep a ledger of the open questions, labelled Q1, Q2 and so on.
+3. **Closes.** For each line, list the IDs it closes. Rate `close_quality`:
+   - "unexpected" if most readers would not have predicted this answer;
+   - "expected" if they would;
+   - "none" if the line closes nothing.
+   If the line answers a question only in part and leaves it open (common for the long loop), list it under `advances` instead of `closes`.
+4. **Opens.** Write the question the line opens as a literal question ending in "?". If you can't write one, it opens nothing. Rate `specificity`:
+   - "vague" if a reader couldn't name possible answers;
+   - "specific" if they could name 2-4;
+   - "pointed" if it's specific and close to 50/50.
+   Copy into `trigger` the exact words in this line that raise the question (at least 3 words, copied exactly).
+5. **Unasked answers.** Set `answers_unasked: true` if the line answers a question that no earlier line raised out loud. A line like "Some did." or "It wasn't a handful." is only fine if the line before it actually asked who did, or how many. If the question lives only in the writer's head, the listener is lost.
+6. **How it lands.** Rate `lands`, as heard once:
+   - "at once": a listener gets it immediately;
+   - "after a beat": they get it, but have to stop and work it out;
+   - "confusing": on one hearing they wouldn't know what it means or what it's answering. Say why in `lands_why`.
+7. Name the **long loop**: the one question the whole piece is really about (usually opened in line 1 or 2, and paid off last, or left open). Put its ID in `long_loop`.
+8. At the end, list the questions still open.
+
+## The piece
+```
+1. Skerrin Point's lighthouse keeper drowned in 1974. He still answers his Christmas post.
+2. Last December, the new keeper got a card for 'Tom Rennick, Keeper.'
+3. In the desk, a biscuit tin held forty-nine more, all signed Iris.
+4. Clipped to each, a carbon copy of a reply: 'The light's on. Tom.'
+5. He drowned saving a girl of seven from a capsized boat. Iris.
+6. Her mother said he'd moved lighthouses, so she'd never blame herself.
+7. The tin went with the keys. Every keeper since replied as Tom.
+8. Skerrin goes automatic in March. So the new keeper, Ada Quayle, writes the last reply.
+9. She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'
+10. Iris kept writing so each Christmas a keeper would still write Tom's name.
+11. So Ada binned the truth and wrote back: 'The light's on. Ada.'
+```
+
+## Output
+Write exactly one JSON object using the parser schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md` with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T5/run/checks/parser-D2.json`. Then reply only "done".

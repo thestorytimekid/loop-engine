@@ -1,0 +1,41 @@
+[
+ {
+  "comparison": 1,
+  "evidence_A": [
+   "Long loop 'Why did the capsule have to be built in under four weeks?' is an engineering-schedule question that a stranger is unlikely to stop for, and line 2 already half-answers it (Khrushchev wanted another space first, fast), so the anniversary payoff in line 10 is narrower and easier to guess than it should be.",
+   "The ledger peaks too early: line 8 delivers the death (cooked within hours, a cover story exposed in 2002) and line 9 the body circling for 162 days. Then lines 9-10 drop the stakes to 'what was the deadline for?', so the final answer (a calendar date) is weaker than the answers before it. Line 5 also spends the Yazdovsky 'so little time left' moment as a mere partial answer to Q4."
+  ],
+  "evidence_B": [
+   "Long loop 'Why would the doctor sending her into space take her home to play with his kids?' is a human paradox a stranger stops for, and line 10 pays it off with his own words plus a reversal: 'The plan gave her a week. She got hours.' That reframes the afternoon as one of her last kind things, given by the man who chose her.",
+   "Each answer raises the stakes: four weeks (L2) means no way home (L3); a one-way flight raises which dog to send (L4); then how she was meant to die, the poison (L5); then did she get her week, officially yes (L6), really no (L7); then heat (L8). The weakest spots: L2 gives away the anniversary early, L5 states outright that Yazdovsky knew her time was short, which shrinks the final reveal, and L8-L9's 'when was she last outside the capsule' is a softer turn."
+  ],
+  "winner": "B",
+  "margin": "clear"
+ },
+ {
+  "comparison": 2,
+  "evidence_A": [
+   "Long loop 'How did a street dog end up circling the Earth 2,570 times?' is a concrete, near-impossible hook, and the payoff 'She was alive for about four of them' is true and unguessable. It turns the opening number from a feat into a tragedy, and line 10 calls straight back to line 1.",
+   "The ledger escalates in a clean chain: meant to come back? no (L3-L4); why no way home? the anniversary rush (L5); did she get her week? officially yes (L6), really hours (L7); what killed her? heat from the four-week build (L8); then what was orbiting? her body (L9). Each answer sets up a darker question. Weak spots: the early w=1 lines on why strays are low-stakes, and the bridge 'Tough enough to make it home again' in L3 is a little forced."
+  ],
+  "evidence_B": [
+   "Long loop about the doctor taking her home to play with his children is an arresting human paradox, and the 'She got hours' reversal in line 10 lands with emotional force.",
+   "But the payoff is partly predictable (a goodbye visit is the obvious guess), and line 5 ('Yazdovsky knew how much time she had left when he took her home') gives away most of it five lines early. L2 also spends the anniversary deadline as setup, and the L8-L9 question about when she was sealed in is lower-stakes than the death answers before it."
+  ],
+  "winner": "A",
+  "margin": "clear"
+ },
+ {
+  "comparison": 3,
+  "evidence_A": [
+   "The '2,570 times' hook is a question a stranger stops for, and the payoff 'alive for about four of them' is a true twist nobody guesses. It recasts line 1, and line 10 closes on the opening number.",
+   "Stakes rise steadily from L3 to L10: no way home, then the reason (the rush), then the official story, then death within hours, then the cause (heat from the rushed build), then what kept circling (her body), then how many laps she was alive for. The final answer is the heaviest in the piece. The early stray-dog lines (w=1) are the softest stretch."
+  ],
+  "evidence_B": [
+   "Long loop 'Why did it have to be built in under four weeks?' is a production-schedule question with low pull for a stranger, and L2 (Khrushchev wanted a fast space first) and L6 (the rush made it one-way) leak most of the answer before the anniversary reveal in line 10.",
+   "The ledger's stakes fall at the end: the death (L8) and the body orbiting for 162 days (L9) are bigger than the closing answer, a calendar date (7 November), so the last answer is an anticlimax. L5 also spends the strongest human beat (Yazdovsky's 'so little time left') as a minor partial answer."
+  ],
+  "winner": "A",
+  "margin": "decisive"
+ }
+]

@@ -1,0 +1,14 @@
+{"lines": [
+{"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "What became of the stray dog that circled the Earth?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Why would being homeless count as a qualification?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+{"i": 3, "closes": ["Q2"], "close_quality": "expected", "opens": {"id": "Q3", "question": "How long was the mission built to keep her alive?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 4, "closes": ["Q3"], "close_quality": "unexpected", "opens": {"id": "Q4", "question": "Why was the flight put together so fast?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 5, "closes": ["Q4"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"},
+{"i": 6, "closes": [], "close_quality": "none", "opens": {"id": "Q5", "question": "Did she really live for days up there?", "specificity": "pointed"}, "advances": [], "label": "open"},
+{"i": 7, "closes": ["Q5"], "close_quality": "unexpected", "opens": {"id": "Q6", "question": "What went wrong with the cabin?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 8, "closes": ["Q6"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"},
+{"i": 9, "closes": [], "close_quality": "none", "opens": null, "advances": ["Q1"], "label": "close"},
+{"i": 10, "closes": ["Q1"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": []}

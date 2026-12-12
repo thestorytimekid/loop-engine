@@ -1,0 +1,12 @@
+{"lines":[
+{"i":1,"line":"On 23 September 1999, a $125 million spacecraft went behind Mars and never came back out."},
+{"i":2,"line":"It had flown for nine and a half months, through the dark, to arrive at exactly the right place."},
+{"i":3,"line":"Except it wasn't the right place. It was about 57 km above the surface, not the 226 km it was meant to be."},
+{"i":4,"line":"At that height, the Martian air either burned it up or flung it off into space. No one knows which."},
+{"i":5,"line":"The cause wasn't a meteor, or a broken engine, or a cosmic mystery."},
+{"i":6,"line":"One team's software reported thruster force in pounds. The other team's software read it as newtons."},
+{"i":7,"line":"Every small push was off by a factor of 4.45. For months. Quietly adding up."},
+{"i":8,"line":"Some navigators noticed the path drifting. They raised it, but it never got escalated, and nobody stopped the clock."},
+{"i":9,"line":"Brilliant people, best tools on Earth, and the mission died in the gap between two teams who assumed they meant the same thing."},
+{"i":10,"line":"Most projects don't fail on the hard problem. They fail on the thing everyone thought was obvious. Check your units."}
+]}

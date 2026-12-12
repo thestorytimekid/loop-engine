@@ -1,0 +1,14 @@
+{"lines": [
+ {"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Who is still writing to Tom Hale, fifty years after he drowned?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Who at the hospice across the bay is writing to Tom?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+ {"i": 3, "closes": ["Q2"], "close_quality": "unexpected", "opens": {"id": "Q3", "question": "Why is the boy Tom saved still writing to him?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+ {"i": 4, "closes": [], "close_quality": "none", "opens": {"id": "Q4", "question": "Will the light flash three times on Friday at ten?", "specificity": "pointed"}, "advances": [], "label": "open"},
+ {"i": 5, "closes": ["Q4"], "close_quality": "expected", "opens": {"id": "Q5", "question": "Will the keeper risk her pension to do it?", "specificity": "pointed"}, "advances": [], "label": "both"},
+ {"i": 6, "closes": ["Q5"], "close_quality": "unexpected", "opens": {"id": "Q6", "question": "Will anyone catch the lie?", "specificity": "specific"}, "advances": [], "label": "both"},
+ {"i": 7, "closes": ["Q6"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"},
+ {"i": 8, "closes": [], "close_quality": "none", "opens": {"id": "Q8", "question": "What did Davey write in his last letter?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 9, "closes": ["Q8"], "close_quality": "unexpected", "opens": {"id": "Q9", "question": "Would Tom have forgiven Davey for that night?", "specificity": "pointed"}, "advances": ["Q3"], "label": "both"},
+ {"i": 10, "closes": ["Q1"], "close_quality": "unexpected", "opens": null, "advances": ["Q3"], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": ["Q3", "Q9"]}

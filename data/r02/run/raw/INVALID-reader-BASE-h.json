@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Why did planes start falling out of the sky, and what do square windows have to do with it?", "next_line_guess": "The first jet airliner, or the first crash.", "curiosity": 3, "swipe": false},
+{"i": 2, "held_question": "Which plane was the first jet airliner, and how does that connect to the falling planes?", "next_line_guess": "The crashes started soon after.", "curiosity": 3, "swipe": false},
+{"i": 3, "held_question": "What caused two of these jets to break apart in mid-air?", "next_line_guess": "Investigators went looking for the cause.", "curiosity": 3, "swipe": false},
+{"i": 4, "held_question": "What did the water tank test reveal about why the planes broke?", "next_line_guess": "A repeated stress pattern (pressurising and depressurising) caused a crack.", "curiosity": 3, "swipe": false},
+{"i": 5, "held_question": "How does the cabin swelling and shrinking lead to a crack?", "next_line_guess": "The repeated swelling eventually causes a crack, starting at one point.", "curiosity": 3, "swipe": false},
+{"i": 6, "held_question": "Why does the crack start at a corner?", "next_line_guess": "Stress concentrates at corners.", "curiosity": 3, "swipe": false},
+{"i": 7, "held_question": "What happens to a corner under repeated flexing, and what's the fix?", "next_line_guess": "Repeated flexing leads to metal fatigue.", "curiosity": 2, "swipe": false},
+{"i": 8, "held_question": "What's the fix for the corner stress?", "next_line_guess": "A rounded corner spreads the stress out.", "curiosity": 2, "swipe": false},
+{"i": 9, "held_question": "Does the rounded window shape finish the story, or is there a twist?", "next_line_guess": "A closing lesson about the oval window and the cost of learning it.", "curiosity": 1, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "End of piece.", "curiosity": 1, "swipe": false}
+]}

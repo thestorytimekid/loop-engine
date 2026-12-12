@@ -1,0 +1,125 @@
+# Drafter brief
+
+You write a piece one line at a time, following a ledger that is already planned. You are a scriptwriter, not an assistant: no preamble, no sign-off, no summary.
+
+First, read these three files in full: `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/method.md`, `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/examples.md` and `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/formats.md`. Never reuse a phrase from the examples.
+
+## Inputs
+- Format: reel (10 lines, spoken)
+- The ledger to follow:
+```json
+{
+  "angle": "the story: a person, a moment, something that happened",
+  "long_loop": {
+    "question": "What tore the world's first jet airliner apart in mid-air?",
+    "payoff": "Metal fatigue: cracks grew, flight by flight, from the square corner of a window until the pressurised cabin burst. Arnold Hall's team proved it by 'flying' a whole Comet in a water tank. That is why every airliner window since has rounded corners, including the one beside your seat.",
+    "ending": "close"
+  },
+  "reader_predictions": [
+    "a bomb or sabotage",
+    "an engine fire or explosion",
+    "pilot error",
+    "bad weather, turbulence or lightning",
+    "a window or door blowing out",
+    "round windows are for looks, a wider view, or less drag",
+    "'it's to do with pressure' (right, but they won't guess how: a sharp corner gathers the stress, and they found it with a plane in a water tank)"
+  ],
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "10 January 1954: a BOAC Comet, the world's first jet airliner, leaves Rome and breaks apart in the air over the sea near the island of Elba. All 35 people aboard die.",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "What tore the world's first jet airliner apart in mid-air?", "w": 2},
+      "held_back": ["the cause", "that the first fix was wrong", "the second crash", "Arnold Hall and the water tank", "windows"]
+    },
+    {
+      "i": 2,
+      "beat": "The Comets were grounded. Investigators' leading suspect was fire, so dozens of changes were made, and by late March the Comets were carrying passengers again. (No close here, on purpose: this line deepens the long loop with a false answer, so the reader holds two questions from now on.)",
+      "closes": [],
+      "opens": {"id": "Q2", "question": "Was fire really what brought it down?", "w": 2},
+      "held_back": ["the second crash", "the real cause"]
+    },
+    {
+      "i": 3,
+      "beat": "No. About two weeks after they returned, on 8 April 1954, a second Comet broke apart over the sea near Naples. The Comets were grounded again, and both wrecks were in the sea.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "With the wreckage under the sea, how could anyone find the cause?", "w": 2},
+      "held_back": ["who led the hunt", "the tank", "the cause"]
+    },
+    {
+      "i": 4,
+      "beat": "Arnold Hall, head of the Royal Aircraft Establishment at Farnborough, took another whole Comet and had a giant tank of water built around it.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "Why would you put an airliner in a tank of water?", "w": 2},
+      "held_back": ["what the water was for", "why water and not air"]
+    },
+    {
+      "i": 5,
+      "beat": "To fly it without it leaving the ground. They pumped water into the cabin to pressurise it the way a climb does, then let it out the way a landing does, again and again. Water, because a cabin full of air would explode when it failed and wreck the evidence; water lets it split without blowing apart.",
+      "closes": ["Q4"],
+      "opens": {"id": "Q5", "question": "How many flights would it take before something gave?", "w": 2},
+      "held_back": ["the number", "where it failed"]
+    },
+    {
+      "i": 6,
+      "beat": "About 3,000 flights' worth, counting the real flights it had already made. Then the cabin tore open in the tank.",
+      "closes": ["Q5"],
+      "opens": {"id": "Q6", "question": "Where did the tear start?", "w": 3},
+      "held_back": ["the corner", "the mechanism", "the link to Elba"]
+    },
+    {
+      "i": 7,
+      "beat": "At a sharp, square corner of an opening cut into the cabin wall. Not a weak panel or a bad rivet line: a corner.",
+      "closes": ["Q6"],
+      "opens": {"id": "Q7", "question": "How could one small corner tear open a whole plane?", "w": 3},
+      "held_back": ["metal fatigue", "whether Elba went the same way", "windows"]
+    },
+    {
+      "i": 8,
+      "beat": "On every flight a pressurised cabin swells very slightly and then relaxes. A sharp corner gathers that stress into one point, so tiny cracks grow there a little on each flight until the skin gives way. This is metal fatigue.",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "Was that what happened over Elba?", "w": 3},
+      "held_back": ["the Elba wreckage evidence", "that it was a window", "the fix"]
+    },
+    {
+      "i": 9,
+      "beat": "Yes. The Royal Navy had raised the Elba Comet's wreckage from the seabed. On its roof, the break started at the corner of a small square-cornered window.",
+      "closes": ["Q8"],
+      "opens": {"id": "Q9", "question": "How do you stop a corner from cracking?", "w": 3},
+      "held_back": ["the fix: no sharp corners", "the link to the reader's own window"]
+    },
+    {
+      "i": 10,
+      "beat": "You take the corner away. The Comet 4, which carried passengers from 1958, had windows with rounded corners, and so has every airliner since. The curve beside your seat is the answer to Elba.",
+      "closes": ["Q9", "Q1"],
+      "opens": null,
+      "held_back": []
+    }
+  ],
+  "fact_notes": [
+    "Facts used are high-confidence: Comet G-ALYP lost near Elba on 10 Jan 1954, 35 killed; fire was suspected, modifications were made and services resumed 23 Mar 1954; G-ALYY lost near Naples on 8 Apr 1954; Arnold Hall and RAE Farnborough ran the water-tank pressure test; the Royal Navy recovered the Elba wreckage; the failure was traced to fatigue at a window corner in the roof; the Comet 4 had rounded windows.",
+    "The tank fuselage failed after roughly 3,000 total pressurisation cycles (about 3,057). Keep it at 'about 3,000'.",
+    "The tank failure started at the corner of a cut-out near the forward escape hatch, not clearly a passenger window. That is why line 7 says 'an opening cut into the cabin wall' and the window detail comes from the Elba roof wreckage in line 9. Don't let a drafter write 'the tank plane split at a window'.",
+    "Describe the Comet's original windows as 'square-cornered', not as perfect squares.",
+    "Structural note: with one open per line, a long loop held across the whole piece needs one line that only opens. Line 2 is that line, so the stack check will flag it as a soft problem."
+  ]
+}
+
+```
+- **Your lead turn types:** reverse, escalate, confirm-then-twist. Lean on these wherever they fit, and rotate in others so the rhythm doesn't repeat.
+
+## For every line, in order
+1. Read the lines you've already written, and the question the reader is now holding.
+2. **Predict the obvious.** Write down 3 answers a reader would expect next. Save them in `obvious`.
+3. **Sample wide.** Privately list 5 ways the line could go, and give each a rough probability of being what a typical writer would write. Then list 3 more that are unlikely (under 10%) but true to the ledger and consistent with everything so far.
+4. **Pick** from the unlikely set the line that:
+   - is a real answer to the held question;
+   - is none of the obvious answers;
+   - makes sense the moment it lands;
+   - makes the ledger's next question unavoidable.
+5. **Write the line** in the format's voice: short, concrete, with the key word last.
+
+You may adjust a beat's wording, or swap two adjacent beats, if it makes a sharper chain. Never drop the long loop.
+
+## Output
+Write exactly one JSON object (chain schema, `spine` = "planner-A") with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r02/run/drafts/D2.json`, then reply with the 10 lines only. Schema is in `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`. Non-fiction: every fact must be true. If unsure of a detail, say less rather than invent.

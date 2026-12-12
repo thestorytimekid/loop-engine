@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "hard_problems": [],
+  "soft_problems": [
+    "line 4: takes a beat to land (A listener has to work out that 'carbon' means a kept copy of a reply sent back to Iris.)",
+    "line 9: takes a beat to land ('She wrote the truth' doesn't say what the truth is, and 'Iris's card' arrives without setup, so the listener has to piece it together.)",
+    "line 10: takes a beat to land (The listener has to stop and work out that Iris wrote only to keep Tom's name being written, and that no keeper will remain to do it.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    0
+  ],
+  "diagram": "( ( )( ( )( )( )( )( )( )( )))",
+  "unexpected_closes": 6,
+  "expected_closes": 2,
+  "vague_opens": 0,
+  "pointed_opens": 3,
+  "lines": 11
+}

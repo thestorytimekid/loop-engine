@@ -1,0 +1,12 @@
+{"lines": [
+{"i":1,"held_question":"Why would the doctor sending a dog into orbit take her home to his kids, and what happens to her?","next_line_guess":"Names the doctor and the dog and explains the deadline or the mission.","curiosity":3,"swipe":false},
+{"i":2,"held_question":"Which dog, and what happens to her on this rushed flight?","next_line_guess":"The dog was picked or trained quickly, with a hint it won't end well.","curiosity":2,"swipe":false},
+{"i":3,"held_question":"Does she die, since there was no way back down? Which dog is it?","next_line_guess":"The dog is named and the one-way nature of the flight is spelled out.","curiosity":3,"swipe":false},
+{"i":4,"held_question":"What did the doctor do with her at home, and how did she end?","next_line_guess":"Laika's launch, with a note on how the doctor treated her.","curiosity":2,"swipe":false},
+{"i":5,"held_question":"What really happened to Laika, given the official story was that she lived a week?","next_line_guess":"The truth came out later: she died much sooner than the official account said.","curiosity":3,"swipe":false},
+{"i":6,"held_question":"When and how did the real story come out?","next_line_guess":"A later admission revealed she died within hours of launch.","curiosity":3,"swipe":false},
+{"i":7,"held_question":"Why only hours? What went wrong?","next_line_guess":"Overheating or a technical failure killed her early.","curiosity":3,"swipe":false},
+{"i":8,"held_question":"What was the afternoon at the doctor's home like, and did he regret it?","next_line_guess":"Returns to the doctor and his children with her.","curiosity":2,"swipe":false},
+{"i":9,"held_question":"Did the doctor say why he took her home?","next_line_guess":"A quote from the doctor about wanting to give her a nice time, then a closing contrast.","curiosity":2,"swipe":false},
+{"i":10,"held_question":"none","next_line_guess":"End of piece.","curiosity":0,"swipe":false}
+]}

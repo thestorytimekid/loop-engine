@@ -1,0 +1,80 @@
+{
+  "angle": "the person: tell it through one person at one moment of decision, and what it cost them",
+  "long_loop": {
+    "question": "Why would the doctor who picked Laika for space take her home to play with his children days before the launch?",
+    "payoff": "Because he had chosen her for a flight with no way back. Vladimir Yazdovsky later wrote that he wanted to do something nice for her: 'She had so little time left to live.' The plan gave her about a week in orbit. She got hours. The afternoon with his children was one of the last good things she had, and he was the one who'd picked her.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "Days before Sputnik 2 launched in November 1957, the Soviet doctor who had picked its passenger took the dog home to play with his children.",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "Why would the man sending her into space take her home to play with his kids?", "w": 2},
+      "held_back": ["his name", "that the flight had no way back", "the deadline he was under", "how and when she died", "his own words about the visit"]
+    },
+    {
+      "i": 2,
+      "beat": "He was Vladimir Yazdovsky, and he was under orders: after Sputnik 1, Khrushchev wanted a second satellite with a living passenger in orbit for the 40th anniversary of the revolution on 7 November, about four weeks away.",
+      "closes": ["Q1 (partly)"],
+      "opens": {"id": "Q2", "question": "What gets left out when you build a spacecraft for a dog in four weeks?", "w": 2},
+      "held_back": ["that there was no re-entry system", "which dog he chose", "the plan for her death"]
+    },
+    {
+      "i": 3,
+      "beat": "The way home. There was no time, and no technology yet, to bring the capsule back down: whoever went up would not come back.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "So which dog do you choose for a flight that can't come back?", "w": 3},
+      "held_back": ["who she was", "how she was meant to die", "what actually happened"]
+    },
+    {
+      "i": 4,
+      "beat": "A stray off the Moscow streets, about three years old and around six kilos. Strays were preferred because they had already survived cold and hunger. Her name was Laika.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "If she couldn't come back, how was she meant to die up there?", "w": 3},
+      "held_back": ["the poisoned-food plan", "how long she actually lived", "the official cover story", "Yazdovsky's own words"]
+    },
+    {
+      "i": 5,
+      "beat": "The plan gave her about a week in orbit, ending with a final serving of food laced with poison. Yazdovsky knew how much time she had left when he took her home.",
+      "closes": ["Q4", "Q1 (partly)"],
+      "opens": {"id": "Q5", "question": "Did she get her week?", "w": 3},
+      "held_back": ["that she died within hours", "that the truth was hidden for decades", "what killed her"]
+    },
+    {
+      "i": 6,
+      "beat": "Officially, yes: for years Soviet accounts had her alive in orbit for days.",
+      "closes": ["Q5 (partly)"],
+      "opens": {"id": "Q6", "question": "Was the official story true?", "w": 3},
+      "held_back": ["who finally told the truth", "how long she really lived", "the cause"]
+    },
+    {
+      "i": 7,
+      "beat": "No. In 2002, Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she had died within hours of launch, by about the fourth orbit.",
+      "closes": ["Q6", "Q5"],
+      "opens": {"id": "Q7", "question": "What killed her that fast?", "w": 3},
+      "held_back": ["the cause of death", "when she last left the capsule", "Yazdovsky's words"]
+    },
+    {
+      "i": 8,
+      "beat": "Heat. Part of the rocket failed to separate from the satellite, the cooling couldn't keep up, and the cabin overheated with her inside it. (The only mechanics in the piece: one line, one image.)",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "So when had she last been anywhere but inside that capsule?", "w": 3},
+      "held_back": ["the date she was sealed in", "what Yazdovsky said about the visit"]
+    },
+    {
+      "i": 9,
+      "beat": "She was sealed into the capsule on 31 October, three days before launch, to wait. The afternoon at Yazdovsky's house came before that: one of her last days out in the world.",
+      "closes": ["Q8", "Q1 (partly)"],
+      "opens": {"id": "Q9", "question": "Did he ever say why he took her home?", "w": 3},
+      "held_back": ["his own words"]
+    },
+    {
+      "i": 10,
+      "beat": "He wrote it down later: he wanted to do something nice for her, because 'she had so little time left to live.' The plan gave her a week. She got hours. Call back to the children in line 1: that afternoon playing with them was one of the last kind things she was given, and it came from the man who chose her.",
+      "closes": ["Q9", "Q1"],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}

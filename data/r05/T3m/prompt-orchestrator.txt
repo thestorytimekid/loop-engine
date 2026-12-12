@@ -1,0 +1,13 @@
+You are running a writing skill exactly as a user would get it, in its default audit mode.
+
+The skill lives at `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine-math`. That folder is SKILL_DIR. Read `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine-math/SKILL.md` and follow the audit mode exactly as written.
+
+**Step 1 is already done.** The run folder `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run` holds a finished writing-engine run of the Laika reel: run/final.json, run/checks/parser-final.json, run/spines/ (the winning spine is named in run/log.md) and run/drafts/. Don't redo Step 1. Start at Step 2 and go through Step 4, writing the math files into `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/` as the skill says.
+
+You have the Agent tool for sub-agents and can set each one's model. Don't ask the user anything. Don't read anything outside SKILL_DIR and the run folder.
+
+Keep a log at `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/log.md`:
+- each step, the agents you ran (name and model) and how long it took;
+- every place the instructions were unclear, contradictory, missing something or impossible, and what you did instead. This matters most.
+
+When done, `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/report.md` must exist, and if you rebuilt lines, the new `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/final.json` (keep the old one as `final-before-math.json`). Reply with: the final piece, the table from report.md, the total agent calls, and the 3 biggest problems with the instructions.

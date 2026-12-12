@@ -1,0 +1,6 @@
+{"checks": [
+{"i": "c11", "planted": 2, "restated": "What got cut was the return: Sputnik 2 was a one-way flight, so why pick a stray as its passenger?", "understood": true},
+{"i": "c12", "planted": 2, "restated": "What got cut was the return: Sputnik 2 could not come back, and its passenger was a stray.", "understood": true},
+{"i": "c21", "planted": 1, "restated": "The return was what got cut; three dogs trained for a one-way flight and one was picked.", "understood": true},
+{"i": "c22", "planted": 2, "restated": "The return was dropped, so doctors looked for the hardiest passenger they could find.", "understood": true}
+]}

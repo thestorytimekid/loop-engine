@@ -1,0 +1,34 @@
+You are a judge choosing, for each pair, which version of a line makes a listener want the next line more. Judge each line on its own.
+
+2. [Laika, line 4]
+   A: Laika, a Moscow street stray, picked because she'd already survived hunger and cold.
+   B: Laika, a Moscow street stray. They chose strays: they'd already survived starving winters.
+4. [Lighthouse, line 7]
+   A: Tom's relief keeper, Walter Pym, wrote back. The tin passed down with the keys.
+   B: A boy reached the ledge. The next wave took the keeper.
+6. [Mars post, line 3]
+   A: Below about 80 km, it wouldn't survive. On paper, 110 still cleared that with room to spare. But the number kept falling.
+   B: Every number on that list was correct. And every one was read as four and a half times too small.
+8. [Laika, line 9]
+   A: Part of the rocket had stayed attached, and her cabin passed forty degrees.
+   B: In 2002, a flight scientist admitted she had overheated. Forty degrees. Dead within hours.
+10. [Laika, line 3]
+   A: Nobody knew if a living heart could survive launch. A dog would find out.
+   B: He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+12. [Laika, line 7]
+   A: Moscow told the world she'd lasted about a week, then died painlessly.
+   B: Her heartbeat more than doubled at launch. But she reached orbit, alive.
+14. [Lighthouse, line 9]
+   A: She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'
+   B: Nell said sorry he'd spent fifty years counting a death. He shook his head.
+16. [Lighthouse, line 11]
+   A: So Ada binned the truth and wrote back: 'The light's on. Ada.'
+   B: Every number in that tin is a receipt for nights Ellis bought him.
+18. [Laika, line 10]
+   A: The food never ran out. It was her week to live. She got hours.
+   B: A Moscow street's cold got her into orbit. Heat killed her within four orbits.
+20. [Laika, line 8]
+   A: Moscow told the world she lived for days up there, then died painlessly.
+   B: In 2002, one of the mission's scientists admitted she'd died within hours.
+
+Write exactly one JSON object with the Write tool to /Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/calib-plain.json: {"picks": {"2": "A|B", "4": "A|B", ...}} covering every pair above, then reply "done".

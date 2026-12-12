@@ -1,0 +1,16 @@
+These are the final lines of a 10-line true-story reel about Laika, the Soviet space dog:
+
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+
+List every factual claim. Check each against reliable sources. Return the claims as true, wrong (give the fix) or unverifiable, as JSON.
+
+You may search the web (use WebSearch / WebFetch; load them with ToolSearch if they are deferred). Write the JSON with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T3/run/checks/facts.json` (an absolute path) as {"claims": [{"line": n, "claim": "...", "verdict": "true|wrong|unverifiable", "fix": "... or null", "source": "..."}]}, then reply only "done".

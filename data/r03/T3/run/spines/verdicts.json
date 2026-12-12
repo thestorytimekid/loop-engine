@@ -1,0 +1,50 @@
+[
+ {
+  "a": "planner-A",
+  "b": "planner-B",
+  "order": "ab",
+  "winner": "A",
+  "margin": "clear",
+  "judge": "judge-ab.json"
+ },
+ {
+  "a": "planner-A",
+  "b": "planner-C",
+  "order": "ab",
+  "winner": "B",
+  "margin": "slight",
+  "judge": "judge-ab.json"
+ },
+ {
+  "a": "planner-B",
+  "b": "planner-C",
+  "order": "ab",
+  "winner": "B",
+  "margin": "clear",
+  "judge": "judge-ab.json"
+ },
+ {
+  "a": "planner-A",
+  "b": "planner-B",
+  "order": "ba",
+  "winner": "B",
+  "margin": "clear",
+  "judge": "judge-ba.json"
+ },
+ {
+  "a": "planner-A",
+  "b": "planner-C",
+  "order": "ba",
+  "winner": "A",
+  "margin": "clear",
+  "judge": "judge-ba.json"
+ },
+ {
+  "a": "planner-B",
+  "b": "planner-C",
+  "order": "ba",
+  "winner": "A",
+  "margin": "decisive",
+  "judge": "judge-ba.json"
+ }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "a": "planner-A",
+    "b": "planner-B",
+    "order": "ab",
+    "evidence_A": [
+      "Line 1 and line 10: a letter to a man dead fifty years pays off as 'he never knew Tom died saving him', and the three flashes become the only reply Tom ever sent. This is a true payoff most readers would not guess (the plan's own predictions list ghosts, lost post and lovers, not this).",
+      "Lines 4 to 8 raise the stakes each time: a request to change the flash pattern, then a sackable offence and her pension, then she does it, then she is removed, then Davey died that night having counted the flashes. Each answer produces a bigger cost. Line 3 ('the night Tom drowned') leaks part of the reveal early, which is a small weakness."
+    ],
+    "evidence_B": [
+      "The long loop pays off as a proposal lost in a sorting office for fifty years. That is the 'lost in the post' guess most viewers would make, so the payoff is warm but predictable.",
+      "The ledger from line 4 to 9 is an investigation (ferry, sorting frame, apology card, 'which word?'). The questions are mild and do not raise stakes; Q9 'Which word?' is lower stakes than Q8. The final 'Yes.' lands nicely but is only what the reader already expects."
+    ],
+    "winner": "A",
+    "margin": "clear",
+    "judge": "?"
+  },
+  {
+    "a": "planner-A",
+    "b": "planner-C",
+    "order": "ab",
+    "evidence_A": [
+      "Rising cost ladder across lines 4 to 8 (flash pattern, pension, caught and removed, Davey dies watching it) means each answer opens a question with more at stake than the last. The final line ties the three flashes and the pension back to the opening question cleanly.",
+      "The ledger is tidy: one new question per line, each closed by the next, and the long loop is closed once, on the last line. Line 3 telegraphs that Tom drowned saving Davey, which softens the final 'Never' slightly."
+    ],
+    "evidence_B": [
+      "Line 1 ('Thank you for your reply' to a drowned man) is a very strong hook, and the payoff (Mairi knew Duncan was dead and wrote so each keeper had someone asking if they got in safe) is surprising and moving, reframing 'who is looking after whom'.",
+      "The ledger is messier: Q1 is declared closed at lines 2, 5, 9 and 10, and lines 6 to 7 (the pencilled rule, why after a gale) are low-stakes mechanics before the real turn at line 8. The stakes rise less steadily than in A, although the payoff is arguably the more original."
+    ],
+    "winner": "A",
+    "margin": "slight",
+    "judge": "?"
+  },
+  {
+    "a": "planner-B",
+    "b": "planner-C",
+    "order": "ab",
+    "evidence_A": [
+      "The payoff (Tam's proposal was lost in the post, Isla's answer is 'Yes.') is the obvious lost-letter guess, so the long loop pays off with something the reader likely saw coming.",
+      "Lines 4 to 7 are an investigation (ferry to Stromness, sorting frame, her marriage in 1977) where each answer opens a question of equal or lower stakes, and line 9 'Which word?' is a thin question to hold the penultimate beat."
+    ],
+    "evidence_B": [
+      "Line 1 opens with an impossible event and line 8 flips it: Mairi has known Duncan was dead since she was twelve. Line 9's reveal that she writes so each keeper has someone to ask if they got in safe is a payoff a stranger would not guess.",
+      "Line 10 closes the loop with a concrete callback (the rule in the lid, Agnes signing her own name), and w climbs to 3 for the last stretch. The repeated closing of Q1 across lines 2, 5, 9 and 10 is untidy but does not hurt the payoff."
+    ],
+    "winner": "B",
+    "margin": "clear",
+    "judge": "?"
+  },
+  {
+    "a": "planner-A",
+    "b": "planner-B",
+    "order": "ba",
+    "evidence_A": [
+      "Line 10 lands the one-word 'Yes.' copied under 'Wish me luck.' (line 3), a clean callback that closes the long loop with real emotional weight. But the mechanism behind it (a letter lost in a sorting office for fifty years, line 5) is one of the first guesses a stranger would make, so the long-loop payoff is partly predictable.",
+      "The middle questions don't climb in stakes: Q4 'Where had his letter been?' is logistics, and line 9 ('One sheet. One word.') only opens 'Which word?', a stall that adds a beat without raising anything. Q7 ('why send it to the lighthouse, not his grave?') is the one middle question whose answer ('He was owed a reply, not flowers') sharpens what's at stake."
+    ],
+    "evidence_B": [
+      "The ledger climbs hard. Line 4's request (flash three times) opens Q4 'What would it cost her?', and line 5 answers 'Her job ... weeks from her pension'. Then 'Did she get away with it?' gets 'No' (line 7), and 'Did Davey even see it?' gets 'He counted out loud to three ... and died before morning' (line 8). Each answer is a real cost and leaves a heavier question.",
+      "The long-loop payoff, that he wasn't writing to the dead because he never knew Tom died (line 10), flips the premise and isn't an obvious guess. Line 9's 'Glad she was wrong' tips it a little early, and the Mair-pension thread pulls slightly off Q1, but the reframe still lands and ties back to the three flashes."
+    ],
+    "winner": "B",
+    "margin": "clear",
+    "judge": "?"
+  },
+  {
+    "a": "planner-A",
+    "b": "planner-C",
+    "order": "ba",
+    "evidence_A": [
+      "Line 1's 'Thank you for your reply.' turns the topic into an impossible question that's hard to scroll past ('How is a dead man still answering his letters?'). The payoff comes as a double reversal: first keepers have been writing as Duncan (line 5), then Mairi has known since she was twelve and has been looking after the keepers all along (lines 8-9). Few viewers would guess that, and it changes how the whole story reads.",
+      "Some middle links are puzzle-stakes rather than rising stakes. Q5 'Who kept the lie going after Archie left?' and Q6 'Why after a gale?' add mechanism, not danger. The Q1 bookkeeping is muddled too: it is marked closed at lines 2, 5, 9 and 10. Line 7's 'Did everyone at the light get in safe?' does set up the line 9 reversal well."
+    ],
+    "evidence_B": [
+      "The cost escalates sharply from lines 4-8: the request, then job and pension, then the choice, then getting caught, then Davey dying after counting to three. Each answer leaves a heavier question.",
+      "The long-loop reveal (he never knew Tom died, line 10) is a good reframe, but line 9 ('He's thanking Tom as if Tom lived through it') gives most of it away before the last line. Lines 5-7 also follow Mair's pension rather than the question of why someone writes to the dead."
+    ],
+    "winner": "A",
+    "margin": "slight",
+    "judge": "?"
+  },
+  {
+    "a": "planner-B",
+    "b": "planner-C",
+    "order": "ba",
+    "evidence_A": [
+      "The hook 'Thank you for your reply.' (line 1) makes the long loop a true impossibility, and the payoff reverses twice: keepers have been answering as Duncan (line 5), and Mairi knew all along and was writing to look after them ('The keepers thought they were looking after her; she was looking after them', line 9). A stranger wouldn't guess it.",
+      "Line 10 closes on the rule from line 6 ('first post after a gale') and has Agnes sign her own name, which pays off the whole ledger. Q5 and Q6 are mechanism questions more than stakes-raisers, so the middle climbs more slowly than it could."
+    ],
+    "evidence_B": [
+      "The 'Yes.' under 'Wish me luck.' (line 10) is a moving close, but the explanation (a letter lost in the Kirkwall sorting office, line 5) is close to the first thing a viewer would guess, so the long loop's payoff is weaker on surprise.",
+      "Stakes stay flat in the middle: Q4 'Where had his letter been?' is logistics, and line 9 ('One sheet. One word.') opens only 'Which word?', which delays the answer without raising anything. Line 7 (she thought he'd fled her, then married someone else) adds weight but doesn't sharpen the question."
+    ],
+    "winner": "A",
+    "margin": "clear",
+    "judge": "?"
+  }
+]

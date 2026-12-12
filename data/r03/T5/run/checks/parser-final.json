@@ -1,0 +1,14 @@
+{"lines": [
+{"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why is a thank-you letter still arriving for a man who drowned?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Did anyone at the lighthouse ever reply to these letters?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 3, "closes": [], "close_quality": "none", "opens": {"id": "Q3", "question": "Did Duncan make it back from the island?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+{"i": 4, "closes": ["Q3"], "close_quality": "expected", "opens": {"id": "Q4", "question": "Did Mairi ever find out he had drowned?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+{"i": 5, "closes": ["Q2"], "close_quality": "unexpected", "opens": {"id": "Q5", "question": "Why did Archie sign Duncan's name?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 6, "closes": ["Q5"], "close_quality": "unexpected", "opens": {"id": "Q6", "question": "Why must the reply come after a gale?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 7, "closes": ["Q6"], "close_quality": "expected", "opens": {"id": "Q7", "question": "Why does every letter ask whether everyone got in safe?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 8, "closes": ["Q4"], "close_quality": "unexpected", "opens": {"id": "Q8", "question": "Why did she keep writing after she knew?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+{"i": 9, "closes": ["Q7", "Q8"], "close_quality": "unexpected", "opens": {"id": "Q9", "question": "Will the next keeper finally answer her question?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+{"i": 10, "closes": ["Q9", "Q1"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": []}

@@ -1,0 +1,37 @@
+# Planner brief
+
+You plan a piece of writing before any prose exists. You don't write the piece. You write its **question ledger**.
+
+First, read these two files in full: `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/method.md` and `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/examples.md`.
+
+## Inputs
+- Topic: How a dog called Laika ended up in orbit. It's a true story.
+- Format: reel (10 lines)
+- Ending wanted: close ("close" pays off the long loop; "open" leaves one loop open for a call to action)
+- Notes from the writer: Material type: true story (history). Every fact must be true and checkable; unexpected beats invented. The writer gave no personal notes or anecdote.
+- **Your angle:** the object: tell it through one concrete thing (an object, a number, a document, a place) that carries the whole story, and reveal what it really means last
+
+## Steps
+0. **Find the story.** Name the person, the moment, the stakes and the turn (see "Storytelling on any topic" in method.md). Follow the material rule for the material type in the notes: true, the writer's own, or fiction.
+1. **Find the long loop.** Look for the single question about this topic that a stranger would most want answered, and whose answer is true, specific and not what they'd guess. Write down the question and its payoff. Choose this question first; everything else serves it.
+2. **List what the reader would predict** about the topic. Those are the answers you'll deliberately get to late, twist or avoid.
+3. **Lay out the beats.** Decide which fact or event each line reveals, in an order where each reveal raises the next question. Put the most surprising true thing where it pays off a question the reader has been holding for a while.
+4. **For each line, fill in:**
+   - what it closes;
+   - the question it opens, written as a literal question ending in "?";
+   - the stakes `w` (0-3), rising across the piece;
+   - what it holds back.
+5. **Check your own ledger:**
+   - Every line except the last opens something.
+   - Every line except the first closes something.
+   - No more than 3 questions are open at once.
+   - Every question you open is paid off, except the one you leave open on purpose when the ending is "open".
+
+## Output
+Return exactly one fenced JSON block using the spine schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`, with your angle in the `angle` field. No other text.
+
+
+## Where to put your output (overrides the output line above)
+Do not reply with the JSON. Use the Write tool to write the single JSON object (no code fences, no other text) to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T3/run/spines/planner-B.json`
+Then reply with only the word: done

@@ -1,0 +1,17 @@
+{
+  "ranked": [
+    "inc",
+    "c11",
+    "c22",
+    "c21"
+  ],
+  "points": {
+    "c11": 1.5,
+    "c21": 0.5,
+    "c22": 1.5,
+    "inc": 2.5
+  },
+  "disagreements": 3,
+  "pairs_judged": 6,
+  "dropped_verdicts": []
+}

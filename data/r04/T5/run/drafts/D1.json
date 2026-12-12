@@ -1,0 +1,187 @@
+{
+  "spine": "planner-C",
+  "lines": [
+    {
+      "i": 1,
+      "line": "Skerrin Point's lighthouse keeper drowned in seventy-four. He's answered every Christmas card since.",
+      "closes": [],
+      "opens": {
+        "id": "Q1",
+        "question": "Why has a keeper who drowned in 1974 been answering his post for fifty years?"
+      },
+      "turn": "none",
+      "obvious": [
+        "it's a ghost story",
+        "someone is playing a prank",
+        "the post office has a mix-up"
+      ]
+    },
+    {
+      "i": 2,
+      "line": "Ada, the new keeper, got his card last Christmas. No return address.",
+      "closes": [
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q2",
+        "question": "Who is still writing to a man fifty years dead?"
+      },
+      "turn": "zoom",
+      "obvious": [
+        "his widow writes",
+        "his children write",
+        "a local kid pranking the lighthouse"
+      ]
+    },
+    {
+      "i": 3,
+      "line": "In the desk, a tin of forty-nine more, all signed Iris.",
+      "closes": [
+        "Q2"
+      ],
+      "opens": {
+        "id": "Q3",
+        "question": "Who is Iris to a dead lighthouse keeper?"
+      },
+      "turn": "who",
+      "obvious": [
+        "she finds his old logbook",
+        "a stack of unopened letters",
+        "a note explaining it all"
+      ]
+    },
+    {
+      "i": 4,
+      "line": "Clipped to each, a carbon of his reply: 'The light's on.' Signed Tom.",
+      "closes": [
+        "Q1 (partly)"
+      ],
+      "opens": {},
+      "turn": "reframe",
+      "obvious": [
+        "the cards were never answered",
+        "Iris is his widow",
+        "Iris is his daughter"
+      ]
+    },
+    {
+      "i": 5,
+      "line": "Back in seventy-four, Tom drowned saving a seven-year-old girl. Iris.",
+      "closes": [
+        "Q3"
+      ],
+      "opens": {
+        "id": "Q4",
+        "question": "Why does she write to the man who drowned saving her as if he's alive?"
+      },
+      "turn": "time-jump",
+      "obvious": [
+        "Iris was his wife",
+        "Iris was his secret lover",
+        "Iris was his daughter"
+      ]
+    },
+    {
+      "i": 6,
+      "line": "Her mother begged the keepers: say he's posted elsewhere, or she'll blame herself.",
+      "closes": [
+        "Q4"
+      ],
+      "opens": {
+        "id": "Q5",
+        "question": "So which keeper wrote back to her as Tom?"
+      },
+      "turn": "hidden-cause",
+      "obvious": [
+        "nobody ever told her he'd drowned by accident",
+        "she's confused or unwell",
+        "she writes to grieve"
+      ]
+    },
+    {
+      "i": 7,
+      "line": "Tom's relief keeper, Walter Pym, wrote back. The tin passed down with the keys.",
+      "closes": [
+        "Q5",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q6",
+        "question": "How long can the tin keep passing from keeper to keeper?"
+      },
+      "turn": "who",
+      "obvious": [
+        "her mother wrote the replies",
+        "a postman wrote them",
+        "one keeper wrote all fifty years"
+      ]
+    },
+    {
+      "i": 8,
+      "line": "In March, the light would go automatic. Ada's reply would be the last.",
+      "closes": [
+        "Q6"
+      ],
+      "opens": {
+        "id": "Q7",
+        "question": "What does the last keeper put in the last reply?"
+      },
+      "turn": "cost",
+      "obvious": [
+        "it goes on forever",
+        "Ada refuses to keep it up",
+        "Iris dies"
+      ]
+    },
+    {
+      "i": 9,
+      "line": "She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'",
+      "closes": [
+        "Q7"
+      ],
+      "opens": {
+        "id": "Q8",
+        "question": "Then why did Iris keep writing for all those years?"
+      },
+      "turn": "reverse",
+      "obvious": [
+        "Ada tells her the truth and Iris is crushed",
+        "Ada keeps the lie going",
+        "Ada visits her instead"
+      ]
+    },
+    {
+      "i": 10,
+      "line": "Iris kept writing so that once a year, someone still signed his name.",
+      "closes": [
+        "Q8",
+        "Q1 (partly)"
+      ],
+      "opens": {
+        "id": "Q9",
+        "question": "So what does Ada send back now?"
+      },
+      "turn": "hidden-cause",
+      "obvious": [
+        "she didn't want to hurt the keepers",
+        "habit",
+        "she was lonely"
+      ]
+    },
+    {
+      "i": 11,
+      "line": "The last reply, Ada signed as Ada. It still ends: 'The light's on.'",
+      "closes": [
+        "Q9",
+        "Q1"
+      ],
+      "opens": {},
+      "turn": "reframe",
+      "obvious": [
+        "Ada sends the truth",
+        "Ada signs it Tom one last time",
+        "Ada visits Iris in person"
+      ]
+    }
+  ]
+}

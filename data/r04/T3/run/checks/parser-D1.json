@@ -1,0 +1,14 @@
+{"lines": [
+{"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why did they give her only seven days of food?", "specificity": "specific", "trigger": "with seven days of food"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 2, "closes": [], "close_quality": "none", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "neither"},
+{"i": 3, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Would the dog's heart survive the launch?", "specificity": "pointed", "trigger": "survive launch. A dog would find out"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 4, "closes": [], "close_quality": "none", "opens": null, "advances": [], "answers_unasked": true, "lands": "at once", "lands_why": "Explains why strays were chosen, a question nobody asked.", "label": "neither"},
+{"i": 5, "closes": [], "close_quality": "none", "opens": {"id": "Q3", "question": "Why did she have so little time left?", "specificity": "specific", "trigger": "so little time left"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 6, "closes": ["Q3"], "close_quality": "expected", "opens": {"id": "Q4", "question": "How did she die up there?", "specificity": "specific", "trigger": "She was never coming home"}, "advances": ["Q1"], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "both"},
+{"i": 7, "closes": ["Q2"], "close_quality": "expected", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "close"},
+{"i": 8, "closes": [], "close_quality": "none", "opens": {"id": "Q5", "question": "Was Moscow's account of her death true?", "specificity": "pointed", "trigger": "Moscow told the world"}, "advances": ["Q4"], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 9, "closes": ["Q4", "Q5"], "close_quality": "unexpected", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "close"},
+{"i": 10, "closes": ["Q1"], "close_quality": "unexpected", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "Line 1 never asked why seven days out loud; line 10 re-poses it itself, so it holds.", "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": []}

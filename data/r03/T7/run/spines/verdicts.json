@@ -1,0 +1,50 @@
+[
+ {
+  "a": "A",
+  "b": "B",
+  "order": "ab",
+  "winner": "A",
+  "margin": "clear",
+  "judge": "judge-sonnet.json"
+ },
+ {
+  "a": "A",
+  "b": "C",
+  "order": "ab",
+  "winner": "A",
+  "margin": "clear",
+  "judge": "judge-sonnet.json"
+ },
+ {
+  "a": "B",
+  "b": "C",
+  "order": "ab",
+  "winner": "A",
+  "margin": "slight",
+  "judge": "judge-sonnet.json"
+ },
+ {
+  "a": "A",
+  "b": "B",
+  "order": "ba",
+  "winner": "B",
+  "margin": "clear",
+  "judge": "judge-opus.json"
+ },
+ {
+  "a": "A",
+  "b": "C",
+  "order": "ba",
+  "winner": "B",
+  "margin": "clear",
+  "judge": "judge-opus.json"
+ },
+ {
+  "a": "B",
+  "b": "C",
+  "order": "ba",
+  "winner": "B",
+  "margin": "slight",
+  "judge": "judge-opus.json"
+ }
+]

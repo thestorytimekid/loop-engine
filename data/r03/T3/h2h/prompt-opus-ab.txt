@@ -1,0 +1,40 @@
+You are a judge. Compare two reel scripts (spoken to camera) on one criterion. Who wrote them doesn't matter. Being shown first or second means nothing.
+
+Criterion: Which piece keeps a viewer or reader moving to the end? At every line, does it pay off what they were holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each answer make sense the moment it lands? Does the ending land? Would it work spoken aloud in under a minute?
+
+## Piece "Heron"
+```
+1. A stray off the streets of Moscow once circled the Earth two thousand, five hundred and seventy times.
+2. Her name was Laika, November 1957. And being homeless wasn't bad luck. It was the qualification.
+3. Their thinking: a dog that had already lived through hunger and a Moscow winter could survive anything.
+4. Nobody planned that far. Sputnik 2 carried about a week of food and air, and no way down.
+5. Khrushchev wanted it up for the revolution's fortieth anniversary. The engineers got about four weeks. She was meant to get one.
+6. For forty-five years, Moscow's story was that she'd lived for days up there.
+7. In 2002, Dimitri Malashenkov, from the programme, told a congress in Houston she'd died within hours.
+8. The rushed build gave way: the cabin passed forty degrees. And the laps kept coming.
+9. Her body rode on for five more months. Most of those laps, she never felt.
+10. Two thousand, five hundred and seventy laps of the Earth. Laika was alive for about four.
+```
+
+## Piece "Kestrel"
+```
+1. The first living thing to orbit the Earth was picked up off a street in Moscow.
+2. She was a stray. About three years old, part husky, and her name was Laika.
+3. They chose strays on purpose, because a dog that had survived Moscow winters could survive anything.
+4. In 1957, Khrushchev wanted a second satellite up in time for the Revolution's fortieth anniversary. His engineers had about four weeks.
+5. Four weeks was enough to build a capsule that could get her up there. It wasn't enough to build one that could bring her back.
+6. Everyone on the team knew that. Laika didn't.
+7. The night before launch, one of the scientists took her home so she could play with his children.
+8. On the 3rd of November she went up, and for years Moscow told the world she lived for days up there.
+9. She didn't. The cabin overheated, and she was dead within hours. The truth only came out in 2002.
+10. The capsule kept circling Earth for five more months, carrying her the whole way, until it burned up on the way back down.
+```
+
+Steps:
+1. Two pieces of evidence about Heron. Each starts with an exact quote of at least 4 words copied from Heron, then says what it does or fails to do.
+2. The same for Kestrel, quoting Kestrel.
+3. Only then the verdict: "Heron", "Kestrel" or "tie".
+
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T3/h2h/v-opus-ab.json`:
+{"judge":"opus","order":"ab","evidence":{"Heron":[{"quote":"...","note":"..."},{"quote":"...","note":"..."}],"Kestrel":[{"quote":"...","note":"..."},{"quote":"...","note":"..."}]},"winner":"Heron|Kestrel|tie","margin":"slight|clear|decisive"}
+Then reply with your verdict in one line.

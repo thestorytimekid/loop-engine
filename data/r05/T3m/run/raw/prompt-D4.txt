@@ -1,0 +1,114 @@
+# Drafter brief
+
+You write a piece one line at a time, following a ledger that is already planned. You are a scriptwriter, not an assistant: no preamble, no sign-off, no summary.
+
+First, read these three files in full: `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/method.md`, `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/examples.md` and `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/formats.md`. Never reuse a phrase from the examples.
+
+## Inputs
+- Format: reel (spoken storytelling reel), 10 lines, ending: close the long loop on the last line
+- The ledger to follow:
+```json
+{
+  "angle": "the outcome nobody bets on: open with an ending or an event that seems impossible, then walk back to why it happened",
+  "story": {
+    "person": "Laika, a three-year-old stray of about six kilos, picked up off a Moscow street; around her, Khrushchev, who wanted the launch, and Vladimir Yazdovsky, the doctor who trained her",
+    "moment": "3 November 1957, the launch of Sputnik 2, walked back to the four weeks before it",
+    "stakes": "her life: the ship was built with no way to bring her home",
+    "turn": "she was chosen because street dogs were thought hardened to hunger and cold, and what killed her within hours was heat"
+  },
+  "predicted": [
+    "she was a pedigree or lab-bred dog",
+    "the mission was planned for years",
+    "she was meant to come back",
+    "she was picked at random, or because nobody would miss a stray",
+    "she died peacefully after days in orbit, as Moscow said",
+    "she ran out of oxygen or food"
+  ],
+  "long_loop": {
+    "question": "How does a stray dog off a Moscow street end up as the first living thing in orbit?",
+    "payoff": "Khrushchev wanted a new space first for the Revolution's fortieth anniversary, so a ship was built in about four weeks with no way home, and a stray was chosen because street dogs were thought hardened to hunger and cold. That toughness was the wrong kind: the cabin overheated and she was dead by the fourth orbit.",
+    "ending": "close"
+  },
+  "ledger": [
+    {"i": 1,
+     "beat": "On 3 November 1957, the first living creature ever to orbit the Earth was a stray dog picked up off a Moscow street.",
+     "closes": [],
+     "opens": {"id": "Q1", "question": "How does a stray off a Moscow street end up in orbit?", "w": 2},
+     "held_back": ["her name", "the political deadline", "that the ship had no way home", "why a stray was chosen", "how and when she died", "the cover-up"]},
+    {"i": 2,
+     "beat": "The one jump back: four weeks before that launch, her spacecraft didn't exist. Sputnik 1 had just gone up on 4 October, and Khrushchev demanded another launch, fast.",
+     "closes": ["Q1 (partly)"],
+     "opens": {"id": "Q2", "question": "Why did Khrushchev need another one so fast?", "w": 2},
+     "held_back": ["the anniversary date", "that the ship couldn't come back", "the dog"]},
+    {"i": 3,
+     "beat": "He wanted it flying by 7 November, the fortieth anniversary of the Revolution. The engineers had about four weeks to build it.",
+     "closes": ["Q2"],
+     "opens": {"id": "Q3", "question": "What gets left out of a spaceship built in four weeks?", "w": 2},
+     "held_back": ["that there was no way home", "who the passenger was"]},
+    {"i": 4,
+     "beat": "A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.",
+     "closes": ["Q3"],
+     "opens": {"id": "Q4", "question": "So who do you put on a ship that can't come back?", "w": 3},
+     "held_back": ["that it's a stray", "why a stray", "her name"]},
+    {"i": 5,
+     "beat": "A stray: a small female, about three years old, named Laika. Soviet doctors chose street dogs because they believed strays had already learned to survive hunger and freezing cold.",
+     "closes": ["Q4", "Q1 (partly)"],
+     "opens": {"id": "Q5", "question": "Did the people training her know she wasn't coming back?", "w": 3},
+     "held_back": ["the doctor's goodbye", "how long she lasted", "what killed her"]},
+    {"i": 6,
+     "beat": "They knew. Before the launch, Vladimir Yazdovsky, one of her doctors, took her home to play with his children, because she had so little time left to live.",
+     "closes": ["Q5"],
+     "opens": {"id": "Q6", "question": "How long did she actually last up there?", "w": 3},
+     "held_back": ["the official story", "the real time of death", "the cause"]},
+    {"i": 7,
+     "beat": "Moscow told the world she'd lived about a week in orbit and died painlessly.",
+     "closes": ["Q6 (partly)"],
+     "opens": {"id": "Q7", "question": "Was that true?", "w": 3},
+     "held_back": ["that it was false", "the real time of death", "the cause"]},
+    {"i": 8,
+     "beat": "No. In 2002 Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she'd died within hours of launch.",
+     "closes": ["Q7", "Q6"],
+     "opens": {"id": "Q8", "question": "What killed her so fast?", "w": 3},
+     "held_back": ["the cause: heat", "the irony against why she was chosen"]},
+    {"i": 9,
+     "beat": "Heat. Part of the rocket failed to separate, and the cabin climbed past forty degrees.",
+     "closes": ["Q8"],
+     "opens": {"id": "Q9", "question": "Wasn't she picked because she was tough?", "w": 3},
+     "held_back": ["what kind of tough they'd picked her for", "the fourth orbit"]},
+    {"i": 10,
+     "beat": "She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.",
+     "closes": ["Q9", "Q1"],
+     "opens": {},
+     "held_back": []}
+  ]
+}
+```
+- **Your lead turn types:** zoom, reverse, reframe. Lean on these wherever they fit, and rotate in others so the rhythm doesn't repeat.
+
+## Hard limits (a script checks these, and a draft that breaks them is thrown out)
+- **Reel:** at most 14 words a line and 140 words in total. Count them as you go. A reel that runs past a minute loses the viewer, however good it is.
+- **Post:** at most 30 words a line.
+- **Say every question out loud.** The question a line answers must already be in the words the reader has seen, not only in the ledger. "Some did." only works if the line before asked who. If the ledger's question isn't voiced yet, voice it in the line before.
+- **Move forward in time.** Tell the story in order. Use at most one time jump, and only when the jump is itself the turn.
+- **One new name at a time.** Introduce a person only when the story needs them, and say who they are in the same breath.
+
+## For every line, in order
+1. Read the lines you've already written, and **count the questions the reader is holding right now**. The long loop counts.
+   - If 3 are open, this line must pay one off before it opens anything new, or pay off two at once. Four open questions is one too many to hold: the reader loses the thread.
+   - If only the long loop is open, this line must open a new short question. One thread on its own goes slack.
+2. **Predict the obvious.** Write down 3 answers a reader would expect next. Save them in `obvious`.
+3. **Sample wide.** Privately list 5 ways the line could go, and give each a rough probability of being what a typical writer would write. Then list 3 more that are unlikely (under 10%) but true to the ledger and consistent with everything so far.
+4. **Pick** from the unlikely set the line that:
+   - is a real answer to the held question;
+   - is none of the obvious answers;
+   - makes sense the moment it lands;
+   - makes the ledger's next question unavoidable.
+5. **Write the line** in the format's voice: short, concrete, with the key word last.
+6. **Hear it once.** Read the line as a stranger hearing it once at speaking pace, knowing only the lines before it. If they'd have to stop and work it out, rewrite it plainer. Surprise comes from the answer, never from a puzzle about what the line means.
+
+**The last line** pays off the long loop with a callback to something concrete from earlier, ideally handed to the viewer ("that window beside your seat"). It never ends on a general moral.
+
+You may adjust a beat's wording, or swap two adjacent beats, if it makes a sharper chain. Never drop the long loop.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T3/run/drafts/D4.json` (an absolute path), with `"spine": "planner-C"`, using the chain schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`. Then reply only "done".

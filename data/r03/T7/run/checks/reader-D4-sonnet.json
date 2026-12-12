@@ -1,0 +1,74 @@
+{
+ "lines": [
+  {
+   "i": 1,
+   "held_question": "What was in that file that sank a $125 million spacecraft?",
+   "next_line_guess": "It reported thrust in the wrong units",
+   "curiosity": 2,
+   "swipe": false
+  },
+  {
+   "i": 2,
+   "held_question": "How can a dull log of thruster puffs cause a crash?",
+   "next_line_guess": "The file used pounds while navigators expected newtons",
+   "curiosity": 2,
+   "swipe": false
+  },
+  {
+   "i": 3,
+   "held_question": "Why were correct numbers read four and a half times too small?",
+   "next_line_guess": "One side used pounds of force, the other newtons",
+   "curiosity": 3,
+   "swipe": false
+  },
+  {
+   "i": 4,
+   "held_question": "Why did nobody catch it in nine months?",
+   "next_line_guess": "Each error was tiny and the small errors added up unnoticed",
+   "curiosity": 2,
+   "swipe": false
+  },
+  {
+   "i": 5,
+   "held_question": "Did anyone notice the drift before arrival?",
+   "next_line_guess": "Some navigators saw a mismatch but explained it away",
+   "curiosity": 2,
+   "swipe": false
+  },
+  {
+   "i": 6,
+   "held_question": "What happened when it reached Mars?",
+   "next_line_guess": "It came in too low and was lost",
+   "curiosity": 2,
+   "swipe": false
+  },
+  {
+   "i": 7,
+   "held_question": "How low was it, and what finally happened to it?",
+   "next_line_guess": "It dipped to roughly 57 km instead of the planned altitude",
+   "curiosity": 2,
+   "swipe": false
+  },
+  {
+   "i": 8,
+   "held_question": "What is the takeaway from all this?",
+   "next_line_guess": "Check your units and listen to dissenting voices",
+   "curiosity": 1,
+   "swipe": false
+  },
+  {
+   "i": 9,
+   "held_question": "Why did nothing check the file against the rule?",
+   "next_line_guess": "A closing line about checks needing an owner",
+   "curiosity": 1,
+   "swipe": false
+  },
+  {
+   "i": 10,
+   "held_question": "none",
+   "next_line_guess": "END",
+   "curiosity": 0,
+   "swipe": false
+  }
+ ]
+}

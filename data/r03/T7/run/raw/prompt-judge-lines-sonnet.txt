@@ -1,0 +1,86 @@
+# Pairwise judge brief
+
+You compare two candidates and choose the stronger one on a single criterion. Who wrote them doesn't matter, and neither does how long they are.
+
+## Criterion
+Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does it make sense the moment each answer lands?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does it make sense the moment each answer lands?"
+
+## Context (may be empty)
+Two separate choices. Pair 1: the two candidates differ only in lines 4-5. Pair 2: they differ only in line 9. Judge only the lines that differ, in the context of the whole piece.
+
+## The pairs
+You judge 2 separate pairs. Treat each pair on its own: compare only the two candidates in that pair. "A" always means the candidate shown first in that pair.
+
+### Pair 1
+
+#### Candidate A
+```
+1. In 1999 NASA lost a $125 million spacecraft at Mars, and the investigators traced it to one ground file, named "Small Forces".
+2. For nine months it logged every little thruster puff the probe used to hold itself steady, and handed the numbers to the navigators in Pasadena.
+3. Every number in it was right. Every one was read about four and a half times too small.
+4. The file counted in pound-force seconds. The navigation software assumed newton-seconds, and one pound of force is 4.45 newtons.
+5. It wasn't a few. With one solar wing on one side, sunlight kept twisting the probe, so it puffed again and again, each nudge a little further than the maps showed, for nine months.
+6. Some navigators did. Their tracking kept disagreeing with the model and they said so, but never on the formal anomaly report, and a last optional course correction was discussed, then skipped.
+7. 23 September 1999: the engine fired to brake into orbit, the probe slipped behind Mars 49 seconds early, and it never called home again.
+8. About 57 km up, when the lowest it could survive was about 80. It burned up in the air or skipped off into orbit round the Sun, and nobody knows which.
+9. Lockheed Martin's team in Colorado wrote the file in pounds, though the interface document both teams had agreed already said metric. The rule existed; nothing checked the file against it.
+10. It was in the name all along. Each push was too small to look wrong on any one day, and nine months of them carried a $125 million probe to 57 km above Mars. Small forces.
+```
+
+#### Candidate B
+```
+1. In 1999 NASA lost a $125 million spacecraft at Mars, and the investigators traced it to one ground file, named "Small Forces".
+2. For nine months it logged every little thruster puff the probe used to hold itself steady, and handed the numbers to the navigators in Pasadena.
+3. Every number in it was right. Every one was read about four and a half times too small.
+4. The file counted in pounds of force. The navigation software counted in newtons, so every push went into the plan at under a quarter of its real size.
+5. It wasn't a handful. The probe had a single solar wing on one side, sunlight kept twisting it, and it puffed far more often than planned: nine months of nudges, each one bigger than the ground believed.
+6. Some navigators did. Their tracking kept disagreeing with the model and they said so, but never on the formal anomaly report, and a last optional course correction was discussed, then skipped.
+7. 23 September 1999: the engine fired to brake into orbit, the probe slipped behind Mars 49 seconds early, and it never called home again.
+8. About 57 km up, when the lowest it could survive was about 80. It burned up in the air or skipped off into orbit round the Sun, and nobody knows which.
+9. Lockheed Martin's team in Colorado wrote the file in pounds, though the interface document both teams had agreed already said metric. The rule existed; nothing checked the file against it.
+10. It was in the name all along. Each push was too small to look wrong on any one day, and nine months of them carried a $125 million probe to 57 km above Mars. Small forces.
+```
+
+### Pair 2
+
+#### Candidate A
+```
+1. In 1999 NASA lost a $125 million spacecraft at Mars, and the investigators traced it to one ground file, named "Small Forces".
+2. For nine months it logged every little thruster puff the probe used to hold itself steady, and handed the numbers to the navigators in Pasadena.
+3. Every number in it was right. Every one was read about four and a half times too small.
+4. The file counted in pound-force seconds. The navigation software assumed newton-seconds, and one pound of force is 4.45 newtons.
+5. It wasn't a few. With one solar wing on one side, sunlight kept twisting the probe, so it puffed again and again, each nudge a little further than the maps showed, for nine months.
+6. Some navigators did. Their tracking kept disagreeing with the model and they said so, but never on the formal anomaly report, and a last optional course correction was discussed, then skipped.
+7. 23 September 1999: the engine fired to brake into orbit, the probe slipped behind Mars 49 seconds early, and it never called home again.
+8. About 57 km up, when the lowest it could survive was about 80. It burned up in the air or skipped off into orbit round the Sun, and nobody knows which.
+9. Lockheed Martin's team in Colorado wrote the file in pounds, though the interface document both teams had agreed already said metric. The rule existed; nothing checked the file against it.
+10. It was in the name all along. Each push was too small to look wrong on any one day, and nine months of them carried a $125 million probe to 57 km above Mars. Small forces.
+```
+
+#### Candidate B
+```
+1. In 1999 NASA lost a $125 million spacecraft at Mars, and the investigators traced it to one ground file, named "Small Forces".
+2. For nine months it logged every little thruster puff the probe used to hold itself steady, and handed the numbers to the navigators in Pasadena.
+3. Every number in it was right. Every one was read about four and a half times too small.
+4. The file counted in pound-force seconds. The navigation software assumed newton-seconds, and one pound of force is 4.45 newtons.
+5. It wasn't a few. With one solar wing on one side, sunlight kept twisting the probe, so it puffed again and again, each nudge a little further than the maps showed, for nine months.
+6. Some navigators did. Their tracking kept disagreeing with the model and they said so, but never on the formal anomaly report, and a last optional course correction was discussed, then skipped.
+7. 23 September 1999: the engine fired to brake into orbit, the probe slipped behind Mars 49 seconds early, and it never called home again.
+8. About 57 km up, when the lowest it could survive was about 80. It burned up in the air or skipped off into orbit round the Sun, and nobody knows which.
+9. Lockheed Martin's team in Colorado wrote the file in pounds. The interface document both teams had agreed already demanded metric. The rule existed; nothing ever held the file up against it.
+10. It was in the name all along. Each push was too small to look wrong on any one day, and nine months of them carried a $125 million probe to 57 km above Mars. Small forces.
+```
+
+## Steps (for each pair)
+1. Write two pieces of evidence for A: specific lines and what they do or fail to do.
+2. Write two pieces of evidence for B in the same way.
+3. Only then give a verdict. "tie" is allowed when neither is clearly stronger.
+
+## Output
+Write exactly one JSON array (valid JSON, no code fences) with the Write tool to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/run/assemble/judge-lines-sonnet.json`
+One object per pair, in pair order:
+[{"pair": 1, "evidence_A": ["…", "…"], "evidence_B": ["…", "…"], "winner": "A|B|tie", "margin": "slight|clear|decisive"}, …]
+Then reply with only the word "done". Do not put the JSON in your reply.

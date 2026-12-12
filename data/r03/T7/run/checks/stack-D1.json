@@ -1,0 +1,34 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 4: 4 questions open (max 3)",
+    "line 5: 4 questions open (max 3)",
+    "line 6: 4 questions open (max 3)",
+    "line 7: 5 questions open (max 3)",
+    "end: 1 question(s) never paid off: ['Q5'] (allowed 0)"
+  ],
+  "soft_problems": [
+    "line 3: closes nothing",
+    "line 4: closes nothing",
+    "line 8: opens nothing",
+    "line 9: closes nothing"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    3,
+    4,
+    4,
+    4,
+    5,
+    2,
+    3,
+    1
+  ],
+  "diagram": "( ( ( ( )( )( ( ))) ( ))",
+  "unexpected_closes": 3,
+  "expected_closes": 1,
+  "vague_opens": 0,
+  "pointed_opens": 2,
+  "lines": 10
+}

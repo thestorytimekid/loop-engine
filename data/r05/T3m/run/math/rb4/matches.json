@@ -1,0 +1,10 @@
+{"matches": [
+{"id": "c11|Q3", "match": 5, "why": "line only says the way home was dropped as a one-way flight, with no clear matching option beyond hinting; it is a question about the rider, not a stated cut"},
+{"id": "c11|Q2", "match": 5, "why": "line does not say how the ship was built in four weeks"},
+{"id": "c12|Q3", "match": 5, "why": "line says it couldn't come back but gives no clear cut item"},
+{"id": "c12|Q2", "match": 5, "why": "line does not say how the ship was built in four weeks"},
+{"id": "c21|Q3", "match": 5, "why": "line is about dogs trained for a one-way seat, not what was cut"},
+{"id": "c21|Q2", "match": 5, "why": "line does not say how the ship was built in four weeks"},
+{"id": "c22|Q3", "match": 5, "why": "line is about doctors seeking a tough passenger, not what was cut"},
+{"id": "c22|Q2", "match": 5, "why": "line does not say how the ship was built in four weeks"}
+]}

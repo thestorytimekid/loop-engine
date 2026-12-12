@@ -1,0 +1,14 @@
+{
+  "ranked": [
+    "planner-A",
+    "planner-C",
+    "planner-B"
+  ],
+  "points": {
+    "planner-A": 2.0,
+    "planner-B": 0.0,
+    "planner-C": 1.0
+  },
+  "disagreements": 0,
+  "pairs_judged": 3
+}

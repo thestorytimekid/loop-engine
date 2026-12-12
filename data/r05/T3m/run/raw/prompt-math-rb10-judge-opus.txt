@@ -1,0 +1,256 @@
+# Pairwise judge brief
+
+You compare two pieces and choose the stronger one on a single criterion. Who wrote them doesn't matter. Being shown first or second means nothing: judges who favour whichever piece comes first are thrown out.
+
+## Criterion
+Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each line make sense the moment it lands, heard once? Does the ending land?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each line make sense the moment it lands, heard once? Does the ending land?"
+
+## The writer's taste
+Read `{SKILL_DIR}/taste.md` first. Where your own instinct disagrees with it, the file wins.
+
+## Context (may be empty)
+You are judging 6 pairs in this call. Judge each pair on its own; codenames are different in every pair. Each piece is a 10-line storytelling reel script, heard once at speaking pace.
+
+
+# Pair 1 of 6
+
+## Piece "Kestrel"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. About seven hours. Moscow's winters had trained her for everything except heat.
+```
+
+## Piece "Heron"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. A stray picked for winter, sealed inside an oven.
+```
+
+## Steps
+1. Two pieces of evidence about Kestrel. Each starts with an exact quote of at least 4 words copied from Kestrel, then says what it does or fails to do.
+2. The same for Heron, quoting Heron.
+3. Only then the verdict: "Kestrel", "Heron" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 2 of 6
+
+## Piece "Plover"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+
+## Piece "Wren"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. A stray picked for winter, sealed inside an oven.
+```
+
+## Steps
+1. Two pieces of evidence about Plover. Each starts with an exact quote of at least 4 words copied from Plover, then says what it does or fails to do.
+2. The same for Wren, quoting Wren.
+3. Only then the verdict: "Plover", "Wren" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 3 of 6
+
+## Piece "Lark"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked because Moscow winters couldn't kill her. Heat did, in five to seven hours.
+```
+
+## Piece "Swift"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. A stray picked for winter, sealed inside an oven.
+```
+
+## Steps
+1. Two pieces of evidence about Lark. Each starts with an exact quote of at least 4 words copied from Lark, then says what it does or fails to do.
+2. The same for Swift, quoting Swift.
+3. Only then the verdict: "Lark", "Swift" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 4 of 6
+
+## Piece "Rook"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+
+## Piece "Finch"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. About seven hours. Moscow's winters had trained her for everything except heat.
+```
+
+## Steps
+1. Two pieces of evidence about Rook. Each starts with an exact quote of at least 4 words copied from Rook, then says what it does or fails to do.
+2. The same for Finch, quoting Finch.
+3. Only then the verdict: "Rook", "Finch" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 5 of 6
+
+## Piece "Egret"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked because Moscow winters couldn't kill her. Heat did, in five to seven hours.
+```
+
+## Piece "Teal"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. About seven hours. Moscow's winters had trained her for everything except heat.
+```
+
+## Steps
+1. Two pieces of evidence about Egret. Each starts with an exact quote of at least 4 words copied from Egret, then says what it does or fails to do.
+2. The same for Teal, quoting Teal.
+3. Only then the verdict: "Egret", "Teal" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 6 of 6
+
+## Piece "Ibis"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked because Moscow winters couldn't kill her. Heat did, in five to seven hours.
+```
+
+## Piece "Osprey"
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+
+## Steps
+1. Two pieces of evidence about Ibis. Each starts with an exact quote of at least 4 words copied from Ibis, then says what it does or fails to do.
+2. The same for Osprey, quoting Osprey.
+3. Only then the verdict: "Ibis", "Osprey" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+## Output
+Write one JSON list, one object per pair in the order above, with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb10/verdicts-opus.json` (absolute path), then reply only "done". Fill in every field; keep `names`, `first`, `a`, `b`, `order` and `judge` exactly as given:
+```json
+[
+{"names": {"Heron": "c12", "Kestrel": "c11"}, "first": "Kestrel", "a": "c12", "b": "c11", "order": "ba", "judge": "opus", "evidence": {"Kestrel": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Heron": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Kestrel|Heron|tie", "margin": "slight|clear|decisive"},
+{"names": {"Wren": "c12", "Plover": "inc"}, "first": "Plover", "a": "c12", "b": "inc", "order": "ba", "judge": "opus", "evidence": {"Plover": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Wren": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Plover|Wren|tie", "margin": "slight|clear|decisive"},
+{"names": {"Swift": "c12", "Lark": "c21"}, "first": "Lark", "a": "c12", "b": "c21", "order": "ba", "judge": "opus", "evidence": {"Lark": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Swift": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Lark|Swift|tie", "margin": "slight|clear|decisive"},
+{"names": {"Finch": "c11", "Rook": "inc"}, "first": "Rook", "a": "c11", "b": "inc", "order": "ba", "judge": "opus", "evidence": {"Rook": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Finch": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Rook|Finch|tie", "margin": "slight|clear|decisive"},
+{"names": {"Teal": "c11", "Egret": "c21"}, "first": "Egret", "a": "c11", "b": "c21", "order": "ba", "judge": "opus", "evidence": {"Egret": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Teal": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Egret|Teal|tie", "margin": "slight|clear|decisive"},
+{"names": {"Osprey": "inc", "Ibis": "c21"}, "first": "Ibis", "a": "inc", "b": "c21", "order": "ba", "judge": "opus", "evidence": {"Ibis": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Osprey": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Ibis|Osprey|tie", "margin": "slight|clear|decisive"}
+]
+```

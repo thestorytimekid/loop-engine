@@ -1,0 +1,27 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "end: 1 question(s) never paid off: ['Q6'] (allowed 0)"
+  ],
+  "soft_problems": [
+    "line 6: takes a beat to land ('Her time was short' sits oddly beside the later 'about a week'; a listener has to work out it means she was doomed.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3,
+    3,
+    3,
+    1
+  ],
+  "diagram": "( ( )( )( ))( ( ( )( )( ))",
+  "unexpected_closes": 4,
+  "expected_closes": 2,
+  "vague_opens": 0,
+  "pointed_opens": 1,
+  "lines": 10
+}

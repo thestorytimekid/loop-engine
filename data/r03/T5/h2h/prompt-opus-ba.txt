@@ -1,0 +1,40 @@
+You are a judge. Compare two reel scripts (spoken to camera) on one criterion. Who wrote them doesn't matter. Being shown first or second means nothing.
+
+Criterion: Which piece keeps a viewer or reader moving to the end? At every line, does it pay off what they were holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each answer make sense the moment it lands? Does the ending land? Would it work spoken aloud in under a minute?
+
+## Piece "Kestrel"
+```
+1. Yesterday the postman brought me a letter for a man who drowned fifty years ago.
+2. Thomas Hale. Keeper of this lighthouse before me. Swept off the rocks in the storm of '74.
+3. They never found his body.
+4. Local postmark. Fresh stamp. Handwriting shaking like whoever wrote it was very old, or very scared.
+5. Inside, one line: 'I know you didn't drown, Thomas. I watched you swim to shore.'
+6. I've kept this light for fifty years, and nobody comes out here. Nobody.
+7. So whoever wrote this has been watching this island for half a century.
+8. I burned the letter. Locked the door. Checked the windows twice.
+9. But that's not what's keeping me up tonight.
+10. It's that nobody on this coast knows my real name is Thomas.
+```
+
+## Piece "Heron"
+```
+1. A letter came to Skerrymor lighthouse for Duncan Rae, drowned in nineteen seventy-six. It began: 'Thank you for your reply.'
+2. Agnes Kerr, the new keeper, found the rest in a shortbread tin in the stores. Fifty years of them, every one signed Mairi.
+3. November, seventy-six. Mairi was eight, with a burst appendix. Duncan rowed the doctor to her island through a gale, and rowed back alone.
+4. The doctor saved her. Two days later Duncan's boat turned up on the rocks. Nobody told her, so she wrote to thank him.
+5. Archie Bell, the next keeper, wrote back about the gannets nesting on the rock, and signed it Duncan.
+6. Inside the lid: five keepers' names in five different hands, and under them one rule. 'Answer by the first post after a gale.'
+7. Because Mairi only ever writes after a storm. And every letter asks the same thing: did everyone at the light get in safe?
+8. Agnes rang the island. Mairi's fifty-eight now. She's known since she was twelve, when she read his name on the harbour memorial.
+9. 'Whoever's on the light,' she said. Nobody ever asked if Duncan got in safe. She's been asking every keeper since.
+10. First post after the next gale, Agnes wrote back: everyone got in safe. For the first time in fifty years, it was signed Agnes.
+```
+
+Steps:
+1. Two pieces of evidence about Kestrel. Each starts with an exact quote of at least 4 words copied from Kestrel, then says what it does or fails to do.
+2. The same for Heron, quoting Heron.
+3. Only then the verdict: "Kestrel", "Heron" or "tie".
+
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T5/h2h/v-opus-ba.json`:
+{"judge":"opus","order":"ba","evidence":{"Kestrel":[{"quote":"...","note":"..."},{"quote":"...","note":"..."}],"Heron":[{"quote":"...","note":"..."},{"quote":"...","note":"..."}]},"winner":"Kestrel|Heron|tie","margin":"slight|clear|decisive"}
+Then reply with your verdict in one line.

@@ -1,0 +1,98 @@
+[
+ {
+  "a": "D2",
+  "b": "BASE",
+  "order": "ab",
+  "judge": "haiku",
+  "evidence_A": [
+   "Line 7 pays off line 6's cabin tear with a reveal the viewer didn't expect: 'Not the opening, though. Its square corner.'",
+   "Line 5 and line 6 build a concrete escalation (water tank, about 3,000 flights, cabin tears open) that keeps the question open until the mechanism lands in line 8."
+  ],
+  "evidence_B": [
+   "Line 1 gives a strong hook, but lines 4 to 9 mostly explain the mechanism in the order the viewer would expect, with few surprises.",
+   "Line 10 closes on a moral ('a lesson that cost lives to learn') rather than a sharper question, so the ending resolves instead of pulling the viewer on."
+  ],
+  "winner": "A",
+  "margin": "clear"
+ },
+ {
+  "a": "D2",
+  "b": "BASE",
+  "order": "ba",
+  "judge": "haiku",
+  "evidence_A": [
+   "Line 4 answers 'what did they do' with a concrete, surprising act: a whole Comet fuselage pumped up and down in a water tank.",
+   "Line 6-7 pay off the 'cracked, starting from a corner' hook at once: 'Because a sharp corner is where stress piles up' lands the moment it is heard."
+  ],
+  "evidence_B": [
+   "Line 6-7 sets a real twist: the cabin tears open, 'Not the opening, though. Its square corner.' The reveal recasts the viewer's assumption.",
+   "Line 10 ends on a personal callback ('That curve in the window beside your seat? That's Elba.') that raises the stakes and sends the viewer out with a sharper question."
+  ],
+  "winner": "A",
+  "margin": "slight"
+ },
+ {
+  "a": "D2",
+  "b": "BASE",
+  "order": "ab",
+  "judge": "opus",
+  "evidence_A": [
+   "Lines 2-3: 'Dozens of fixes later, Comets fly again' is immediately undercut by 'Sixteen days later, a second Comet breaks up' - the answer (fixes) fails and the stakes jump to an unexplained killer with both wrecks out of reach underwater.",
+   "Lines 7 and 10: 'Not the opening, though. Its square corner.' is a twist reveal that sharpens the question, and the ending 'That curve in the window beside your seat? That's Elba.' calls back to line 1 and lands personally. Weak spots: line 5 'To fly it without moving' and line 6 'counting its real ones' are compressed and take a beat to parse."
+  ],
+  "evidence_B": [
+   "Line 1: 'Aeroplane windows used to be square. Then planes started falling out of the sky.' is a strong hook, but it gives away the answer (square windows) at the start, so the later reveal in line 6 'Starting from a corner' lands as confirmation, not surprise.",
+   "Lines 7-10: three lines in a row explain stress concentration without raising any new question, and the ending 'It's a lesson that cost lives to learn' is a generic moral, not a payoff. Upside: every line is instantly clear."
+  ],
+  "winner": "A",
+  "margin": "clear"
+ },
+ {
+  "a": "D2",
+  "b": "BASE",
+  "order": "ba",
+  "judge": "opus",
+  "evidence_A": [
+   "Line 1 ('Aeroplane windows used to be square. Then planes started falling out of the sky.') opens a sharp, instantly clear loop that pulls the viewer forward to find the link.",
+   "Line 4's water-tank test is a vivid, unexpected turn that makes sense at once and raises the question of what it will reveal."
+  ],
+  "evidence_B": [
+   "Lines 2-3 escalate: fire is suspected, fixes are made, Comets fly again, then a second one breaks up sixteen days later. Each line pays off and raises the stakes, so the viewer can't leave.",
+   "Lines 7, 9 and 10 ('Not the opening, though. Its square corner.' / the Elba wreck split at a square window / 'That's Elba') give a surprising reveal, real-world confirmation and an ending that ties the window beside you back to the opening crash. By contrast, A's lines 7-9 sag into three lines of explanation with no new question, and its ending is a generic moral."
+  ],
+  "winner": "B",
+  "margin": "clear"
+ },
+ {
+  "a": "D2",
+  "b": "BASE",
+  "order": "ab",
+  "judge": "sonnet",
+  "evidence_A": [
+   "Lines 2-3 escalate the stakes: 'Dozens of fixes later, Comets fly again' is followed by a second Comet breaking up, with 'Both wrecks are underwater'. This resets the viewer's question to what really broke the plane, and why fixes failed.",
+   "Lines 7 and 10 pay off with a surprise and a callback: 'Not the opening, though. Its square corner.' reframes the answer, then 'That curve in the window beside your seat? That's Elba.' ties back to the opening and lands the ending on the viewer's own seat."
+  ],
+  "evidence_B": [
+   "Line 1 gives away the answer early ('windows used to be square'), and line 6 ('Starting from a corner') follows quickly, so the central reveal is predictable and arrives with little tension.",
+   "The ending (lines 9-10) is generic: 'A rounded corner spreads that stress' and 'a lesson that cost lives to learn' explain and moralise rather than open a sharper question. The water-tank setup in line 4 ('something wild') is the one intriguing beat, but the lines after it are plain explanation."
+  ],
+  "winner": "A",
+  "margin": "clear"
+ },
+ {
+  "a": "D2",
+  "b": "BASE",
+  "order": "ba",
+  "judge": "sonnet",
+  "evidence_A": [
+   "Line 1 opens a strong question (square windows, planes falling) and line 4 (Comet fuselage in a water tank, pumped up and down) gives a surprising, easy-to-follow answer that raises a bigger question: what cracked?",
+   "Lines 7-10 explain stress at a sharp corner clearly, but the corner is not tied to the window until the final line, and the ending ('a lesson that cost lives to learn') is generic and does not raise a sharper question or pay off line 1's stakes with a twist."
+  ],
+  "evidence_B": [
+   "Line 2-3 escalate the stakes (35 dead, fixes, then a second Comet 16 days later) and line 9 ('Raised from the seabed, Elba's wreck agrees. Its roof split at a square-cornered window') delivers a real payoff that confirms the test and was not predictable.",
+   "Line 10 ('That curve in the window beside your seat? That's Elba.') lands the ending by calling back to the opening crash; however lines 6-7 ('counting its real ones', 'Not the opening, though. Its square corner') are clunky and briefly confusing when they land."
+  ],
+  "winner": "B",
+  "margin": "slight"
+ }
+]

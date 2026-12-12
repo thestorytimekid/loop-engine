@@ -1,0 +1,69 @@
+# Forecaster brief
+
+You are a reader. You've only seen the lines shown for each question, nothing after them. For each question, spread **exactly 100 points** across its options, according to how likely you think each one is to be the real answer.
+
+Be honest. If you're sure, put most of the points on one option. If you're torn, spread them. "other" means "none of these".
+
+## Questions
+### c11: Why would a one-way ship want a rider off the street?
+Lines you have seen:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Sputnik 2 flew one-way. Why choose a rider off the street?
+Options:
+  0. Nobody would object or ask questions if a stray dog was lost, since no one owned it
+  1. Street dogs were cheap and easy to get, and there was no time to breed or buy a special animal
+  2. Street animals were already hardened to cold, hunger and hardship, so they would cope better with the flight
+  3. A stray would be less fussy and calmer about being confined and fed simple food
+  4. The ship had no way to bring the dog back, so a disposable animal made sense
+  5. Scientists wanted a mongrel because they were seen as hardier than purebreds
+  6. other
+### c12: Why pick a ship's only passenger off the street: nobody to miss, cheap, or tough?
+Lines you have seen:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Sputnik 2 couldn't come back. Its rider was chosen off the street.
+Options:
+  0. Nobody would miss a stray, so no owner or public would complain about the loss
+  1. Strays were free and plentiful, which saved time and money with a launch only weeks away
+  2. Street survivors were tougher and could handle cold, hunger and cramped conditions
+  3. Strays were used to being unwanted and would accept confinement calmly
+  4. Purebred or pet dogs were too valuable or too delicate to risk
+  5. It was a mix of all three, with the toughness argument used as the public reason
+  6. other
+### c21: Which of the three dogs gets the seat, and why that one?
+Lines you have seen:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The return trip. Three dogs trained for a one-way seat. Only one got it.
+Options:
+  0. The calmest dog, the one that stayed relaxed in the confinement tests
+  1. The smallest and lightest dog, because the cramped capsule had limited weight and space
+  2. The dog that handled the training best, such as centrifuge, noise and isolation tests
+  3. The healthiest and strongest dog, judged by doctors in physical checks
+  4. The dog the trainers liked most or bonded with, chosen by gut feeling
+  5. The one that was the most obedient or best behaved in training
+  6. other
+### c22: Who counts as the toughest passenger for a ship that can't come back?
+Lines you have seen:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The trip back. So doctors hunted for the toughest passenger they could find.
+Options:
+  0. A calm, even-tempered dog that would not panic in a tiny capsule
+  1. A small, light dog that fitted the cramped cabin and weight limit
+  2. A hardy stray used to cold, hunger and rough conditions
+  3. A dog with a strong heart and healthy body that handled stress tests
+  4. A patient, quiet dog that could sit still for days without barking or fidgeting
+  5. A dog that tolerated centrifuge spinning, loud noise and vibration best
+  6. other
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb4/f1.json`, then reply only "done". Each points list has one number per option, in the same order, with "other" last, and adds up to 100. One entry for every question above (c11, c12, c21, c22).
+```json
+{"forecasts": [{"id": "c11", "points": [40, 30, 10, 10, 5, 5]}]}
+```

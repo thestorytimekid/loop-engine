@@ -1,0 +1,46 @@
+# Loop parser brief
+
+You label a finished piece line by line: what each line pays off, and what question it leaves the reader holding. You judge structure only, not taste.
+
+## Definitions
+- **Open:** the line raises a question the reader now wants answered.
+  Example: "We found his car at the airport." opens "Why was his car at the airport?"
+- **Close:** the line answers a question an earlier line raised.
+  Example: "He'd bought a one-way ticket to Vegas." closes "Why the airport?"
+- **Both:** the line closes one question and opens another. This is the goal for most lines.
+- **Neither:** the line restates, explains or decorates without answering or raising anything.
+
+## Steps
+1. Read the piece below once, all the way through.
+2. Go line by line and keep a ledger of the open questions, labelled Q1, Q2 and so on.
+3. **Closes.** For each line, list the IDs it closes. Rate `close_quality`:
+   - "unexpected" if most readers would not have predicted this answer;
+   - "expected" if they would;
+   - "none" if the line closes nothing.
+   If the line answers a question only in part and leaves it open (common for the long loop), list it under `advances` instead of `closes`.
+4. **Opens.** Write the question the line opens as a literal question ending in "?". If you can't write one, it opens nothing. Rate `specificity`:
+   - "vague" if a reader couldn't name possible answers;
+   - "specific" if they could name 2-4;
+   - "pointed" if it's specific and close to 50/50.
+5. Name the **long loop**: the one question the whole piece is really about (usually opened in line 1 or 2, and paid off last, or left open). Put its ID in `long_loop`.
+6. At the end, list the questions still open.
+
+## The piece
+```
+1. In September 1999, one of the navigators flying NASA's Mars Climate Orbiter warned that it was coming in to Mars too low. Nobody acted.
+2. It wasn't a hunch. The orbiter was meant to pass 226 km above Mars. A week out, the team's own estimate had sunk to 150-170. A day out, it read 110.
+3. Below about 80 km, it wouldn't survive. On paper, 110 still cleared that with room to spare. But the number kept falling.
+4. There was one last chance: an optional engine burn called Trajectory Correction Maneuver 5. A meeting was called, and people in the room remember agreeing to fire it.
+5. It was never fired.
+6. On 23 September, the orbiter slipped behind Mars 49 seconds sooner than its height should have allowed, and was never heard from again.
+7. Later calculations put it about 57 km above the surface. Under the 80 km floor. Barely half the official 110. The navigator had been right.
+8. Lockheed Martin's ground software reported every thruster push in pound-force seconds. NASA's navigation software read each number as newton-seconds. Every nudge was 4.45 times harder than the books said.
+9. More than nine months of flight since launch on 11 December 1998, and the whole mission with it: $327.6 million.
+10. The navigator wasn't the only one. At least two had flagged the drift, and their warnings were dismissed because they hadn't filled in the form.
+```
+
+## Output
+Write exactly one JSON object (valid JSON, no code fences, no comments) with the Write tool to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/run/checks/parser-D2.json`
+ Use the parser schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`.
+Then reply with only the word "done". Do not put the JSON in your reply.

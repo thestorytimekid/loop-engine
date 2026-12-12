@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Why did the world's first jet airliner break apart in mid-air, and how many people died?", "next_line_guess": "The death toll, or the likely cause of the break-up.", "curiosity": 2, "swipe": false},
+{"i": 2, "held_question": "What caused the fire, and how were the Comets made safe enough to fly again?", "next_line_guess": "The details of the fixes, or how they tested them.", "curiosity": 2, "swipe": false},
+{"i": 3, "held_question": "Why did a second Comet break up near Naples, and was it the same fault as the first?", "next_line_guess": "The investigators' explanation for the second crash.", "curiosity": 3, "swipe": false},
+{"i": 4, "held_question": "What is the water tank for, and why would they build one around a Comet?", "next_line_guess": "A way of testing the plane on the ground, maybe simulating flight.", "curiosity": 3, "swipe": false},
+{"i": 5, "held_question": "What does the water-tank test reveal about the plane's structure?", "next_line_guess": "A count of cycles, or what the test eventually breaks.", "curiosity": 2, "swipe": false},
+{"i": 6, "held_question": "What tears the cabin open after about three thousand flights, and where?", "next_line_guess": "A specific spot on the cabin, probably a window.", "curiosity": 3, "swipe": false},
+{"i": 7, "held_question": "Why does the corner of that opening matter, and what does it do to the metal?", "next_line_guess": "Stress concentrates at the corner and a crack starts there.", "curiosity": 2, "swipe": false},
+{"i": 8, "held_question": "Did the wreck confirm the crack and fatigue mechanism, and what changed as a result?", "next_line_guess": "The wreck shows the same crack at a window, and a design change follows.", "curiosity": 2, "swipe": false},
+{"i": 9, "held_question": "What does the recovered wreck confirm, and what does it mean for the fix?", "next_line_guess": "The fix is to round the corners, which ties back to the window.", "curiosity": 2, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "Nothing further; the piece ends on the payoff.", "curiosity": 1, "swipe": false}
+]}

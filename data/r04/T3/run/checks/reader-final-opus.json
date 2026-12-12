@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "What happened to the stray? Did she survive?", "next_line_guess": "Her name was Laika, and nobody planned to bring her back.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 2, "held_question": "How did they build a ship in four weeks, and what did that rush cost?", "next_line_guess": "So engineers built it in a month, cutting corners.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 3, "held_question": "What had to go?", "next_line_guess": "The part that would bring her back.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 4, "held_question": "Who did they send, and how did she die?", "next_line_guess": "They picked a stray called Laika off the streets.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 5, "held_question": "How did she die, and what did they tell people?", "next_line_guess": "They trained her in tiny cages for weeks.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 6, "held_question": "How did she die, and how did the people who knew her live with it?", "next_line_guess": "Then she went up, and what happened next was a lie for decades.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 7, "held_question": "What really happened to her?", "next_line_guess": "That wasn't true.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 8, "held_question": "What killed her within hours?", "next_line_guess": "The cabin overheated.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 9, "held_question": "How does it end, what's the final point?", "next_line_guess": "She was chosen for cold, and died of heat.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "END", "curiosity": 1, "lost": false, "swipe": false}
+]}

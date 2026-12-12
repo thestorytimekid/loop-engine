@@ -1,0 +1,44 @@
+# Enumerator brief
+
+For each question below, list the possible answers a reader might expect, so they can be counted later.
+
+## The piece so far, up to the line that opens each question
+### c11: Why would a one-way ship want a rider off the street?
+Lines up to and including the line that opens it:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Sputnik 2 flew one-way. Why choose a rider off the street?
+
+### c12: Why pick a ship's only passenger off the street: nobody to miss, cheap, or tough?
+Lines up to and including the line that opens it:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Sputnik 2 couldn't come back. Its rider was chosen off the street.
+
+### c21: Which of the three dogs gets the seat, and why that one?
+Lines up to and including the line that opens it:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The return trip. Three dogs trained for a one-way seat. Only one got it.
+
+### c22: Who counts as the toughest passenger for a ship that can't come back?
+Lines up to and including the line that opens it:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The trip back. So doctors hunted for the toughest passenger they could find.
+
+
+## Steps, for each question
+1. Write 4 to 6 distinct, concrete answers a reasonable reader might expect, given only the lines before and including the one that opens the question. Make them genuinely different from each other, not reworded versions of one answer.
+2. Don't include the real answer just because you can guess it from outside knowledge. List what a reader would expect.
+3. "other" is always added automatically as a final option, so don't write it yourself.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb4/enum.json`, then reply only "done". One entry per question above (c11, c12, c21, c22); use the ids shown.
+```json
+{"questions": [{"id": "c11", "options": ["…", "…", "…", "…"]}]}
+```

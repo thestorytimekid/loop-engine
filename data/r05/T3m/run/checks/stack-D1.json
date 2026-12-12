@@ -1,0 +1,34 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 4: UNASKED, answers a question no earlier line raised out loud"
+  ],
+  "soft_problems": [
+    "line 2: closes nothing",
+    "line 2: opens nothing",
+    "line 3: closes nothing",
+    "line 4: closes nothing",
+    "line 4: opens nothing",
+    "line 5: closes nothing",
+    "line 7: opens nothing",
+    "line 9: opens nothing"
+  ],
+  "depth_by_line": [
+    1,
+    1,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3,
+    1,
+    0
+  ],
+  "diagram": "(  (  ( )( ) ( )) )",
+  "unexpected_closes": 2,
+  "expected_closes": 2,
+  "vague_opens": 0,
+  "pointed_opens": 2,
+  "lines": 10
+}

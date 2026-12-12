@@ -1,0 +1,1 @@
+{"lines": [{"i": 1, "closes": [], "opens": {"id": "Q1", "question": "a?", "specificity": "pointed"}}, {"i": 2, "closes": ["Q1 (partly)"], "close_quality": "unexpected", "opens": {"id": "Q2", "question": "b?", "specificity": "pointed"}}, {"i": 3, "closes": ["Q2", "Q1"], "close_quality": "unexpected", "opens": {}}]}

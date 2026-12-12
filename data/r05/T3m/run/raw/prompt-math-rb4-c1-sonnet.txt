@@ -1,0 +1,86 @@
+# Checker brief: planted and understood
+
+You check each listed line of the piece for two things.
+
+1. **Planted (0-3).** Looking back at the earlier lines, did they make room for this answer?
+   - 0: it comes from nowhere and feels made up.
+   - 1: it's possible, but nothing set it up.
+   - 2: it fits what came before.
+   - 3: in hindsight it feels inevitable.
+2. **Understood (true/false).** Restate the line in plain words, in one short sentence. Then compare your restatement with the intended meaning given. It's true if they mean the same thing.
+
+Several candidate versions of the same piece follow, each differing only in line 4. Check line 4 of each candidate separately, using only the lines of that candidate.
+
+## Candidate c11
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Sputnik 2 flew one-way. Why choose a rider off the street?
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+Line to check: line 4: "The way home. Sputnik 2 flew one-way. Why choose a rider off the street?"
+  Intended meaning: A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.
+
+## Candidate c12
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Sputnik 2 couldn't come back. Its rider was chosen off the street.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+Line to check: line 4: "The way home. Sputnik 2 couldn't come back. Its rider was chosen off the street."
+  Intended meaning: A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.
+
+## Candidate c21
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The return trip. Three dogs trained for a one-way seat. Only one got it.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+Line to check: line 4: "The return trip. Three dogs trained for a one-way seat. Only one got it."
+  Intended meaning: A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.
+
+## Candidate c22
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The trip back. So doctors hunted for the toughest passenger they could find.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+```
+Line to check: line 4: "The trip back. So doctors hunted for the toughest passenger they could find."
+  Intended meaning: A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb4/c1.json`, then reply only "done". One entry per candidate; `i` is the candidate id.
+```json
+{"checks": [{"i": "c11", "planted": 2, "restated": "…", "understood": true}]}
+```

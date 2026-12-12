@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "hard_problems": [],
+  "soft_problems": [
+    "line 7: opens nothing",
+    "line 8: closes nothing",
+    "line 10: opens nothing",
+    "line 5: takes a beat to land (The bare fragment 'Iris.' at the end has to be connected back to the girl he saved before it clicks.)",
+    "line 11: takes a beat to land (A listener has to work out why Ada bins the truth and signs her own name rather than Tom's.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    1,
+    2,
+    2,
+    1,
+    0
+  ],
+  "diagram": "( ( )( ( )( )( )) ( )( ) )",
+  "unexpected_closes": 5,
+  "expected_closes": 2,
+  "vague_opens": 0,
+  "pointed_opens": 3,
+  "lines": 11
+}

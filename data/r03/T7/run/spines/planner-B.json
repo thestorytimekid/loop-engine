@@ -1,0 +1,109 @@
+{
+  "angle": "the object: tell it through one concrete thing (an object, a number, a document, a place) that carries the whole story, and reveal what it really means last. Object chosen: the ground software file named \"Small Forces\".",
+  "story": {
+    "person": "The navigators at NASA's Jet Propulsion Laboratory in Pasadena steering the Mars Climate Orbiter, and the Lockheed Martin engineers in Colorado whose ground file fed them data.",
+    "moment": "23 September 1999: the orbit-insertion burn, when the probe slipped behind Mars 49 seconds early and never called home.",
+    "stakes": "A spacecraft costing about $125 million, nine months of flight, and the first Mars weather satellite.",
+    "turn": "The killer wasn't one big blunder at Mars. It was a file of tiny thruster readings, each correct in pounds but read as newtons, too small to look wrong on any single day."
+  },
+  "long_loop": {
+    "question": "How could a file called \"Small Forces\" lose a $125 million spacecraft?",
+    "payoff": "Because its name was the whole story: every thruster push it recorded was small, each one under-counted by a factor of 4.45 (pound-force seconds read as newton-seconds), too small to look wrong on any one day, but repeated over a nine-month trip until the probe passed about 57 km above Mars, below the roughly 80 km it could survive. The forces were small, and that is exactly why nobody caught them.",
+    "ending": "close"
+  },
+  "reader_predictions": [
+    "Someone mixed up metric and imperial (the famous version; get there early, then twist what it actually means).",
+    "It was one big calculation error made on the day, at Mars.",
+    "A careless engineer or a single typo was to blame.",
+    "Nobody noticed anything until the probe vanished.",
+    "The probe crashed into the surface.",
+    "NASA had no rule about which units to use."
+  ],
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "In 1999 NASA lost the Mars Climate Orbiter, about $125 million of spacecraft, and investigators traced it to one ground software file, named \"Small Forces\".",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "How could a file called \"Small Forces\" lose a $125 million spacecraft?", "w": 2},
+      "held_back": ["what the file recorded", "the units mix-up", "who wrote the file and who read it", "what happened at Mars", "what the file's name really means"]
+    },
+    {
+      "i": 2,
+      "beat": "The file logged every small thruster firing the probe made to keep itself pointed during its nine-month trip, and passed those pushes to the navigators in Pasadena so they could plot its path. (Partly answers Q1: what the file was.)",
+      "closes": [],
+      "opens": {"id": "Q2", "question": "What was wrong with the numbers in it?", "w": 1},
+      "held_back": ["that the numbers were correct", "the units", "the factor of 4.45", "how many firings there were"]
+    },
+    {
+      "i": 3,
+      "beat": "Nothing, on their own terms: every number was correct, and every number was read about four and a half times too small. (Confirm, then twist: the reader expects a wrong number and gets a right one read wrong.)",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "How can a correct number be read four and a half times too small?", "w": 2},
+      "held_back": ["pounds versus newtons", "who wrote it in which unit", "that a written rule already required metric"]
+    },
+    {
+      "i": 4,
+      "beat": "The file gave the thruster pushes in pound-force seconds; the navigation software assumed newton-seconds. One pound of force is 4.45 newtons, so every push was under-counted by that factor.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "How far off course can a handful of tiny puffs really push a spacecraft?", "w": 2},
+      "held_back": ["that the probe fired these far more often than planned", "the final altitude", "whether anyone saw the drift"]
+    },
+    {
+      "i": 5,
+      "beat": "It wasn't a handful. The probe was lopsided, with a single solar wing on one side, so sunlight kept twisting it and it fired these small puffs far more often than planned; each one nudged it a little further than the navigators thought, for nine months.",
+      "closes": ["Q4"],
+      "opens": {"id": "Q5", "question": "Did anyone on the ground notice the probe drifting?", "w": 2},
+      "held_back": ["that navigators did notice", "why their worry went nowhere", "what happened at Mars"]
+    },
+    {
+      "i": 6,
+      "beat": "Some navigators did: their tracking kept disagreeing with the model and they raised it, but informally, without the formal anomaly report, and an optional final course correction was discussed and not made.",
+      "closes": ["Q5"],
+      "opens": {"id": "Q6", "question": "What happened when the probe reached Mars?", "w": 3},
+      "held_back": ["the 49-second early loss of signal", "the altitude", "who was blamed"]
+    },
+    {
+      "i": 7,
+      "beat": "On 23 September 1999 it fired its engine to drop into orbit and slipped behind Mars 49 seconds earlier than expected. It never called home again. (Partly answers Q1: the file's error showed up as a probe that was too low.)",
+      "closes": ["Q6"],
+      "opens": {"id": "Q7", "question": "How low was it really flying?", "w": 3},
+      "held_back": ["57 km against the roughly 80 km it could survive", "whose file it was", "what the name means"]
+    },
+    {
+      "i": 8,
+      "beat": "About 57 km above the surface; the lowest it could survive was about 80. It was destroyed in the atmosphere or skipped off into orbit around the Sun, and no one knows which.",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "Whose mistake was it?", "w": 3},
+      "held_back": ["Lockheed Martin wrote the file", "the interface document already required metric", "why no check caught it"]
+    },
+    {
+      "i": 9,
+      "beat": "Lockheed Martin's team in Colorado wrote the file in pounds, even though the interface document agreed between the two teams already required metric units. The rule existed; the file broke it, and nothing compared the two. (Reverse: not a missing rule, not one careless person.)",
+      "closes": ["Q8"],
+      "opens": {"id": "Q9", "question": "If the rule was already written down, why did nobody catch the file breaking it?", "w": 3},
+      "held_back": ["what the file's name really means: the forces were too small to look wrong"]
+    },
+    {
+      "i": 10,
+      "beat": "Because the file's name was the answer all along: small forces. Each push was too small to look wrong on any single day, and nobody checks a rounding error; added up over nine months, they put a spacecraft 57 km above Mars. (Reframe and callback to the name in line 1; closes the long loop.)",
+      "closes": ["Q9", "Q1"],
+      "opens": null,
+      "held_back": []
+    }
+  ],
+  "self_check": {
+    "every_line_but_last_opens": true,
+    "every_line_but_first_closes": "Line 2 advances Q1 in part (what the file was) rather than fully closing a question; every line from 3 to 10 closes one outright.",
+    "max_open_at_once": 2,
+    "all_paid_off": true,
+    "fact_notes": [
+      "Mars Climate Orbiter lost 23 September 1999 during orbit insertion; signal lost about 49 seconds earlier than expected.",
+      "Spacecraft cost about $125 million (mission total about $327.6 million).",
+      "Mishap Investigation Board root cause: failure to use metric units in the coding of a ground software file, \"Small Forces\", used in trajectory models.",
+      "Lockheed Martin's file output thruster impulse in pound-force seconds; JPL navigation software expected newton-seconds as the Software Interface Specification required. 1 lbf = 4.45 N.",
+      "The firings were angular momentum desaturation events; the asymmetric single solar array made them more frequent than planned.",
+      "Navigators saw discrepancies and raised concerns informally; no formal Incident Surprise Anomaly report was filed; an optional fifth trajectory correction manoeuvre was considered and not executed.",
+      "Estimated closest approach about 57 km against a minimum survivable altitude of about 80 km; the probe was destroyed or skipped into solar orbit."
+    ]
+  }
+}

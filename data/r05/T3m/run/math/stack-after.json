@@ -1,0 +1,34 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 5: EMPTY STACK, the reader has nothing left to wait for",
+    "line 9: EMPTY STACK, the reader has nothing left to wait for"
+  ],
+  "soft_problems": [
+    "line 2: closes nothing",
+    "line 5: opens nothing",
+    "line 6: closes nothing",
+    "line 9: opens nothing",
+    "line 10: closes nothing",
+    "line 4: takes a beat to land (Sputnik 2 is unexplained and 'whoever' sounds like a person, so the listener has to work out what 'the way home' being cut means.)",
+    "line 9: takes a beat to land (A listener has to connect a rocket stage that never came loose to the cabin overheating.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    2,
+    0,
+    1,
+    2,
+    2,
+    0,
+    0
+  ],
+  "diagram": "( ( )( )( )) ( ( )( ))",
+  "unexpected_closes": 4,
+  "expected_closes": 1,
+  "vague_opens": 0,
+  "pointed_opens": 1,
+  "lines": 10
+}

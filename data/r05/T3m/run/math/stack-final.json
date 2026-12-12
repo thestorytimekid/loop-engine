@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "hard_problems": [],
+  "soft_problems": [
+    "line 2: closes nothing",
+    "line 6: closes nothing",
+    "line 6: opens nothing",
+    "line 9: opens nothing",
+    "line 4: takes a beat to land (Fragment 'The way home' needs a moment to connect to 'something had to go'; 'Sputnik 2' is unexplained.)",
+    "line 9: takes a beat to land ('A rocket stage never came loose' is jargon a listener must unpack on one hearing.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    0
+  ],
+  "diagram": "( ( )( )( )(  ( )( ) ))",
+  "unexpected_closes": 4,
+  "expected_closes": 2,
+  "vague_opens": 0,
+  "pointed_opens": 3,
+  "lines": 10
+}

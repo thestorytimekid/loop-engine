@@ -1,0 +1,153 @@
+# Forecaster brief
+
+You are a reader. You've only seen the lines shown for each question, nothing after them. For each question, spread **exactly 100 points** across its options, according to how likely you think each one is to be the real answer.
+
+Be honest. If you're sure, put most of the points on one option. If you're torn, spread them. "other" means "none of these".
+
+## Questions
+### Q1: What happened to the street stray who orbited Earth?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+Options:
+  0. She was sent up to orbit and never returned; she died in space
+  1. She came back alive and was celebrated as a hero
+  2. She orbited for a few days and then the craft burned up on re-entry
+  3. She became a Soviet propaganda symbol and was honoured with statues and stamps
+  4. She survived in orbit for weeks until her oxygen ran out
+  5. other
+### Q2: How did they get a ship built in four weeks?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+Options:
+  0. They skipped safety testing and built it from spare parts of earlier rockets
+  1. Engineers worked round the clock in shifts, with no rest
+  2. They reused the design of Sputnik 1 and adapted it
+  3. They cut corners by dropping everything non-essential from the design
+  4. Khrushchev threatened engineers with punishment if they missed the deadline
+  5. other
+### Q3: What had to go?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+Options:
+  0. The re-entry system and heat shield for returning home
+  1. Safety checks and testing
+  2. The life-support system
+  3. Most of the scientific instruments
+  4. Comfort features such as padding and room for the passenger
+  5. other
+### Q4: Who would be sent up on a one-way trip?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+Options:
+  0. A dog
+  1. A monkey
+  2. A human cosmonaut volunteer
+  3. A rabbit or other small animal
+  4. A mouse or rat
+  5. other
+### Q5: Would a street dog's toughness against hunger and cold help her in orbit?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+Options:
+  0. Yes, strays were hardier and coped better than pedigree dogs
+  1. No, hunger and cold had nothing to do with the dangers of spaceflight
+  2. Partly, she coped with confinement and poor food but not with stress or heat
+  3. It made her easy to find, cheap and disposable rather than better suited
+  4. It helped her tolerate the cramped, cold cabin
+  5. other
+### Q7: Was that account true?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+Options:
+  0. No, she actually died much sooner than claimed
+  1. No, she lived much longer than claimed
+  2. Yes, she lasted about a week and died painlessly
+  3. No, she did not die painlessly; she suffered
+  4. Yes, though the details were exaggerated
+  5. other
+### Q8: How did she die within hours?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+Options:
+  0. Overheating in the cabin
+  1. Stress and panic from the launch
+  2. Lack of oxygen
+  3. A fault with the life-support system
+  4. Radiation exposure
+  5. other
+### Q9: How long did she last in that heat?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+Options:
+  0. Only a few minutes
+  1. A few hours
+  2. About a day
+  3. Several days
+  4. About a week, as first claimed
+  5. other
+### LL@4: What happened to the street stray who orbited Earth?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+Options:
+  0. She was sent up to orbit and never returned; she died in space
+  1. She came back alive and was celebrated as a hero
+  2. She orbited for a few days and then the craft burned up on re-entry
+  3. She became a Soviet propaganda symbol and was honoured with statues and stamps
+  4. She survived in orbit for weeks until her oxygen ran out
+  5. other
+### LL@7: What happened to the street stray who orbited Earth?
+Lines you have seen:
+1. In 1957, the first living thing to orbit Earth was a Moscow street stray.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+Options:
+  0. She was sent up to orbit and never returned; she died in space
+  1. She came back alive and was celebrated as a hero
+  2. She orbited for a few days and then the craft burned up on re-entry
+  3. She became a Soviet propaganda symbol and was honoured with statues and stamps
+  4. She survived in orbit for weeks until her oxygen ran out
+  5. other
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/f2.json`, then reply only "done". Each points list has one number per option, in the same order, with "other" last, and adds up to 100. Include one entry for every question above (Q1, Q2, Q3, Q4, Q5, Q7, Q8, Q9, LL@4, LL@7).
+```json
+{"forecasts": [{"id": "Q2", "points": [40, 30, 10, 10, 5, 5]}]}
+```

@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Why did the world's first jet airliner break apart in mid-air?", "next_line_guess": "A first cause or suspect is named, perhaps a design flaw.", "curiosity": 2, "swipe": false},
+{"i": 2, "held_question": "What actually caused the break-up, given investigators only suspect fire?", "next_line_guess": "The real cause is found and the fixes follow.", "curiosity": 2, "swipe": false},
+{"i": 3, "held_question": "Why did a second Comet break up, and why does it matter that both wrecks are underwater?", "next_line_guess": "Engineers try to recreate the failure to find the cause.", "curiosity": 3, "swipe": false},
+{"i": 4, "held_question": "What does a water tank test, and will it reproduce the crash?", "next_line_guess": "The tank fills and drains to mimic flight cycles.", "curiosity": 3, "swipe": false},
+{"i": 5, "held_question": "Will the test aircraft break under the water cycles, and where?", "next_line_guess": "It fails at a window or somewhere in the cabin.", "curiosity": 3, "swipe": false},
+{"i": 6, "held_question": "Where exactly does the cabin tear, and why there?", "next_line_guess": "It tears at a specific corner, probably a window.", "curiosity": 3, "swipe": false},
+{"i": 7, "held_question": "Why does a square corner fail when the others would not?", "next_line_guess": "Stress concentrates at the corner and cracks grow.", "curiosity": 2, "swipe": false},
+{"i": 8, "held_question": "none", "next_line_guess": "The recovered wreck confirms the test result.", "curiosity": 1, "swipe": false},
+{"i": 9, "held_question": "none", "next_line_guess": "A closing line about the fix, or about the plane people fly today.", "curiosity": 1, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "No further lines (END).", "curiosity": 1, "swipe": false}
+]}

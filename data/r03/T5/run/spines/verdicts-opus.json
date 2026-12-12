@@ -1,0 +1,47 @@
+[
+  {
+    "a": "planner-A",
+    "b": "planner-B",
+    "order": "ba",
+    "evidence_A": [
+      "Line 10 lands the one-word 'Yes.' copied under 'Wish me luck.' (line 3), a clean callback that closes the long loop with real emotional weight. But the mechanism behind it (a letter lost in a sorting office for fifty years, line 5) is one of the first guesses a stranger would make, so the long-loop payoff is partly predictable.",
+      "The middle questions don't climb in stakes: Q4 'Where had his letter been?' is logistics, and line 9 ('One sheet. One word.') only opens 'Which word?', a stall that adds a beat without raising anything. Q7 ('why send it to the lighthouse, not his grave?') is the one middle question whose answer ('He was owed a reply, not flowers') sharpens what's at stake."
+    ],
+    "evidence_B": [
+      "The ledger climbs hard. Line 4's request (flash three times) opens Q4 'What would it cost her?', and line 5 answers 'Her job ... weeks from her pension'. Then 'Did she get away with it?' gets 'No' (line 7), and 'Did Davey even see it?' gets 'He counted out loud to three ... and died before morning' (line 8). Each answer is a real cost and leaves a heavier question.",
+      "The long-loop payoff, that he wasn't writing to the dead because he never knew Tom died (line 10), flips the premise and isn't an obvious guess. Line 9's 'Glad she was wrong' tips it a little early, and the Mair-pension thread pulls slightly off Q1, but the reframe still lands and ties back to the three flashes."
+    ],
+    "winner": "B",
+    "margin": "clear"
+  },
+  {
+    "a": "planner-A",
+    "b": "planner-C",
+    "order": "ba",
+    "evidence_A": [
+      "Line 1's 'Thank you for your reply.' turns the topic into an impossible question that's hard to scroll past ('How is a dead man still answering his letters?'). The payoff comes as a double reversal: first keepers have been writing as Duncan (line 5), then Mairi has known since she was twelve and has been looking after the keepers all along (lines 8-9). Few viewers would guess that, and it changes how the whole story reads.",
+      "Some middle links are puzzle-stakes rather than rising stakes. Q5 'Who kept the lie going after Archie left?' and Q6 'Why after a gale?' add mechanism, not danger. The Q1 bookkeeping is muddled too: it is marked closed at lines 2, 5, 9 and 10. Line 7's 'Did everyone at the light get in safe?' does set up the line 9 reversal well."
+    ],
+    "evidence_B": [
+      "The cost escalates sharply from lines 4-8: the request, then job and pension, then the choice, then getting caught, then Davey dying after counting to three. Each answer leaves a heavier question.",
+      "The long-loop reveal (he never knew Tom died, line 10) is a good reframe, but line 9 ('He's thanking Tom as if Tom lived through it') gives most of it away before the last line. Lines 5-7 also follow Mair's pension rather than the question of why someone writes to the dead."
+    ],
+    "winner": "A",
+    "margin": "slight"
+  },
+  {
+    "a": "planner-B",
+    "b": "planner-C",
+    "order": "ba",
+    "evidence_A": [
+      "The hook 'Thank you for your reply.' (line 1) makes the long loop a true impossibility, and the payoff reverses twice: keepers have been answering as Duncan (line 5), and Mairi knew all along and was writing to look after them ('The keepers thought they were looking after her; she was looking after them', line 9). A stranger wouldn't guess it.",
+      "Line 10 closes on the rule from line 6 ('first post after a gale') and has Agnes sign her own name, which pays off the whole ledger. Q5 and Q6 are mechanism questions more than stakes-raisers, so the middle climbs more slowly than it could."
+    ],
+    "evidence_B": [
+      "The 'Yes.' under 'Wish me luck.' (line 10) is a moving close, but the explanation (a letter lost in the Kirkwall sorting office, line 5) is close to the first thing a viewer would guess, so the long loop's payoff is weaker on surprise.",
+      "Stakes stay flat in the middle: Q4 'Where had his letter been?' is logistics, and line 9 ('One sheet. One word.') opens only 'Which word?', which delays the answer without raising anything. Line 7 (she thought he'd fled her, then married someone else) adds weight but doesn't sharpen the question."
+    ],
+    "winner": "A",
+    "margin": "clear"
+  }
+]

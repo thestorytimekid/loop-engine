@@ -1,0 +1,12 @@
+{"lines": [
+{"i":1,"held_question":"Why would square windows make planes fall out of the sky?","next_line_guess":"A famous jet crash was traced to the window shape.","curiosity":2,"swipe":false},
+{"i":2,"held_question":"What went wrong with the Comet?","next_line_guess":"Some of them crashed mysteriously.","curiosity":2,"swipe":false},
+{"i":3,"held_question":"Why did they break apart in mid-air?","next_line_guess":"Investigators looked into what was failing.","curiosity":3,"swipe":false},
+{"i":4,"held_question":"What did the water tank test show?","next_line_guess":"The fuselage cracked after many cycles.","curiosity":3,"swipe":false},
+{"i":5,"held_question":"Where does the swelling and shrinking make it crack?","next_line_guess":"It cracked at the window corners.","curiosity":2,"swipe":false},
+{"i":6,"held_question":"Which corner did it start from, the window corner?","next_line_guess":"The corner of a square window.","curiosity":3,"swipe":false},
+{"i":7,"held_question":"So the square window corners were the weak point?","next_line_guess":"That is why windows are now rounded.","curiosity":2,"swipe":false},
+{"i":8,"held_question":"none","next_line_guess":"Rounded windows fix this.","curiosity":1,"swipe":false},
+{"i":9,"held_question":"none","next_line_guess":"A closing line about looking at the window next time you fly.","curiosity":1,"swipe":false},
+{"i":10,"held_question":"none","next_line_guess":"End.","curiosity":0,"swipe":false}
+]}

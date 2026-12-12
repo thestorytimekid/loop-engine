@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "hard_problems": [],
+  "soft_problems": [
+    "line 2: closes nothing",
+    "line 6: closes nothing",
+    "line 6: opens nothing",
+    "line 9: takes a beat to land (A listener hears 'a rocket stage never came loose' and has to work out that this left the cabin without cooling or separation.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    0
+  ],
+  "diagram": "( ( ( ))( )(  ( )( )( )))",
+  "unexpected_closes": 4,
+  "expected_closes": 1,
+  "vague_opens": 0,
+  "pointed_opens": 2,
+  "lines": 10
+}

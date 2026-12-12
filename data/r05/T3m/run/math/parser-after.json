@@ -1,0 +1,167 @@
+{
+ "lines": [
+  {
+   "label": "open",
+   "closes": [],
+   "advances": [],
+   "close_quality": "none",
+   "opens": {
+    "id": "Q1",
+    "question": "Why did being homeless get her the seat?",
+    "specificity": "specific",
+    "trigger": "got the seat for being homeless"
+   },
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 1
+  },
+  {
+   "label": "open",
+   "closes": [],
+   "advances": [],
+   "close_quality": "none",
+   "opens": {
+    "id": "Q2",
+    "question": "Why did Khrushchev want a ship built so fast?",
+    "specificity": "specific",
+    "trigger": "Khrushchev wanted one, fast"
+   },
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 2
+  },
+  {
+   "label": "both",
+   "closes": [
+    "Q2"
+   ],
+   "advances": [],
+   "close_quality": "expected",
+   "opens": {
+    "id": "Q3",
+    "question": "What had to be cut to make the deadline?",
+    "specificity": "specific",
+    "trigger": "Something had to go"
+   },
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 3
+  },
+  {
+   "label": "both",
+   "closes": [
+    "Q3"
+   ],
+   "advances": [],
+   "close_quality": "unexpected",
+   "opens": {
+    "id": "Q4",
+    "question": "Who or what would ride Sputnik 2 up?",
+    "specificity": "specific",
+    "trigger": "never coming down"
+   },
+   "answers_unasked": false,
+   "lands": "after a beat",
+   "lands_why": "Sputnik 2 is unexplained and 'whoever' sounds like a person, so the listener has to work out what 'the way home' being cut means.",
+   "i": 4
+  },
+  {
+   "label": "close",
+   "closes": [
+    "Q4",
+    "Q1"
+   ],
+   "advances": [],
+   "close_quality": "unexpected",
+   "opens": null,
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 5
+  },
+  {
+   "label": "open",
+   "closes": [],
+   "advances": [],
+   "close_quality": "none",
+   "opens": {
+    "id": "Q5",
+    "question": "How did Laika's flight end?",
+    "specificity": "specific",
+    "trigger": "to say goodbye"
+   },
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 6
+  },
+  {
+   "label": "both",
+   "closes": [],
+   "advances": [
+    "Q5"
+   ],
+   "close_quality": "none",
+   "opens": {
+    "id": "Q6",
+    "question": "Was Moscow's account true?",
+    "specificity": "pointed",
+    "trigger": "Moscow told the world"
+   },
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 7
+  },
+  {
+   "label": "both",
+   "closes": [
+    "Q6"
+   ],
+   "advances": [
+    "Q5"
+   ],
+   "close_quality": "unexpected",
+   "opens": {
+    "id": "Q7",
+    "question": "What killed her within hours?",
+    "specificity": "specific",
+    "trigger": "she'd died within hours"
+   },
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 8
+  },
+  {
+   "label": "close",
+   "closes": [
+    "Q7",
+    "Q5"
+   ],
+   "advances": [],
+   "close_quality": "unexpected",
+   "opens": null,
+   "answers_unasked": false,
+   "lands": "after a beat",
+   "lands_why": "A listener has to connect a rocket stage that never came loose to the cabin overheating.",
+   "i": 9
+  },
+  {
+   "label": "neither",
+   "closes": [],
+   "advances": [],
+   "close_quality": "none",
+   "opens": null,
+   "answers_unasked": false,
+   "lands": "at once",
+   "lands_why": "",
+   "i": 10
+  }
+ ],
+ "long_loop": "Q5",
+ "open_at_end": []
+}

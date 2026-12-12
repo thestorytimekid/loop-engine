@@ -1,0 +1,98 @@
+[
+ {
+  "a": "planner-A",
+  "b": "planner-B",
+  "order": "ab",
+  "judge": "j1",
+  "evidence_A": [
+   "Long loop 'What tore the world's first jet airliner apart in mid-air?' is a real mystery with 35 dead that a stranger would stop for. The payoff (the rounded window beside your seat is the answer to Elba, and a whole Comet was 'flown' in a water tank) is not something the reader would guess.",
+   "Stakes climb through the ledger: line 2 gives a false answer (fire) and the Comets fly again, line 3 the second crash 'about two weeks' later answers it with a worse question, then how to investigate wrecks under the sea, then the water tank. Each answer raises a bigger or stranger question rather than a smaller one."
+  ],
+  "evidence_B": [
+   "Long loop 'How could the corner of a window break apart a whole airliner?' is intriguing and concrete, but the opening beat already says the rounded corners exist because of two crashes, so the shape of the answer is given away at line 1.",
+   "Ledger questions drift downward into explanation: 'Which airliners and when?', 'Why did the Comet suffer when propeller planes were pressurised too?', 'What does a small squeeze do to metal?'. Each answer opens a narrower how-it-works question, not a higher-stakes one. Only the final 'is round just stronger?' twist lifts it."
+  ],
+  "winner": "A",
+  "margin": "clear"
+ },
+ {
+  "a": "planner-A",
+  "b": "planner-C",
+  "order": "ab",
+  "judge": "j1",
+  "evidence_A": [
+   "The mystery opens with deaths and ends with the reader's own window, a payoff they would not guess. The false fire fix followed by the second crash is a genuine escalation of stakes, with a wrong answer that raises the cost of being wrong.",
+   "Mid-ledger beats are more procedural: 'how many flights before it gave?' and 'where did the tear start?' are lower-stakes plain next-steps. Line 2 also closes nothing, which the plan itself admits is a soft spot."
+  ],
+  "evidence_B": [
+   "Ledger has a strong turn at line 4 ('Has a corner ever actually brought a plane down?') that moves from physics to lives lost, and a real twist at line 9: the Comet's corners were already slightly rounded, so 'round' alone was not the answer. That is a good unguessable payoff.",
+   "Long loop 'How can the air inside the cabin decide a window's shape?' is abstract and an explainer-ish hook, weaker than a disaster mystery. Line 2 'closes Q1 (partly)' is loose bookkeeping, and the early lines (pressure, fatigue, corners) answer small questions with small questions before the stakes arrive at line 4."
+  ],
+  "winner": "A",
+  "margin": "slight"
+ },
+ {
+  "a": "planner-B",
+  "b": "planner-C",
+  "order": "ab",
+  "judge": "j1",
+  "evidence_A": [
+   "Long loop 'How could the corner of a window break apart a whole airliner?' is a concrete, vivid question, planted at line 1 and held to line 10, with a satisfying payoff: the rounded corner gives a crack nowhere to start, so the fatal flight never comes.",
+   "The ledger mostly steps down into mechanism (why not propeller planes, what a squeeze does to metal, why the corner). Stakes stay flat after the crash is mentioned at line 2, and the opener gives away that the crashes caused the round windows."
+  ],
+  "evidence_B": [
+   "Ledger raises stakes in stages: can the push hurt metal, where does the crack start, has a corner ever downed a plane, what happened to the Comet, how do you find out over the sea. Each answer lifts the next question's weight, ending on a twist the reader would bet against (the Comet's corners were already rounded).",
+   "Long loop (air inside, not wind outside, shapes the window) is a good counterintuitive claim but is less gripping as a question than a window corner breaking an airliner. Line 2 'closes Q1 (partly)' is loose, and its twist leans on a contestable framing of the Comet's windows."
+  ],
+  "winner": "B",
+  "margin": "slight"
+ },
+ {
+  "a": "planner-A",
+  "b": "planner-B",
+  "order": "ba",
+  "judge": "j2",
+  "evidence_A": [
+   "Line 4 to 5 ('If the window corner was the weak spot, why did it survive thousands of flights?' answered with 'no single flight was the danger') is a real escalation: the answer turns a solved-seeming question into a deeper one, and line 9-10's 'is a round window just stronger? Not on any one flight' delivers a payoff most readers would not guess.",
+   "Lines 7-8 escalate cleanly from 'what does repeated squeezing do' to 'why the corner and not anywhere else', and each answer narrows toward the mechanism, so the long loop LL stays live until line 10."
+  ],
+  "evidence_B": [
+   "The long loop 'What tore the world's first jet airliner apart in mid-air?' opens on a dated disaster with 35 dead and gives nothing away, whereas planner-B's line 1 already says the corners caused it, so its long loop ('how could a window corner do that?') is half-spoiled before it starts.",
+   "Line 2's false answer (fire, fixes made, Comets flying again) followed by line 3's second crash raises the stakes sharply: the answer makes things worse and opens a harder question. The payoff then lands on 'the curve beside your seat is the answer to Elba', a link the reader would not predict. planner-B's Q1 (w1, 'which airliners, and when?') and Q5 (the propeller-airliner aside) are low-stakes housekeeping by comparison."
+  ],
+  "winner": "B",
+  "margin": "clear"
+ },
+ {
+  "a": "planner-A",
+  "b": "planner-C",
+  "order": "ba",
+  "judge": "j2",
+  "evidence_A": [
+   "The long loop 'How can the air inside the cabin, not the wind outside, decide the shape of a plane's windows?' is a counterintuitive claim a stranger would stop for, and line 9's twist (the Comet's corners were already slightly rounded, just not enough) is a true payoff almost nobody would guess.",
+   "Line 4's answer (corners concentrate stress) opens 'Has a corner ever actually brought a plane down?', a clear jump in stakes from abstract physics to real deaths in line 6."
+  ],
+  "evidence_B": [
+   "The long loop holds the actual cause back until lines 7-9, while planner-C explains pressurisation, fatigue and corners by lines 2-4, so its long loop is largely answered early. From then on its crash and tank beats confirm what the reader already knows rather than reveal it.",
+   "Line 2's false answer (fire, so the Comets fly again) and line 3's second crash make an answer raise the stakes, which is the ledger's best move. The chain then runs tank, 3,000 flights, a corner, fatigue, Elba confirmed, and ends on the reader's own window. The opening is more urgent than planner-C's two low-weight (w1) explanatory lines."
+  ],
+  "winner": "B",
+  "margin": "slight"
+ },
+ {
+  "a": "planner-B",
+  "b": "planner-C",
+  "order": "ba",
+  "judge": "j2",
+  "evidence_A": [
+   "The counterintuitive long loop (air inside, not wind outside) does not name the answer, whereas planner-B's line 1 hands over the corner-and-crash link at once. planner-C also holds back a real surprise for line 9: the Comet's corners were already rounded, so the question becomes 'how round is round enough?'.",
+   "Q4 'Has a corner ever actually brought a plane down?' moves from mechanism to fatal crashes, and Q6 'How do you find out what tore a plane apart over the sea?' keeps the stakes high through the tank test. Each answer opens a weightier question (w rises 1, 1, 2, 2, 2, 3, 3, 3)."
+  ],
+  "evidence_B": [
+   "Q4 ('why did it survive thousands of flights?') and Q9 ('so is a round window just stronger?') are good reversals: each answer overturns an assumption the reader has just made, and the payoff ('the flight that would have torn the plane open never comes') reframes the question well.",
+   "Its ledger is very regular: every line closes one question and opens one, with LL plus one short loop open throughout. But Q1 (w1, 'which airliners, and when?') and Q5 (why older propeller planes were spared) are low-stakes detours, and the crashes are spent by line 2 with no further rise in human stakes."
+  ],
+  "winner": "A",
+  "margin": "clear"
+ }
+]

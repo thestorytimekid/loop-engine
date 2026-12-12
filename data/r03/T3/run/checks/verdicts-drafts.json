@@ -1,0 +1,18 @@
+[
+ {
+  "a": "D3",
+  "b": "D4",
+  "order": "ab",
+  "winner": "A",
+  "margin": "clear",
+  "judge": "judge-drafts-ab.json"
+ },
+ {
+  "a": "D3",
+  "b": "D4",
+  "order": "ba",
+  "winner": "B",
+  "margin": "clear",
+  "judge": "judge-drafts-ba.json"
+ }
+]

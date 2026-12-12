@@ -1,0 +1,14 @@
+{"lines": [
+{"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why was a Moscow stray the first creature in orbit?", "specificity": "specific", "trigger": "was a Moscow stray"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Why did Khrushchev demand a ship from nothing in four weeks?", "specificity": "specific", "trigger": "Khrushchev, demanded one"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 3, "closes": ["Q2"], "close_quality": "expected", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "close"},
+{"i": 4, "closes": [], "close_quality": "none", "opens": {"id": "Q3", "question": "Who would be sent on a flight that meant certain death?", "specificity": "specific", "trigger": "Whoever flew would die"}, "advances": ["Q1"], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 5, "closes": ["Q1", "Q3"], "close_quality": "expected", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "close"},
+{"i": 6, "closes": [], "close_quality": "none", "opens": {"id": "Q4", "question": "Why did the doctor take a doomed dog home to meet his children?", "specificity": "specific", "trigger": "took her home to meet"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 7, "closes": [], "close_quality": "none", "opens": {"id": "Q5", "question": "Was Moscow's account of her death true, and how long did she really last?", "specificity": "pointed", "trigger": "Moscow said a week"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "open"},
+{"i": 8, "closes": ["Q5"], "close_quality": "unexpected", "opens": {"id": "Q6", "question": "What killed her so quickly?", "specificity": "specific", "trigger": "she'd died within hours"}, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "both"},
+{"i": 9, "closes": ["Q6"], "close_quality": "unexpected", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "close"},
+{"i": 10, "closes": [], "close_quality": "none", "opens": null, "advances": [], "answers_unasked": false, "lands": "at once", "lands_why": "", "label": "neither"}
+],
+"long_loop": "Q5",
+"open_at_end": ["Q4"]}

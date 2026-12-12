@@ -1,0 +1,177 @@
+{
+ "spine": "planner-C",
+ "lines": [
+  {
+   "i": 1,
+   "line": "In 1957, the first passenger to orbit Earth had been sleeping rough in Moscow.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "Who was this passenger off a Moscow street, and why send someone sleeping rough into orbit first?"
+   },
+   "turn": "who-not-what",
+   "obvious": [
+    "a trained lab animal",
+    "a monkey",
+    "a pedigree dog bred for the programme"
+   ]
+  },
+  {
+   "i": 2,
+   "line": "Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "Why did Khrushchev need another one so fast?"
+   },
+   "turn": "time-jump",
+   "obvious": [
+    "the mission was planned for years",
+    "scientists had been training her since birth",
+    "the ship was a long-tested design"
+   ]
+  },
+  {
+   "i": 3,
+   "line": "He wanted it up by the Revolution's fortieth anniversary. Something had to go.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "What gets left out of a spaceship built in four weeks?"
+   },
+   "turn": "hidden-cause",
+   "obvious": [
+    "to beat the Americans",
+    "military pressure from the arms race",
+    "the scientists asked for it"
+   ]
+  },
+  {
+   "i": 4,
+   "line": "The way home. Whoever rode Sputnik 2 up was never coming down.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "So who do you put on a ship that can't come back?"
+   },
+   "turn": "cost",
+   "obvious": [
+    "safety testing",
+    "the windows or cameras",
+    "comfort for the passenger"
+   ]
+  },
+  {
+   "i": 5,
+   "line": "A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.",
+   "closes": [
+    "Q4",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Did the people training her know she wasn't coming back?"
+   },
+   "turn": "who",
+   "obvious": [
+    "nobody would miss a stray",
+    "she was picked at random",
+    "she was the smallest dog they had"
+   ]
+  },
+  {
+   "i": 6,
+   "line": "Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.",
+   "closes": [
+    "Q5"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "How long did she last up there?"
+   },
+   "turn": "cost",
+   "obvious": [
+    "they kept it from themselves",
+    "they treated her as equipment",
+    "they hoped to bring her back somehow"
+   ]
+  },
+  {
+   "i": 7,
+   "line": "Moscow told the world she'd lasted about a week, then died painlessly.",
+   "closes": [
+    "Q6 (partly)"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "Was that true?"
+   },
+   "turn": "confirm-twist",
+   "obvious": [
+    "a few days",
+    "she was put to sleep with poisoned food",
+    "she ran out of oxygen"
+   ]
+  },
+  {
+   "i": 8,
+   "line": "She hadn't. In 2002, a mission scientist admitted she'd died within hours.",
+   "closes": [
+    "Q7",
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "What killed her so fast?"
+   },
+   "turn": "reverse",
+   "obvious": [
+    "it was true",
+    "she lasted a few days longer",
+    "nobody ever found out"
+   ]
+  },
+  {
+   "i": 9,
+   "line": "Heat. A rocket stage never came loose, and her cabin passed forty degrees.",
+   "closes": [
+    "Q8"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "Wasn't she picked because she was tough?"
+   },
+   "turn": "zoom",
+   "obvious": [
+    "her oxygen ran out",
+    "panic and stress",
+    "the launch itself crushed her"
+   ]
+  },
+  {
+   "i": 10,
+   "line": "Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": {},
+   "turn": "reframe",
+   "obvious": [
+    "toughness wasn't enough",
+    "she was a hero all the same",
+    "a lesson about cruelty to animals"
+   ]
+  }
+ ],
+ "assembled_from": "D3 (assembly judges kept every D3 line)",
+ "revised": {
+  "6": "paid off \"why take her home?\" inside the line; voices how long she had"
+ }
+}

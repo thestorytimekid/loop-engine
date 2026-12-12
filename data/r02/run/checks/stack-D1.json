@@ -1,0 +1,30 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 7: 4 questions open (max 3)"
+  ],
+  "soft_problems": [
+    "line 4: closes nothing",
+    "line 5: closes nothing",
+    "line 5: opens nothing",
+    "line 8: opens nothing"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    2,
+    2,
+    0
+  ],
+  "diagram": "( ( )( (  )( ( )) )( ))",
+  "unexpected_closes": 4,
+  "expected_closes": 1,
+  "vague_opens": 0,
+  "pointed_opens": 1,
+  "lines": 10
+}

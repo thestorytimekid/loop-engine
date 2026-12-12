@@ -1,0 +1,13 @@
+{"lines": [
+{"i": 1, "held_question": "Who is writing to a keeper dead fifty years, and why?", "next_line_guess": "She opens it and finds something odd inside.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 2, "held_question": "What does 18,262 mean?", "next_line_guess": "She works out it is a count of days, about fifty years.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 3, "held_question": "What do the forty-nine other numbers add up to?", "next_line_guess": "Each one is a bigger number, counting up year by year.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 4, "held_question": "What happened the night Ellis drowned, and who is counting?", "next_line_guess": "She checks the log for that night.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 5, "held_question": "Who was on the boat, and what did Ellis do?", "next_line_guess": "Ellis saved someone but was lost.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 6, "held_question": "Who was the boy?", "next_line_guess": "The boy is the sender of the letters.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 7, "held_question": "Where is Davey now, and why does he send numbers?", "next_line_guess": "Nell tracks him down.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 8, "held_question": "What will Nell say to him?", "next_line_guess": "She tells him about the log and he reacts.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 9, "held_question": "What is he really counting, if not a death?", "next_line_guess": "He explains he is counting days he has lived.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "The numbers are days he has been alive thanks to Ellis.", "curiosity": 1, "lost": false, "swipe": false},
+{"i": 11, "held_question": "none", "next_line_guess": "End.", "curiosity": 0, "lost": false, "swipe": false}
+]}

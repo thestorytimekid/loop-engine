@@ -1,0 +1,14 @@
+{"lines": [
+  {"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why did planes start falling out of the sky?", "specificity": "specific"}, "advances": [], "label": "open"},
+  {"i": 2, "closes": [], "close_quality": "none", "opens": null, "advances": [], "label": "neither"},
+  {"i": 3, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "What made the Comets break apart in mid-air?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+  {"i": 4, "closes": [], "close_quality": "none", "opens": {"id": "Q3", "question": "What did the water-tank test show about the Comet?", "specificity": "specific"}, "advances": [], "label": "open"},
+  {"i": 5, "closes": [], "close_quality": "none", "opens": {"id": "Q4", "question": "What does that repeated swelling and shrinking do to the metal?", "specificity": "specific"}, "advances": ["Q2"], "label": "open"},
+  {"i": 6, "closes": ["Q4"], "close_quality": "expected", "opens": {"id": "Q5", "question": "Why did the crack start at a corner?", "specificity": "specific"}, "advances": ["Q2", "Q3"], "label": "both"},
+  {"i": 7, "closes": ["Q5"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"},
+  {"i": 8, "closes": [], "close_quality": "none", "opens": {"id": "Q6", "question": "How can a corner be built so fatigue cracks stop starting there?", "specificity": "specific"}, "advances": ["Q2"], "label": "open"},
+  {"i": 9, "closes": ["Q6"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"},
+  {"i": 10, "closes": ["Q1", "Q2"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"}
+],
+ "long_loop": "Q1",
+ "open_at_end": ["Q3"]}

@@ -1,0 +1,56 @@
+# Pairwise judge brief
+
+You compare two candidates and choose the stronger one on a single criterion. Who wrote them doesn't matter, and neither does how long they are.
+
+## Criterion
+Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does it make sense the moment each answer lands?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does it make sense the moment each answer lands?"
+
+## Context (may be empty)
+Topic: How a dog called Laika ended up in orbit (true story). Format: spoken storytelling reel. Each candidate is a finished script, one line per row.
+
+
+You will judge 1 separate comparisons below. Treat each one on its own, as if you had never seen the others. Apply the Steps to each comparison.
+
+# Comparison 1
+
+## Candidate A
+```
+1. Days before launch, the doctor sending a dog into orbit took her home to play with his children.
+2. Vladimir Yazdovsky was on a clock: Khrushchev wanted a living passenger up for the revolution's anniversary, four weeks away.
+3. Four weeks bought her a cabin, air and food. It couldn't buy a way back down.
+4. So they chose a Moscow stray, about three years old, six kilos, already hardened by cold and hunger. Laika.
+5. The plan gave her a week in orbit, then a last meal laced with poison. He knew it when he took her home.
+6. For years, the official story said she got it: days alive, circling the Earth.
+7. In 2002, Dimitri Malashenkov, a scientist on the mission, told a space congress in Houston the truth: hours.
+8. Heat. Part of the rocket never broke away, the cooling fell behind, and her sealed cabin baked.
+9. She was sealed in on the thirty-first of October, three days early. His kids had one of her last afternoons outside.
+10. He wrote that he wanted to do something nice for her: 'She had so little time left to live.' The plan gave her a week. She got hours, and one afternoon with the children of the man who chose her.
+```
+
+## Candidate B
+```
+1. Days before Sputnik 2 went up, the doctor who'd chosen its passenger, a dog, took her home to play with his children.
+2. He was Vladimir Yazdovsky, and Khrushchev wanted something alive in orbit for the revolution's fortieth anniversary. Four weeks away.
+3. Four weeks buys you a cabin, air and food. It doesn't buy a way back down.
+4. A six-kilo stray off the Moscow streets. Strays had already survived hunger and cold. Her name was Laika.
+5. The plan: a week in orbit, then a last meal laced with poison. He knew that when his kids played with her.
+6. Officially, she did. For years, Soviet reports had her alive up there for days.
+7. It wasn't. In 2002, mission scientist Dimitri Malashenkov told a congress in Houston she'd been dead within hours, by about the fourth orbit.
+8. Heat. A piece of rocket never broke away, and the cabin she was sealed in kept getting hotter.
+9. She'd been sealed in on the thirty-first of October, three days before launch. His house came before that, one of her last days outside.
+10. He wrote that he'd wanted to do something nice for her. 'She had so little time left to live.' A week, he thought. Hours, in the end, and before them, his children.
+```
+
+## Steps
+1. Write two pieces of evidence for A: specific lines and what they do or fail to do.
+2. Write two pieces of evidence for B in the same way.
+3. Only then give a verdict. "tie" is allowed when neither is clearly stronger.
+
+
+## Output
+Do not reply with the JSON. Use the Write tool to write a single JSON array (no code fences, no other text), one object per comparison in order, to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T3/run/checks/judge-drafts-ab.json`
+Each object: {"comparison": <n>, "evidence_A": ["…", "…"], "evidence_B": ["…", "…"], "winner": "A|B|tie", "margin": "slight|clear|decisive"}
+"A" always means the candidate labelled Candidate A in that comparison. Then reply with only the word: done

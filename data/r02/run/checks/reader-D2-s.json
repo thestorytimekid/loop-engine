@@ -1,0 +1,12 @@
+{"lines": [
+{"i":1,"held_question":"Why did the world's first jet airliner break apart in mid-air?","next_line_guess":"Everyone aboard died and nobody knew why.","curiosity":2,"swipe":false},
+{"i":2,"held_question":"What actually caused the break-up, if not just fire?","next_line_guess":"Investigators find a specific cause, maybe a design flaw.","curiosity":2,"swipe":false},
+{"i":3,"held_question":"Why did a second one fall, and how do they find out with both wrecks underwater?","next_line_guess":"They recover the wreckage from the sea.","curiosity":2,"swipe":false},
+{"i":4,"held_question":"Why build a water tank around a plane?","next_line_guess":"To test the cabin under pressure.","curiosity":3,"swipe":false},
+{"i":5,"held_question":"What happens to the plane after being cycled over and over?","next_line_guess":"The cabin cracks or fails.","curiosity":3,"swipe":false},
+{"i":6,"held_question":"Where does the cabin tear open?","next_line_guess":"At a window or door.","curiosity":3,"swipe":false},
+{"i":7,"held_question":"Why does a square corner matter?","next_line_guess":"Square corners concentrate stress, so cracks start there.","curiosity":3,"swipe":false},
+{"i":8,"held_question":"Does the real wreck match the tank result, and what changed afterwards?","next_line_guess":"The wreck shows the same failure and windows were redesigned.","curiosity":2,"swipe":false},
+{"i":9,"held_question":"What is the takeaway for planes today?","next_line_guess":"Windows are now rounded.","curiosity":2,"swipe":false},
+{"i":10,"held_question":"none","next_line_guess":"End of piece.","curiosity":0,"swipe":false}
+]}

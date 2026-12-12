@@ -1,0 +1,40 @@
+{
+  "angle": "the outcome nobody bets on: open with an ending or an event that seems impossible, then walk back to why it happened",
+  "long_loop": {
+    "question": "How did a stray dog off a Moscow street end up going round the Earth 2,570 times?",
+    "payoff": "Most of those laps weren't her: Sputnik 2, rushed out in about four weeks for the revolution's anniversary with no way home, overheated within hours, and her body circled for five months until it burned up in April 1958. 2,570 laps; she was alive for about four of them.",
+    "ending": "close"
+  },
+  "ledger": [
+    {"i": 1, "beat": "The impossible-seeming outcome: a stray dog picked up off a Moscow street once went round the Earth 2,570 times.",
+     "closes": [], "opens": {"id": "Q1", "question": "How did a street dog end up circling the Earth 2,570 times?", "w": 1},
+     "held_back": ["her name", "the year", "why a stray", "that there was no way home", "the rush and its reason", "when and how she died", "that her body made most of the laps"]},
+    {"i": 2, "beat": "Her name was Laika, November 1957, and the scientists chose a street dog on purpose; they wanted strays.",
+     "closes": ["Q1 (partly)"], "opens": {"id": "Q2", "question": "Why would scientists want a street dog instead of a lab dog?", "w": 1},
+     "held_back": ["the reason for picking strays", "that there was no way home", "the rush and its reason", "when and how she died", "that her body made most of the laps"]},
+    {"i": 3, "beat": "Their reasoning: a dog that had already survived hunger and freezing Moscow winters was thought tough enough for anything.",
+     "closes": ["Q2"], "opens": {"id": "Q3", "question": "Tough enough to make it home again: was she ever meant to come back?", "w": 2},
+     "held_back": ["that there was no way home", "the rush and its reason", "when and how she died", "the official story", "that her body made most of the laps"]},
+    {"i": 4, "beat": "No. Sputnik 2 had no way back down, only about a week of food and air on board.",
+     "closes": ["Q3"], "opens": {"id": "Q4", "question": "Why would anyone build a spacecraft with no way home?", "w": 2},
+     "held_back": ["the rush and its reason", "whether she got her week", "the official story", "how she actually died", "that her body made most of the laps"]},
+    {"i": 5, "beat": "There wasn't time: after the first Sputnik, Khrushchev wanted another launch for the fortieth anniversary of the revolution, so engineers had roughly four weeks to build it.",
+     "closes": ["Q4", "Q1 (partly)"], "opens": {"id": "Q5", "question": "So did she at least get her week up there?", "w": 2},
+     "held_back": ["the official story", "the 2002 revelation", "what killed her", "that the rush caused it", "that her body made most of the laps"]},
+    {"i": 6, "beat": "For forty-five years, the official story was that she survived for days in orbit.",
+     "closes": ["Q5 (partly)"], "opens": {"id": "Q6", "question": "Was the official story true?", "w": 3},
+     "held_back": ["who broke the story and when", "how long she really lived", "what killed her", "that her body made most of the laps"]},
+    {"i": 7, "beat": "No. In 2002, Dimitri Malashenkov, a scientist from the programme, told a space congress in Houston that she had died within hours of launch.",
+     "closes": ["Q5", "Q6"], "opens": {"id": "Q7", "question": "What killed her so fast?", "w": 3},
+     "held_back": ["the cause: heat", "the link to the rushed build", "what kept orbiting", "how many laps she lived through"]},
+    {"i": 8, "beat": "The heat. Part of the craft's thermal insulation had torn loose and the cabin climbed past 40 degrees: the four-week build had given way.",
+     "closes": ["Q7"], "opens": {"id": "Q8", "question": "Then what was going round the Earth all those times?", "w": 3},
+     "held_back": ["that her body stayed up for months", "how the flight ended", "how many laps she was alive for"]},
+    {"i": 9, "beat": "Her body. The capsule kept circling for five months until it burned up coming back into the atmosphere in April 1958.",
+     "closes": ["Q8", "Q1 (partly)"], "opens": {"id": "Q9", "question": "How many of those 2,570 laps was she actually alive for?", "w": 3},
+     "held_back": ["the number of laps she lived through"]},
+    {"i": 10, "beat": "Callback to the opening number: 2,570 laps. She was alive for about four of them.",
+     "closes": ["Q9", "Q1"], "opens": {"id": null, "question": null, "w": 3},
+     "held_back": []}
+  ]
+}

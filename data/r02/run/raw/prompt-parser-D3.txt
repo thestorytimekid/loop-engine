@@ -1,0 +1,43 @@
+# Loop parser brief
+
+You label a finished piece line by line: what each line pays off, and what question it leaves the reader holding. You judge structure only, not taste.
+
+## Definitions
+- **Open:** the line raises a question the reader now wants answered.
+  Example: "We found his car at the airport." opens "Why was his car at the airport?"
+- **Close:** the line answers a question an earlier line raised.
+  Example: "He'd bought a one-way ticket to Vegas." closes "Why the airport?"
+- **Both:** the line closes one question and opens another. This is the goal for most lines.
+- **Neither:** the line restates, explains or decorates without answering or raising anything.
+
+## Steps
+1. Read the piece below once, all the way through.
+2. Go line by line and keep a ledger of the open questions, labelled Q1, Q2 and so on.
+3. **Closes.** For each line, list the IDs it closes. Rate `close_quality`:
+   - "unexpected" if most readers would not have predicted this answer;
+   - "expected" if they would;
+   - "none" if the line closes nothing.
+   If the line answers a question only in part and leaves it open (common for the long loop), list it under `advances` instead of `closes`.
+4. **Opens.** Write the question the line opens as a literal question ending in "?". If you can't write one, it opens nothing. Rate `specificity`:
+   - "vague" if a reader couldn't name possible answers;
+   - "specific" if they could name 2-4;
+   - "pointed" if it's specific and close to 50/50.
+5. Name the **long loop**: the one question the whole piece is really about (usually opened in line 1 or 2, and paid off last, or left open). Put its ID in `long_loop`.
+6. At the end, list the questions still open.
+
+## The piece
+```
+1. Plane windows are round because of the air you're breathing, not the wind outside.
+2. Up high, the cabin's pumped way above the thin air outside. The whole plane swells.
+3. Once is harmless. But it swells every flight, thousands of times, and tired metal cracks.
+4. It starts at corners. A tight corner crowds the whole push into one tiny spot.
+5. In nineteen fifty-two, Britain flew the first jet airliner, the Comet. Higher, pumped harder, squarish windows.
+6. In nineteen fifty-four, two broke apart in mid-air, off Elba, then near Naples. Nobody survived.
+7. So they sank a whole Comet in a water tank and pumped it, flight after flight, until it split.
+8. At the corner of an opening. And the Elba wreck had cracked from a roof window's corner.
+9. Except those corners weren't sharp. They were already rounded, just too tight to spread the load.
+10. Round enough that the push has nowhere to gather. The air you're breathing drew every airliner window since.
+```
+
+## Output
+Write exactly one JSON object (parser schema) with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r02/run/checks/parser-D3.json`, then reply "done". The schema is in `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`. No other text.

@@ -1,0 +1,65 @@
+# Pairwise judge brief
+
+You compare two pieces and choose the stronger one on a single criterion. Who wrote them doesn't matter. Being shown first or second means nothing: judges who favour whichever piece comes first are thrown out.
+
+## Criterion
+Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each line make sense the moment it lands, heard once? Does the ending land?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each line make sense the moment it lands, heard once? Does the ending land?"
+
+## Context (may be empty)
+Two versions of an 11-line spoken storytelling reel (fiction). They differ only in the last line; judge which one is stronger as a whole, with special attention to whether the ending lands.
+
+
+You are judging 1 separate pairs in this one call. Judge each pair on its own; the names are different in every pair.
+
+# Pair 1
+
+## Piece "Heron"
+```
+1. Skerrin Point's lighthouse keeper drowned in 1974. He still answers his Christmas post.
+2. Last December, the new keeper got a card for 'Tom Rennick, Keeper.'
+3. In the desk, a biscuit tin held forty-nine more, all signed Iris.
+4. Clipped to each, a carbon copy of a reply: 'The light's on. Tom.'
+5. He drowned saving a girl of seven from a capsized boat. Iris.
+6. Her mother said he'd moved lighthouses, so she'd never blame herself.
+7. The tin went with the keys. Every keeper since replied as Tom.
+8. Skerrin goes automatic in March. So the new keeper, Ada Quayle, writes the last reply.
+9. She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'
+10. Iris kept writing so each Christmas a keeper would still write Tom's name.
+11. The last reply, Ada signed as Ada. It still ends: 'The light's on.'
+```
+
+## Piece "Kestrel"
+```
+1. Skerrin Point's lighthouse keeper drowned in 1974. He still answers his Christmas post.
+2. Last December, the new keeper got a card for 'Tom Rennick, Keeper.'
+3. In the desk, a biscuit tin held forty-nine more, all signed Iris.
+4. Clipped to each, a carbon copy of a reply: 'The light's on. Tom.'
+5. He drowned saving a girl of seven from a capsized boat. Iris.
+6. Her mother said he'd moved lighthouses, so she'd never blame herself.
+7. The tin went with the keys. Every keeper since replied as Tom.
+8. Skerrin goes automatic in March. So the new keeper, Ada Quayle, writes the last reply.
+9. She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'
+10. Iris kept writing so each Christmas a keeper would still write Tom's name.
+11. So Ada binned the truth and wrote back: 'The light's on. Ada.'
+```
+
+## Steps
+1. Two pieces of evidence about Heron. Each starts with an exact quote of at least 4 words copied from Heron, then says what it does or fails to do.
+2. The same for Kestrel, quoting Kestrel.
+3. Only then the verdict: "Heron", "Kestrel" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+The object for pair 1:
+```json
+{"names": {"Heron": "V2", "Kestrel": "V1"}, "first": "Heron", "a": "V1", "b": "V2", "order": "ba", "judge": "opus",
+ "evidence": {"Heron": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}],
+              "Kestrel": [{"quote": "…", "note": "…"}, {"quote": "…", "note": "…"}]},
+ "winner": "Heron|Kestrel|tie", "margin": "slight|clear|decisive"}
+```
+
+## Output
+Write all 1 objects, one per pair, as a single JSON list (pair 1 first) with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T5/run/checks/assembly/verdicts-opus.json`. Then reply only "done".

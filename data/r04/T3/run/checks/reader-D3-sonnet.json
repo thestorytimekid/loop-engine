@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Who was this stray dog and what happened to her up there?", "next_line_guess": "She was named Laika and was sent on a one-way trip", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 2, "held_question": "Why was the ship rushed, and what did that cost her?", "next_line_guess": "Engineers cut corners to meet the deadline", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 3, "held_question": "What had to be cut to make the deadline?", "next_line_guess": "Safety, or the plan to bring her back", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 4, "held_question": "How did she die, and did anyone care?", "next_line_guess": "Her name was Laika, a stray picked from the streets", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 5, "held_question": "What was she like to the people who looked after her?", "next_line_guess": "Someone grew fond of her before launch", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 6, "held_question": "How did she actually die?", "next_line_guess": "The official story said she died peacefully in orbit", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 7, "held_question": "Was that official story true?", "next_line_guess": "It was a lie; she died sooner and badly", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 8, "held_question": "What killed her within hours?", "next_line_guess": "Overheating or stress from the flight", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 9, "held_question": "Is that the end, or is there a final point?", "next_line_guess": "She died within hours, and the cause was covered up", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "END", "curiosity": 1, "lost": false, "swipe": false}
+]}

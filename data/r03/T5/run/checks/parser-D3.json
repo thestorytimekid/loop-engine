@@ -1,0 +1,14 @@
+{"lines": [
+{"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why is a reply being written to a keeper who drowned in 1976?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Who is Mairi, and why did she write fifty years of letters?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+{"i": 3, "closes": ["Q2"], "close_quality": "unexpected", "opens": {"id": "Q3", "question": "How did Duncan drown on the way home?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+{"i": 4, "closes": ["Q3"], "close_quality": "expected", "opens": {"id": "Q4", "question": "Did Mairi ever find out Duncan had drowned?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+{"i": 5, "closes": [], "close_quality": "none", "opens": {"id": "Q5", "question": "Why did Archie sign the reply in Duncan's name?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+{"i": 6, "closes": [], "close_quality": "none", "opens": {"id": "Q6", "question": "Why does the reply have to arrive by the first post after a gale?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 7, "closes": ["Q6"], "close_quality": "expected", "opens": {"id": "Q7", "question": "Did everyone at the light get in safe?", "specificity": "pointed"}, "advances": ["Q1"], "label": "both"},
+{"i": 8, "closes": ["Q4"], "close_quality": "expected", "opens": {"id": "Q8", "question": "Why did Agnes ring the island?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 9, "closes": ["Q8"], "close_quality": "expected", "opens": {"id": "Q9", "question": "Will whoever is on the light start asking the question back?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 10, "closes": ["Q1", "Q7", "Q9"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": ["Q5"]}

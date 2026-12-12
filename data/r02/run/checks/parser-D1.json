@@ -1,0 +1,14 @@
+{"lines": [
+ {"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why did the Comet break apart near Elba?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Did the fire fixes make the Comet safe to fly?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+ {"i": 3, "closes": ["Q2"], "close_quality": "unexpected", "opens": {"id": "Q3", "question": "Did both Comets fail for the same reason?", "specificity": "pointed"}, "advances": [], "label": "both"},
+ {"i": 4, "closes": [], "close_quality": "none", "opens": {"id": "Q4", "question": "What will the water-tank test find?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 5, "closes": [], "close_quality": "none", "opens": null, "advances": [], "label": "neither"},
+ {"i": 6, "closes": ["Q4"], "close_quality": "unexpected", "opens": {"id": "Q5", "question": "Why did the cabin rip open?", "specificity": "specific"}, "advances": [], "label": "both"},
+ {"i": 7, "closes": [], "close_quality": "none", "opens": {"id": "Q6", "question": "Why does a square corner matter here?", "specificity": "specific"}, "advances": ["Q5"], "label": "both"},
+ {"i": 8, "closes": ["Q5", "Q6"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"},
+ {"i": 9, "closes": ["Q3"], "close_quality": "unexpected", "opens": {"id": "Q7", "question": "Did anyone change the window shape after Elba?", "specificity": "specific"}, "advances": ["Q1"], "label": "both"},
+ {"i": 10, "closes": ["Q1", "Q7"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": []}

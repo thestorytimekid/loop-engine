@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Why did planes start falling out of the sky once the windows changed shape?", "next_line_guess": "The square windows were the problem, and that's how the fix came about.", "curiosity": 2, "swipe": false},
+{"i": 2, "held_question": "What went wrong with the Comet once it became the first jet airliner?", "next_line_guess": "It started failing in the air.", "curiosity": 2, "swipe": false},
+{"i": 3, "held_question": "Why did two Comets break apart in mid-air, and what was the cause?", "next_line_guess": "A structural fault, probably tied to the shape of the body.", "curiosity": 3, "swipe": false},
+{"i": 4, "held_question": "What did the water tank test show about the fuselage?", "next_line_guess": "Repeated stress on the metal from pumping it up and down.", "curiosity": 3, "swipe": false},
+{"i": 5, "held_question": "What does each pressurised flight do to the body, and how does that cause the failure?", "next_line_guess": "The body swells and shrinks each flight, which wears the metal.", "curiosity": 3, "swipe": false},
+{"i": 6, "held_question": "Where exactly did the metal crack first?", "next_line_guess": "At a corner, probably a window corner.", "curiosity": 3, "swipe": false},
+{"i": 7, "held_question": "Why would a corner be the weak spot?", "next_line_guess": "Stress builds up at sharp points.", "curiosity": 2, "swipe": false},
+{"i": 8, "held_question": "How does the crack spread from there?", "next_line_guess": "Metal fatigue from repeated flexing.", "curiosity": 2, "swipe": false},
+{"i": 9, "held_question": "What would stop that stress from building up at one spot?", "next_line_guess": "A rounded corner that spreads the stress out.", "curiosity": 2, "swipe": false},
+{"i": 10, "held_question": "What is the lesson for passengers now that the cause is known?", "next_line_guess": "Look at the round windows next time you fly; the lesson cost lives.", "curiosity": 1, "swipe": false}
+]}

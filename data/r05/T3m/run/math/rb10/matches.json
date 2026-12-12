@@ -1,0 +1,14 @@
+{"matches": [
+{"id": "c11|Q9", "match": 1, "why": "about seven hours"},
+{"id": "c11|Q5", "match": 2, "why": "winters prepared her for all but heat"},
+{"id": "c11|Q1", "match": 5, "why": "does not state her fate outright"},
+{"id": "c12|Q9", "match": 5, "why": "no duration given"},
+{"id": "c12|Q5", "match": 5, "why": "irony only, no clear answer"},
+{"id": "c12|Q1", "match": 5, "why": "does not state her fate"},
+{"id": "c21|Q9", "match": 1, "why": "five to seven hours"},
+{"id": "c21|Q5", "match": 2, "why": "winters did not kill her but heat did"},
+{"id": "c21|Q1", "match": 0, "why": "heat killed her in orbit"},
+{"id": "c22|Q9", "match": 1, "why": "under seven hours"},
+{"id": "c22|Q5", "match": 1, "why": "surviving cold counted for nothing"},
+{"id": "c22|Q1", "match": 0, "why": "she lasted under seven hours, i.e. died in orbit"}
+]}

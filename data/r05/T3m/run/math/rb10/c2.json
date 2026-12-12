@@ -1,0 +1,6 @@
+{"checks": [
+{"i": "c11", "planted": 2, "restated": "She died after four orbits, about seven hours in, because surviving Moscow winters had readied her for everything except heat.", "understood": true},
+{"i": "c12", "planted": 3, "restated": "Within four orbits, a stray chosen for her toughness against cold was cooked in an overheating capsule.", "understood": true},
+{"i": "c21", "planted": 3, "restated": "She was chosen because she could survive Moscow's cold, but the heat killed her within five to seven hours.", "understood": true},
+{"i": "c22", "planted": 2, "restated": "All the cold Moscow nights she had survived didn't help her; she died in under seven hours.", "understood": false}
+]}

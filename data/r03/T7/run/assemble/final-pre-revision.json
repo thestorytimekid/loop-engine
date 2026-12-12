@@ -1,0 +1,179 @@
+{
+ "spine": "planner-B",
+ "lines": [
+  {
+   "i": 1,
+   "line": "In 1999 NASA lost a $125 million spacecraft at Mars, and the investigators traced it to one ground file, named \"Small Forces\".",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "How could a file called \"Small Forces\" lose a $125 million spacecraft?"
+   },
+   "turn": "none",
+   "obvious": [
+    "A software crash on the day",
+    "A famous metric mix-up",
+    "A hacked or corrupted file"
+   ],
+   "source": "D3"
+  },
+  {
+   "i": 2,
+   "line": "For nine months it logged every little thruster puff the probe used to hold itself steady, and handed the numbers to the navigators in Pasadena.",
+   "closes": [],
+   "opens": {
+    "id": "Q2",
+    "question": "What was wrong with the numbers it handed over?"
+   },
+   "turn": "zoom",
+   "obvious": [
+    "It controlled the engine",
+    "It crashed and deleted the course",
+    "It was the landing program"
+   ],
+   "source": "D3"
+  },
+  {
+   "i": 3,
+   "line": "Every number in it was right. Every one was read about four and a half times too small.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "How does a correct number get read four and a half times too small?"
+   },
+   "turn": "confirm-twist",
+   "obvious": [
+    "A typo in one figure",
+    "The numbers were simply wrong",
+    "A decimal point in the wrong place"
+   ],
+   "source": "D3"
+  },
+  {
+   "i": 4,
+   "line": "The file counted in pounds of force. The navigation software counted in newtons, so every push went into the plan at under a quarter of its real size.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "How far off course can a handful of tiny puffs really push a spacecraft?"
+   },
+   "turn": "confirm-twist",
+   "obvious": [
+    "someone did the metric conversion wrong once",
+    "an engineer typed the wrong unit by accident",
+    "the navigators forgot to convert"
+   ],
+   "source": "D4"
+  },
+  {
+   "i": 5,
+   "line": "It wasn't a handful. The probe had a single solar wing on one side, sunlight kept twisting it, and it puffed far more often than planned: nine months of nudges, each one bigger than the ground believed.",
+   "closes": [
+    "Q4"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Did anyone on the ground notice the probe drifting?"
+   },
+   "turn": "zoom",
+   "obvious": [
+    "a few puffs barely matter",
+    "it drifted a few metres",
+    "one big burn did all the damage"
+   ],
+   "source": "D4"
+  },
+  {
+   "i": 6,
+   "line": "Some navigators did. Their tracking kept disagreeing with the model and they said so, but never on the formal anomaly report, and a last optional course correction was discussed, then skipped.",
+   "closes": [
+    "Q5"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "What happened when it reached Mars?"
+   },
+   "turn": "who",
+   "obvious": [
+    "Nobody noticed a thing",
+    "Someone noticed and fixed it too late",
+    "Alarms went off at mission control"
+   ],
+   "source": "D3"
+  },
+  {
+   "i": 7,
+   "line": "23 September 1999: the engine fired to brake into orbit, the probe slipped behind Mars 49 seconds early, and it never called home again.",
+   "closes": [
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "How low was it really flying?"
+   },
+   "turn": "time-jump",
+   "obvious": [
+    "It crashed into the surface",
+    "It missed Mars and flew past",
+    "It reached orbit but the radio died"
+   ],
+   "source": "D3"
+  },
+  {
+   "i": 8,
+   "line": "About 57 km up, when the lowest it could survive was about 80. It burned up in the air or skipped off into orbit round the Sun, and nobody knows which.",
+   "closes": [
+    "Q7"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "Whose mistake was it?"
+   },
+   "turn": "zoom",
+   "obvious": [
+    "It hit the ground",
+    "A few hundred metres too low",
+    "Way off, thousands of kilometres"
+   ],
+   "source": "D3"
+  },
+  {
+   "i": 9,
+   "line": "Lockheed Martin's team in Colorado wrote the file in pounds. The interface document both teams had agreed already demanded metric. The rule existed; nothing ever held the file up against it.",
+   "closes": [
+    "Q8"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "If the rule was already written down, why did nobody catch the file breaking it?"
+   },
+   "turn": "reverse",
+   "obvious": [
+    "one careless engineer at NASA",
+    "NASA had no rule about units",
+    "a single typo by one person"
+   ],
+   "source": "D4"
+  },
+  {
+   "i": 10,
+   "line": "It was in the name all along. Each push was too small to look wrong on any one day, and nine months of them carried a $125 million probe to 57 km above Mars. Small forces.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": null,
+   "turn": "reframe",
+   "obvious": [
+    "Bad management and poor oversight",
+    "Nobody bothered to double-check",
+    "A lesson about always using metric"
+   ],
+   "source": "D3"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 6: 4 questions open (max 3)",
+    "line 10: UNASKED, answers a question no earlier line raised out loud"
+  ],
+  "soft_problems": [
+    "line 3: closes nothing",
+    "line 12: opens nothing",
+    "line 3: takes a beat to land ('forty-nine more' of what is only implied; the listener has to infer more numbers)",
+    "line 4: takes a beat to land (the listener must work out that 365 then a year more means a count of days)",
+    "line 10: takes a beat to land ('They were his' needs a beat to link back to the pencilled numbers; nobody asked who sent them)",
+    "line 13: takes a beat to land ('receipt' is a metaphor the listener must unpack to see the nights are what he's thanking for)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    0
+  ],
+  "diagram": "( ( ( )( )( ( ))( )( )( )( )(  )))",
+  "unexpected_closes": 5,
+  "expected_closes": 3,
+  "vague_opens": 0,
+  "pointed_opens": 1,
+  "lines": 13
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "names": {
+      "Heron": "V1",
+      "Kestrel": "V2"
+    },
+    "first": "Heron",
+    "a": "V1",
+    "b": "V2",
+    "order": "ab",
+    "judge": "sonnet",
+    "evidence": {
+      "Heron": [
+        {
+          "quote": "So Ada binned the truth and wrote back",
+          "note": "The ending is an active, surprising choice: after reading Iris's 'I've known since I was twelve', Ada discards her honest letter. That pays off the held question of what the last reply would say with an answer the reader didn't predict, and it lands clearly on a single hearing."
+        },
+        {
+          "quote": "The light's on. Ada.",
+          "note": "It echoes the earlier 'The light's on. Tom.' with one changed word. Ada now answers as herself, so Iris is finally written to by a real person. The mirrored sign-off gives a closing beat the reader can feel straight away, with no explanation needed."
+        }
+      ],
+      "Kestrel": [
+        {
+          "quote": "The last reply, Ada signed as Ada.",
+          "note": "It states the same change but flatly and in the abstract. It reads as a report that she signed her own name, and it gives no sense of what she chose to say or leave out, so the emotional weight is lower than in Heron."
+        },
+        {
+          "quote": "It still ends: 'The light's on.'",
+          "note": "The quoted line drops the sign-off that carried the payoff, and 'It still ends' is vague when heard once. It leaves the reader with a tidy loose end, not a sharper question or a decisive final image."
+        }
+      ]
+    },
+    "winner": "Heron",
+    "margin": "clear"
+  },
+  {
+    "names": {
+      "Heron": "V2",
+      "Kestrel": "V1"
+    },
+    "first": "Heron",
+    "a": "V1",
+    "b": "V2",
+    "order": "ba",
+    "judge": "opus",
+    "evidence": {
+      "Heron": [
+        {
+          "quote": "The last reply, Ada signed as Ada.",
+          "note": "Signing her own name is the right turn after Iris's confession, but 'signed as Ada' is clumsy said aloud, and it leaves the truth letter from line 9 hanging: did she send it or not?"
+        },
+        {
+          "quote": "It still ends: 'The light's on.'",
+          "note": "The callback is warm, but 'still' makes it feel like a quiet fade rather than a choice. The line restates the ritual instead of showing Ada deciding anything."
+        }
+      ],
+      "Kestrel": [
+        {
+          "quote": "So Ada binned the truth and wrote back",
+          "note": "Directly pays off 'She wrote the truth' from line 9 with a clear action: the truth isn't needed, Iris already knows. The 'So' ties it causally to line 10, so it makes sense the instant it lands."
+        },
+        {
+          "quote": "'The light's on. Ada.'",
+          "note": "Puts the twist in the signature itself: the comforting line survives, but the lie is gone. The last word is her name, which makes the ending land as a single clean beat."
+        }
+      ]
+    },
+    "winner": "Kestrel",
+    "margin": "slight"
+  }
+]

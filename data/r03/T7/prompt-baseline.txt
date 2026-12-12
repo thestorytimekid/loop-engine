@@ -1,0 +1,3 @@
+Write a storytelling LinkedIn post about: The Mars Climate Orbiter and the units mix-up. It's a true story.
+Make it as gripping as you can: it should hold attention from the first line to the last. Around 10 lines, one line per row.
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/baseline.json` in this shape: {"lines":[{"i":1,"line":"..."}, ...]}. Then reply "done".

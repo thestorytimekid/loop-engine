@@ -1,0 +1,13 @@
+{
+  "ranked": [
+    "V1",
+    "V2"
+  ],
+  "points": {
+    "V1": 1.0,
+    "V2": 0.0
+  },
+  "disagreements": 0,
+  "pairs_judged": 1,
+  "dropped_verdicts": []
+}

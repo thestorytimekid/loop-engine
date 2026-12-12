@@ -1,0 +1,32 @@
+[
+{"pair": 1,
+ "evidence_A": [
+  "Long loop is a human question a stranger would stop for (a navigator warned and nobody acted), and the payoff is one they would not guess: the warning lost to a form. Line 10 re-colours line 1.",
+  "The ledger climbs with real stakes: too low, then the 80 km floor, then the last-chance burn, then 'Did they fire it?' / 'It was never done', then the 49 seconds, 57 km, the cause, the cost, and finally 'was the navigator alone?'. Each answer hands the reader a sharper question."
+ ],
+ "evidence_B": [
+  "The 'Small Forces' file name is an intriguing hook, and line 3 ('every number was correct, read 4.5 times too small') is a good twist. But the payoff ('the name was the whole story, the forces were small') is a tidy reframe rather than a hard surprise.",
+  "The middle sags into lower-stakes questions (lines 2 and 4: what was wrong with the numbers, how far can tiny puffs push it). The most dramatic material, the ignored warning, is squeezed into one line and never becomes the payoff."
+ ],
+ "winner": "A", "margin": "clear"},
+{"pair": 2,
+ "evidence_A": [
+  "The long loop asks why a warning was ignored. The payoff, 'lost to a form', is true, concrete and not guessable, and the ending lands on that one object.",
+  "The questions keep raising stakes: TCM-5 agreed, then 'It was never done', then 49 seconds, 57 km, the units cause, the cost, and 'only one who saw it?'. The suspense carries through to the last line."
+ ],
+ "evidence_B": [
+  "'How does arriving 49 seconds early lose a spacecraft?' is a clean, concrete hook, and line 2 ('Early meant low', 226 km to 57 km) pays it off fast.",
+  "The middle runs on explanatory questions (puffs, who measured, pound vs newton, how big a difference) that carry little stakes. The payoff leans on the famous units story, and the 'nine months of nudges catching up' framing is muddier than the facts support. The form reveal at line 9 is flagged as unverified and is not the payoff."
+ ],
+ "winner": "A", "margin": "clear"},
+{"pair": 3,
+ "evidence_A": [
+  "The 'Small Forces' hook is specific and odd. Line 3 ('Nothing wrong: every number was correct, read wrong') is a real confirm-then-twist, and line 9's 'if the rule was written down, why did nobody catch it?' raises a sharper question before the close.",
+  "The name callback in line 10 gives a satisfying reframe that closes the long loop. Line 2 (w=1) and line 5 are slower, and the 'too small to look wrong' explanation is partly inferred."
+ ],
+ "evidence_B": [
+  "The 49-second hook is easy to grasp and line 2 pays it off at once. Line 9 ('hadn't filed it on the proper form') is a strong late reveal.",
+  "Lines 4 to 7 (sailing image, who measured, pound vs newton, how big a difference) are a run of low-stakes explanatory questions. The ending reframes the 49 seconds as 'nudges catching up', which is vaguer than the form reveal it follows and does not land as the answer to the opening question."
+ ],
+ "winner": "A", "margin": "slight"}
+]

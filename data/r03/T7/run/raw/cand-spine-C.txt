@@ -1,0 +1,197 @@
+{
+ "long_loop": {
+  "question": "How does arriving at Mars 49 seconds early lose you a working spacecraft?",
+  "payoff": "Those 49 seconds were nine months of tiny thruster nudges catching up at once: each one logged by Lockheed Martin in pound-force seconds, read by NASA's navigators as newton-seconds, so every push was about 4.45 times bigger than the maths allowed for, and the craft came in at about 57 km instead of 226, low enough for the air to destroy it.",
+  "ending": "close"
+ },
+ "story": {
+  "person": "NASA's navigators at JPL steering the Mars Climate Orbiter, and the Lockheed Martin team in Colorado that built it and logged its thruster firings",
+  "moment": "23 September 1999, orbit insertion at Mars: the craft goes behind the planet 49 seconds earlier than predicted and is never heard from again",
+  "stakes": "A 125-million-dollar spacecraft and nine months of flight, lost in one pass",
+  "turn": "One ground-software file gave thruster impulses in pound-force seconds where the agreed spec said newton-seconds; navigators saw the path sinking but their concern was set aside"
+ },
+ "reader_predicts": [
+  "It crashed because of an engine or hardware failure",
+  "Something on board broke, or a computer glitch",
+  "Metric versus imperial: one big conversion error at the last minute (people who know the story)",
+  "Nobody could possibly have seen it coming",
+  "It burned up because it hit the planet head-on"
+ ],
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "On 23 September 1999 a spacecraft that had flown nine months to Mars slipped behind the planet 49 seconds earlier than predicted, and never came out the other side.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "How does arriving 49 seconds early lose you a spacecraft?",
+    "w": 1
+   },
+   "held_back": [
+    "the craft's name",
+    "that early means low",
+    "the altitude",
+    "the units",
+    "the two teams",
+    "that anyone noticed"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "Early meant low. NASA's Mars Climate Orbiter was meant to pass about 226 km above Mars; it went in at about 57 km.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "Could it survive passing that low?",
+    "w": 1
+   },
+   "held_back": [
+    "what happens below 80 km",
+    "why it was low",
+    "the units",
+    "the two teams"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "No. The lowest it could survive was about 80 km; below that, even Mars's thin air would wreck it or fling it off into space. Either way, gone.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "How did nine months of steering leave it 170 km too low?",
+    "w": 2
+   },
+   "held_back": [
+    "the solar panel and thruster puffs",
+    "the units",
+    "the two teams",
+    "the navigators' warning"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "One image: it had a single solar panel on one side, so sunlight kept twisting it like a sail, and small thruster puffs kept twisting it back. Every puff nudged its path a little, and those nudges are where the error lived.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "Weren't the navigators counting those nudges?",
+    "w": 2
+   },
+   "held_back": [
+    "who measured the puffs",
+    "the units",
+    "the 4.45 factor"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "They were. Lockheed Martin, which built the craft in Colorado, measured every puff and sent the numbers to NASA's navigators in California.",
+   "closes": [
+    "Q4"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Then how did the numbers come out wrong?",
+    "w": 2
+   },
+   "held_back": [
+    "pound-force versus newtons",
+    "the size of the error",
+    "that someone noticed"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "Lockheed's software wrote each push in pound-force seconds. NASA's software, as the agreed spec required, read them as newton-seconds. Nobody converted.",
+   "closes": [
+    "Q5"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "How big a difference is a pound versus a newton?",
+    "w": 2
+   },
+   "held_back": [
+    "the 4.45 factor",
+    "that navigators saw the drift",
+    "the form"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "A pound of force is about 4.45 newtons. Every nudge was more than four times bigger than the navigators allowed for, every time, for nine months.",
+   "closes": [
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "Did nobody notice the path sinking?",
+    "w": 3
+   },
+   "held_back": [
+    "that navigators flagged it",
+    "why it was ignored",
+    "how it ties to the 49 seconds"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "Some did. In the weeks before arrival, navigators saw the trajectory drifting lower than it should and raised it.",
+   "closes": [
+    "Q7"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "So why didn't anyone act on it?",
+    "w": 3
+   },
+   "held_back": [
+    "the form",
+    "the 49-second callback"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "Their concern was set aside because they hadn't filed it on the proper form. (Verify against the IEEE Spectrum account cited by the Mishap Investigation Board coverage before publishing.)",
+   "closes": [
+    "Q8"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "So what were those 49 seconds, really?",
+    "w": 3
+   },
+   "held_back": [
+    "the final reframe of the opening number"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "Callback close: those 49 seconds were nine months of nudges catching up at once, each one 4.45 times bigger than anyone had written down. That's what a pound and a newton are worth at Mars: a 125-million-dollar spacecraft.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": {
+    "id": null,
+    "question": null,
+    "w": 3
+   },
+   "held_back": []
+  }
+ ],
+ "self_check": {
+  "every_line_but_last_opens": true,
+  "every_line_but_first_closes": true,
+  "max_stack": 2,
+  "all_questions_paid": true,
+  "fold_note": "Lines 1-2 sit above 'see more': line 1 opens the long loop, line 2 answers only 'early meant low' and plants 'could it survive?', so the cause stays hidden below the fold.",
+  "fact_notes": "Signal lost 49 s early on 23 Sept 1999; planned ~226 km, actual ~57 km, survivable minimum ~80 km; single asymmetric solar array drove frequent angular momentum desaturation firings; Lockheed Martin Astronautics (Denver) 'Small Forces' file output lbf-s where the interface spec called for N-s; JPL navigation read N-s; 1 lbf = 4.45 N; ~$125M spacecraft cost as widely reported. The 'proper form' detail comes from press coverage (IEEE Spectrum, 1999) and should be checked before publishing."
+ }
+}

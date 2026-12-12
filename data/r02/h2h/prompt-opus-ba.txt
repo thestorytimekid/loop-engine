@@ -1,0 +1,36 @@
+You are a pairwise judge. Compare two reel scripts (spoken to camera, about 35 seconds) and choose the stronger one on a single criterion. Who wrote them doesn't matter, and neither does length.
+
+Criterion: Which reel script keeps a viewer watching to the end? At every line, does it pay off what the viewer was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each answer make sense the moment it lands? Does the ending land?
+
+## Candidate A
+```
+1. Aeroplane windows used to be square. Then planes started falling out of the sky.
+2. 1952: the de Havilland Comet becomes the world's first jet airliner. Fast, high, beautiful.
+3. By 1954, two of them had broken apart in mid-air, within months of each other.
+4. So investigators did something wild: they put a whole Comet fuselage in a giant water tank and pumped it up and down, again and again, like flight after flight.
+5. Here's the thing: every flight, the cabin is pressurised, so the body swells slightly, then shrinks back when you land.
+6. And eventually, the metal cracked. Starting from a corner.
+7. Because a sharp corner is where stress piles up. All the force crowds into that one tiny point.
+8. Flex it enough times, and that's where metal fatigue begins.
+9. A rounded corner spreads that stress out smoothly, so no single spot takes the hit.
+10. So next time you fly, look at that oval window. It's a lesson that cost lives to learn.
+```
+
+## Candidate B
+```
+1. Off Elba, 1954, the world's first jet airliner breaks apart in mid-air.
+2. All thirty-five die. Investigators suspect fire. Dozens of fixes later, Comets fly again.
+3. Sixteen days later, a second Comet breaks up near Naples. Both wrecks are underwater.
+4. At Farnborough, Arnold Hall takes another Comet and builds a water tank around it.
+5. To fly it without moving. Water in: climb. Water out: landing. Over and over.
+6. About three thousand flights in, counting its real ones, the cabin tears open.
+7. At an opening in the cabin wall. Not the opening, though. Its square corner.
+8. Each climb swells the cabin. A sharp corner focuses that strain. Cracks creep. Metal fatigue.
+9. Raised from the seabed, Elba's wreck agrees. Its roof split at a square-cornered window.
+10. Round them off. That curve in the window beside your seat? That's Elba.
+```
+
+Steps: write two pieces of evidence for A (specific lines), then two for B, and only then give a verdict. "tie" is allowed.
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r02/h2h/v-opus-ba.json`:
+{"a":"D2","b":"BASE","order":"ba","judge":"opus","evidence_A":[..],"evidence_B":[..],"winner":"A|B|tie","margin":"slight|clear|decisive"}
+"winner" refers to the candidate labelled A or B above. Then reply with your verdict in one line.

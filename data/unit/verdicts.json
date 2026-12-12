@@ -1,0 +1,3 @@
+[{"a":"s1","b":"s2","order":"ab","winner":"A","judge":"j1"},{"a":"s1","b":"s2","order":"ba","winner":"B","judge":"j1"},
+ {"a":"s1","b":"s3","order":"ab","winner":"A","judge":"j1"},{"a":"s1","b":"s3","order":"ba","winner":"A","judge":"j1"},
+ {"a":"s2","b":"s3","order":"ab","winner":"B","judge":"j1"},{"a":"s2","b":"s3","order":"ba","winner":"B","judge":"j1"}]

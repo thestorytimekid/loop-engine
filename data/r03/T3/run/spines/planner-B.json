@@ -1,0 +1,80 @@
+{
+  "angle": "the object: tell it through one concrete thing (an object, a number, a document, a place) that carries the whole story, and reveal what it really means last",
+  "long_loop": {
+    "question": "Why did the capsule that carried Laika into orbit have to be built in under four weeks?",
+    "payoff": "Because it had to be flying before 7 November 1957, the fortieth anniversary of the Bolshevik Revolution. Sputnik 2 was never built to come home; it was built to hit a date, and Laika was riding in an anniversary present (launched 3 November 1957).",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "The object: in October 1957 Soviet engineers were given under four weeks to design and build a capsule with a living passenger inside (decision taken around 10-12 October, launch 3 November). Sputnik 2.",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "Why did it have to be built in under four weeks?", "w": 2},
+      "held_back": ["the real deadline: 7 November, the revolution's 40th anniversary", "who the passenger is", "that the capsule had no way home"]
+    },
+    {
+      "i": 2,
+      "beat": "Partial answer: the order came from Khrushchev, weeks after Sputnik 1 (4 October 1957) stunned the world; he wanted another space first, fast.",
+      "closes": ["Q1 (partly)"],
+      "opens": {"id": "Q2", "question": "Who was going to ride in it?", "w": 2},
+      "held_back": ["why Khrushchev needed it by that exact date", "the passenger", "the one-way design"]
+    },
+    {
+      "i": 3,
+      "beat": "A stray dog: a small mongrel female picked up off the streets of Moscow, first called Kudryavka ('Little Curly'), renamed Laika.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "Why send a street dog instead of a pampered lab animal?", "w": 2},
+      "held_back": ["why strays were chosen", "whether she was meant to come back", "the anniversary"]
+    },
+    {
+      "i": 4,
+      "beat": "Scientists reckoned Moscow strays had already learned to survive cold and hunger. She was trained in smaller and smaller cages, for up to twenty days at a time.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "Was anyone planning to bring her back?", "w": 3},
+      "held_back": ["the answer is no", "how the people around her felt about it", "how long she actually lived"]
+    },
+    {
+      "i": 5,
+      "beat": "Before the launch, scientist Vladimir Yazdovsky took her home to play with his children. He later wrote that he wanted to do something nice for her, because she had so little time left to live.",
+      "closes": ["Q4"],
+      "opens": {"id": "Q5", "question": "Why build a capsule with no way home?", "w": 3},
+      "held_back": ["the technical reason there was no return", "how long she was meant to last", "the anniversary"]
+    },
+    {
+      "i": 6,
+      "beat": "Nobody yet knew how to bring anything back down from orbit, and four weeks was no time to work it out. The rush made the trip one-way.",
+      "closes": ["Q5", "Q1 (partly)"],
+      "opens": {"id": "Q6", "question": "So how long did she last up there?", "w": 3},
+      "held_back": ["the true time of death", "the cause", "the cover story", "the anniversary"]
+    },
+    {
+      "i": 7,
+      "beat": "For decades the official story was that she lived for days in orbit (widely reported as about six days, or put down painlessly before the air ran out).",
+      "closes": ["Q6 (partly)"],
+      "opens": {"id": "Q7", "question": "Was that true?", "w": 3},
+      "held_back": ["she died within hours", "the overheating", "who finally told the truth and when"]
+    },
+    {
+      "i": 8,
+      "beat": "In 2002, mission scientist Dimitri Malashenkov told the World Space Congress in Houston she died five to seven hours after launch: the cabin overheated. The rushed capsule cooked her.",
+      "closes": ["Q7", "Q6"],
+      "opens": {"id": "Q8", "question": "What happened to the capsule with her inside it?", "w": 3},
+      "held_back": ["how long her body stayed in orbit", "how it ended", "the anniversary"]
+    },
+    {
+      "i": 9,
+      "beat": "Sputnik 2 kept circling the Earth with her body in it for 162 days, about 2,570 orbits, until it burned up on re-entry on 14 April 1958.",
+      "closes": ["Q8"],
+      "opens": {"id": "Q9", "question": "So what was the four-week deadline actually for?", "w": 3},
+      "held_back": ["the date on the calendar: 7 November, the 40th anniversary of the October Revolution"]
+    },
+    {
+      "i": 10,
+      "beat": "Payoff, calling back to the four weeks in line 1: it had to be up before 7 November 1957, the revolution's fortieth anniversary. It went up on the 3rd. The capsule was never built to come back; it was built to hit a date, and Laika was inside the present.",
+      "closes": ["Q9", "Q1"],
+      "opens": {},
+      "held_back": []
+    }
+  ]
+}

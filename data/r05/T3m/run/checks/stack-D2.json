@@ -1,0 +1,39 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 5: 4 questions open (max 3)",
+    "line 8: 4 questions open (max 3)",
+    "line 4: UNASKED, answers a question no earlier line raised out loud",
+    "end: 1 question(s) never paid off: ['Q3'] (allowed 0)"
+  ],
+  "soft_problems": [
+    "line 2: closes nothing",
+    "line 2: opens nothing",
+    "line 3: closes nothing",
+    "line 4: vague open ('Will being a survivor be enough for her this time?')",
+    "line 4: closes nothing",
+    "line 5: closes nothing",
+    "line 6: opens nothing",
+    "line 9: opens nothing",
+    "line 10: closes nothing",
+    "line 10: takes a beat to land (It echoes the food from line 1 to land the irony, but restates the answer already given.)"
+  ],
+  "depth_by_line": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    3,
+    3,
+    4,
+    1,
+    1
+  ],
+  "diagram": "(  ( ( ( ) )( ( )))",
+  "unexpected_closes": 1,
+  "expected_closes": 2,
+  "vague_opens": 1,
+  "pointed_opens": 2,
+  "lines": 10
+}

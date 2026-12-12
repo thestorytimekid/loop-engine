@@ -1,0 +1,29 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "end: 2 question(s) never paid off: ['Q6', 'Q8'] (allowed 0)"
+  ],
+  "soft_problems": [
+    "line 2: closes nothing",
+    "line 8: opens nothing",
+    "line 9: closes nothing"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2
+  ],
+  "diagram": "( ( )( )( )( )( ( ) ( )",
+  "unexpected_closes": 3,
+  "expected_closes": 3,
+  "vague_opens": 0,
+  "pointed_opens": 0,
+  "lines": 10
+}

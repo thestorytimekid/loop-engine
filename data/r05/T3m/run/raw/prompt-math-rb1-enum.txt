@@ -1,0 +1,32 @@
+# Enumerator brief
+
+For each question below, list the possible answers a reader might expect, so they can be counted later.
+
+## The piece so far, up to the line that opens each question
+### c11: Was the stray chosen for a reason, or grabbed because they were in a hurry?
+Lines up to and including the line that opens it:
+1. The first animal to orbit Earth was a Moscow stray. Picked, or just grabbed?
+
+### c12: Why would scientists want a street stray, not a lab dog, in orbit?
+Lines up to and including the line that opens it:
+1. In 1957, Soviet scientists picked a dog for orbit. On purpose, a street stray.
+
+### c21: Why would living on the street win you the first seat into orbit: nobody would miss you, you were tough, or you were cheap?
+Lines up to and including the line that opens it:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+
+### c22: Who was this passenger off a Moscow street, and why send someone sleeping rough into orbit first?
+Lines up to and including the line that opens it:
+1. In 1957, the first passenger to orbit Earth had been sleeping rough in Moscow.
+
+
+## Steps, for each question
+1. Write 4 to 6 distinct, concrete answers a reasonable reader might expect, given only the lines before and including the one that opens the question. Make them genuinely different from each other, not reworded versions of one answer.
+2. Don't include the real answer just because you can guess it from outside knowledge. List what a reader would expect.
+3. "other" is always added automatically as a final option, so don't write it yourself.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb1/enum.json`, then reply only "done". One entry per question above (c11, c12, c21, c22); use the ids shown.
+```json
+{"questions": [{"id": "c11", "options": ["…", "…", "…", "…"]}]}
+```

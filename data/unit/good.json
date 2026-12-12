@@ -1,0 +1,5 @@
+{"lines":[
+{"i":1,"closes":[],"opens":{"id":"Q1","question":"What happened to him?","specificity":"specific"},"label":"open"},
+{"i":2,"closes":["Q1"],"close_quality":"unexpected","opens":{"id":"Q2","question":"Why the airport?","specificity":"pointed"},"label":"both"},
+{"i":3,"closes":["Q2"],"close_quality":"unexpected","opens":{"id":"Q3","question":"Why Vegas?","specificity":"pointed"},"label":"both"},
+{"i":4,"closes":["Q3"],"close_quality":"unexpected","opens":{"id":"Q4","question":"Who is she?","specificity":"pointed"},"label":"both"}]}

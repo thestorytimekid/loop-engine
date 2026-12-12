@@ -1,0 +1,86 @@
+# Checker brief: planted and understood
+
+You check each listed line of the piece for two things.
+
+1. **Planted (0-3).** Looking back at the earlier lines, did they make room for this answer?
+   - 0: it comes from nowhere and feels made up.
+   - 1: it's possible, but nothing set it up.
+   - 2: it fits what came before.
+   - 3: in hindsight it feels inevitable.
+2. **Understood (true/false).** Restate the line in plain words, in one short sentence. Then compare your restatement with the intended meaning given. It's true if they mean the same thing.
+
+Several candidate versions of the same piece follow, each differing only in line 10. Check line 10 of each candidate separately, using only the lines of that candidate.
+
+## Candidate c11
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. About seven hours. Moscow's winters had trained her for everything except heat.
+```
+Line to check: line 10: "Four orbits. About seven hours. Moscow's winters had trained her for everything except heat."
+  Intended meaning: She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.
+
+## Candidate c12
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Four orbits. A stray picked for winter, sealed inside an oven.
+```
+Line to check: line 10: "Four orbits. A stray picked for winter, sealed inside an oven."
+  Intended meaning: She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.
+
+## Candidate c21
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Picked because Moscow winters couldn't kill her. Heat did, in five to seven hours.
+```
+Line to check: line 10: "Picked because Moscow winters couldn't kill her. Heat did, in five to seven hours."
+  Intended meaning: She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.
+
+## Candidate c22
+The piece:
+```
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+2. Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
+3. He wanted it up by the Revolution's fortieth anniversary. Something had to go.
+4. The way home. Whoever rode Sputnik 2 up was never coming down.
+5. A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+6. Her doctor, Vladimir Yazdovsky, took her home to his kids, to say goodbye.
+7. Moscow told the world she'd lasted about a week, then died painlessly.
+8. She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+9. Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+10. Every frozen Moscow night she'd survived counted for nothing. She lasted under seven hours.
+```
+Line to check: line 10: "Every frozen Moscow night she'd survived counted for nothing. She lasted under seven hours."
+  Intended meaning: She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb10/c1.json`, then reply only "done". One entry per candidate; `i` is the candidate id.
+```json
+{"checks": [{"i": "c11", "planted": 2, "restated": "…", "understood": true}]}
+```

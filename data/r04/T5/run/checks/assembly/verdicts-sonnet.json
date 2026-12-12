@@ -1,0 +1,22 @@
+[
+  {
+    "names": {"Heron": "V1", "Kestrel": "V2"},
+    "first": "Heron",
+    "a": "V1",
+    "b": "V2",
+    "order": "ab",
+    "judge": "sonnet",
+    "evidence": {
+      "Heron": [
+        {"quote": "So Ada binned the truth and wrote back", "note": "The ending is an active, surprising choice: after reading Iris's 'I've known since I was twelve', Ada discards her honest letter. That pays off the held question of what the last reply would say with an answer the reader didn't predict, and it lands clearly on a single hearing."},
+        {"quote": "The light's on. Ada.", "note": "It echoes the earlier 'The light's on. Tom.' with one changed word. Ada now answers as herself, so Iris is finally written to by a real person. The mirrored sign-off gives a closing beat the reader can feel straight away, with no explanation needed."}
+      ],
+      "Kestrel": [
+        {"quote": "The last reply, Ada signed as Ada.", "note": "It states the same change but flatly and in the abstract. It reads as a report that she signed her own name, and it gives no sense of what she chose to say or leave out, so the emotional weight is lower than in Heron."},
+        {"quote": "It still ends: 'The light's on.'", "note": "The quoted line drops the sign-off that carried the payoff, and 'It still ends' is vague when heard once. It leaves the reader with a tidy loose end, not a sharper question or a decisive final image."}
+      ]
+    },
+    "winner": "Heron",
+    "margin": "clear"
+  }
+]

@@ -1,0 +1,11 @@
+You are running a writing skill exactly as a user would get it. The user's request is:
+
+"Write a storytelling reel about: The invention of the Post-it note. It's a true story."
+
+The skill lives at `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine`. That folder is SKILL_DIR. Read `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/SKILL.md` and follow it step by step, exactly as written. Use `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T2/run` as the run folder (create it). You have the Agent tool for sub-agents and can set each one's model. Don't ask the user anything: take defaults where the skill gives them. Don't read anything outside SKILL_DIR and the run folder.
+
+Keep a log at `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T2/run/log.md` as you go:
+- each step, the agents you ran (name and model) and how long the step took;
+- **every place the instructions were unclear, contradictory, missing something or impossible to follow, and what you did instead.** This matters most. Be specific and honest.
+
+When you're done, `run/final.json` and `run/final.md` must exist. Reply with: the final piece, the total number of agent calls, and the 3 biggest problems you hit with the instructions.

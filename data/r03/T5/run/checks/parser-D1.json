@@ -1,0 +1,14 @@
+{"lines": [
+{"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why is a letter arriving for a keeper who drowned in 1975?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Who at that hospice is writing to Skerry?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+{"i": 3, "closes": ["Q2"], "close_quality": "unexpected", "opens": {"id": "Q3", "question": "What happened between Davey and Tom that night?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 4, "closes": [], "close_quality": "none", "opens": {"id": "Q4", "question": "Why does Davey want three flashes instead of two?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+{"i": 5, "closes": [], "close_quality": "none", "opens": {"id": "Q5", "question": "Will Mair Owen risk her pension to make the flashes?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 6, "closes": ["Q5"], "close_quality": "unexpected", "opens": {"id": "Q6", "question": "Why did Mair answer as Tom instead of posting the truth?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 7, "closes": [], "close_quality": "none", "opens": {"id": "Q7", "question": "Will the trawler's wrong log be traced back to Mair?", "specificity": "specific"}, "advances": [], "label": "open"},
+{"i": 8, "closes": ["Q4"], "close_quality": "expected", "opens": {"id": "Q8", "question": "What does the one more letter for Tom say?", "specificity": "specific"}, "advances": [], "label": "both"},
+{"i": 9, "closes": ["Q8"], "close_quality": "unexpected", "opens": {"id": "Q9", "question": "Why would Tom's mum think he would never forgive Davey?", "specificity": "specific"}, "advances": ["Q3"], "label": "both"},
+{"i": 10, "closes": ["Q1", "Q3", "Q9"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": ["Q6", "Q7"]}

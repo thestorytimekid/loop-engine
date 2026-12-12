@@ -1,0 +1,80 @@
+{
+  "angle": "the outcome nobody bets on: open with an ending or an event that seems impossible, then walk back to why it happened",
+  "long_loop": {
+    "question": "How is a lighthouse keeper who drowned fifty years ago still answering his letters?",
+    "payoff": "Every keeper at Skerrymor since 1976 has answered Mairi's letters as Duncan. Mairi has known he was dead since she was twelve: she kept writing after every gale so whoever kept the light had someone asking if they'd got in safe, the thing Duncan never had. Agnes answers by the first post after the gale, and is the first in fifty years to sign her own name.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "The impossible event: a letter arrives at Skerrymor lighthouse for Duncan Rae, a keeper who drowned in 1976, and it opens 'Thank you for your reply.'",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "How is a man who drowned fifty years ago still answering his letters?", "w": 1},
+      "held_back": ["who sent it", "the tin of letters", "that other keepers have been replying as Duncan", "how Duncan died", "that the sender knows he's dead"]
+    },
+    {
+      "i": 2,
+      "beat": "Agnes Kerr, the new keeper, finds the rest in a biscuit tin in the stores: fifty years of letters, all signed Mairi. Partial answer: this is a real, long correspondence, not a one-off.",
+      "closes": ["Q1"],
+      "opens": {"id": "Q2", "question": "Who is Mairi to a keeper who drowned in 1976?", "w": 1},
+      "held_back": ["who Mairi is", "how Duncan died", "who has been replying", "the rule under the lid", "that Mairi knows"]
+    },
+    {
+      "i": 3,
+      "beat": "In November 1976 Mairi was eight, with a burst appendix on her island. Duncan rowed the doctor across through a gale, left him with her, and set off home alone.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "Was Mairi ever told what that row cost him?", "w": 2},
+      "held_back": ["that he drowned on the way back", "who answered her", "the rule under the lid", "that Mairi knows"]
+    },
+    {
+      "i": 4,
+      "beat": "The doctor saved her. Duncan's boat was found on the rocks two days later, and nobody told an eight-year-old why he never wrote first. Her thank-you letter went to the lighthouse anyway.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "Who answered an eight-year-old's thank-you letter to a drowned man?", "w": 2},
+      "held_back": ["the name of the keeper who answered", "how it carried on for fifty years", "the rule under the lid", "that Mairi found out later"]
+    },
+    {
+      "i": 5,
+      "beat": "Archie Bell, the next keeper, wrote back as Duncan and told her about the gannets nesting on the rock. Partial answer to the long loop: the replies are keepers, writing as Duncan.",
+      "closes": ["Q4", "Q1"],
+      "opens": {"id": "Q5", "question": "Who kept the lie going after Archie left?", "w": 2},
+      "held_back": ["the other keepers", "the rule", "why Mairi only writes when she does", "that Mairi knows"]
+    },
+    {
+      "i": 6,
+      "beat": "Under the tin's lid: five keepers' names in five hands, and one rule pencilled beneath them: 'Answer by the first post after a gale.' The job was handed down with the light.",
+      "closes": ["Q5"],
+      "opens": {"id": "Q6", "question": "Why does the reply have to go after a gale?", "w": 2},
+      "held_back": ["that Mairi only ever writes after storms", "what her letters ask", "that she knows Duncan is dead"]
+    },
+    {
+      "i": 7,
+      "beat": "Because Mairi only ever writes after a storm, and every letter asks the same thing: 'Did everyone at the light get in safe?'",
+      "closes": ["Q6"],
+      "opens": {"id": "Q7", "question": "Does Mairi, at fifty-eight, still not know Duncan is dead?", "w": 2},
+      "held_back": ["that she has known since she was twelve", "who the letters are really for"]
+    },
+    {
+      "i": 8,
+      "beat": "Agnes rings the island. Mairi is fifty-eight, and has known Duncan drowned since she was twelve, when she read his name on the harbour memorial.",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "Then who has she been writing to all these years?", "w": 3},
+      "held_back": ["her reason", "what Agnes will do with the letter"]
+    },
+    {
+      "i": 9,
+      "beat": "'Whoever's on the light,' Mairi says. Duncan rowed home with nobody ashore waiting to ask if he'd got in. She made sure every keeper after him had someone. The keepers thought they were looking after her; she was looking after them.",
+      "closes": ["Q8", "Q1"],
+      "opens": {"id": "Q9", "question": "What will Agnes write back?", "w": 3},
+      "held_back": ["how Agnes signs her reply"]
+    },
+    {
+      "i": 10,
+      "beat": "Callback to the rule in the lid: Agnes answers by the first post after the gale, and for the first time in fifty years the reply is signed by the keeper, with her own name.",
+      "closes": ["Q9", "Q1"],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}

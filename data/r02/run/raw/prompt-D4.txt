@@ -1,0 +1,109 @@
+# Drafter brief
+
+You write a piece one line at a time, following a ledger that is already planned. You are a scriptwriter, not an assistant: no preamble, no sign-off, no summary.
+
+First, read these three files in full: `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/method.md`, `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/examples.md` and `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/formats.md`. Never reuse a phrase from the examples.
+
+## Inputs
+- Format: reel (10 lines, spoken)
+- The ledger to follow:
+```json
+{
+  "angle": "the counterintuitive claim: the true thing most people would bet against",
+  "long_loop": {
+    "question": "How can the air inside the cabin, not the wind outside, decide the shape of a plane's windows?",
+    "payoff": "Every flight the cabin is pumped up like a balloon and let down again, and a corner crowds that push into one tiny spot where fatigue cracks start. The first jet airliner, the de Havilland Comet, proved it when two broke apart in mid-air in 1954, with cracks running from the corners of openings in the skin, even though its corners were already slightly rounded. A wide curve lets the load flow around the hole with nowhere to pile up, so every airliner window since is rounded.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "The counterintuitive claim: plane windows are round because of the air inside the plane, not the air rushing past outside. (Most people would bet on aerodynamics or a view thing.)",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "How can the air inside the cabin decide the shape of a window?", "w": 1},
+      "held_back": ["pressurisation", "metal fatigue", "corners concentrating stress", "the Comet and the 1954 crashes", "that the Comet's corners were already rounded"]
+    },
+    {
+      "i": 2,
+      "beat": "At cruising height the cabin is pumped up well above the thin air outside, so the whole fuselage pushes outward on every panel, like a balloon.",
+      "closes": ["Q1 (partly)"],
+      "opens": {"id": "Q2", "question": "Is that push actually strong enough to hurt a metal plane?", "w": 1},
+      "held_back": ["that the danger is repetition, not one big push", "corners", "the Comet"]
+    },
+    {
+      "i": 3,
+      "beat": "Not in one go. The danger is repetition: the fuselage is inflated and let down every single flight, thousands of times over its life, and metal flexed over and over can crack at loads it would survive easily once. That's metal fatigue.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "Where on the plane does a fatigue crack like that start?", "w": 2},
+      "held_back": ["corners", "that a real airliner was lost this way", "no specific cycle counts (keep it to 'thousands')"]
+    },
+    {
+      "i": 4,
+      "beat": "At corners. Cut a hole in a stretched skin and the load has to flow around it; a tight corner crowds that load into one tiny spot, at several times the stress of the metal around it. (Do not quote an exact multiple.)",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "Has a corner ever actually brought a plane down?", "w": 2},
+      "held_back": ["the Comet", "the crashes", "the tank test", "that the Comet's corners weren't sharp"]
+    },
+    {
+      "i": 5,
+      "beat": "Yes: the world's first jet airliner, Britain's de Havilland Comet, which entered service in 1952. It flew higher than the airliners before it, so its cabin was pumped up harder, and its windows looked like rectangles.",
+      "closes": ["Q4"],
+      "opens": {"id": "Q5", "question": "What happened to the Comet?", "w": 2},
+      "held_back": ["the crashes", "the cause", "that the window corners were in fact slightly rounded"]
+    },
+    {
+      "i": 6,
+      "beat": "In 1954, two Comets broke apart in mid-air within about three months of each other, the first off the Italian island of Elba, the second near Naples. Everyone on board both was killed, and the whole fleet was grounded. Reader predicts a bomb or an engine failure.",
+      "closes": ["Q5"],
+      "opens": {"id": "Q6", "question": "How do you find out what tore a plane apart over the sea?", "w": 3},
+      "held_back": ["the water-tank test", "where the crack began", "the corner of an opening"]
+    },
+    {
+      "i": 7,
+      "beat": "Investigators sealed an entire Comet fuselage in a giant water tank and pumped it up and down again and again to mimic flight after flight until it failed. Water, not air, so that when it split it wouldn't blow apart like a bomb.",
+      "closes": ["Q6"],
+      "opens": {"id": "Q7", "question": "Where did the fuselage in the tank split?", "w": 3},
+      "held_back": ["the corner", "the matching evidence from the Elba wreck"]
+    },
+    {
+      "i": 8,
+      "beat": "At the corner of an opening cut into the skin. And wreckage pulled from the sea off Elba told the same story: a crack running from the corner of a small window in the roof (one for a navigation aerial, not a passenger window). If unsure of the roof detail, say only 'the corner of an opening in the skin'.",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "So the Comet's windows had sharp square corners?", "w": 3},
+      "held_back": ["that the corners were already rounded", "how round is round enough"]
+    },
+    {
+      "i": 9,
+      "beat": "Confirm, then twist: no. The Comet's corners were already slightly rounded. The curve was just too tight to spread the load, so the stress still piled up at that one spot, flight after flight.",
+      "closes": ["Q8"],
+      "opens": {"id": "Q9", "question": "So how round does a window have to be?", "w": 3},
+      "held_back": ["the modern answer: a wide, oval curve with no point for the load to gather"]
+    },
+    {
+      "i": 10,
+      "beat": "Round enough that the push from inside flows around the whole window with nowhere to gather. That's why every airliner window since is a wide oval: its shape is drawn by the air you're sitting in, pushing out, every flight. (Reframes line 1.)",
+      "closes": ["Q9", "Q1"],
+      "opens": {},
+      "held_back": []
+    }
+  ]
+}
+
+```
+- **Your lead turn types:** zoom, reverse, reframe. Lean on these wherever they fit, and rotate in others so the rhythm doesn't repeat.
+
+## For every line, in order
+1. Read the lines you've already written, and the question the reader is now holding.
+2. **Predict the obvious.** Write down 3 answers a reader would expect next. Save them in `obvious`.
+3. **Sample wide.** Privately list 5 ways the line could go, and give each a rough probability of being what a typical writer would write. Then list 3 more that are unlikely (under 10%) but true to the ledger and consistent with everything so far.
+4. **Pick** from the unlikely set the line that:
+   - is a real answer to the held question;
+   - is none of the obvious answers;
+   - makes sense the moment it lands;
+   - makes the ledger's next question unavoidable.
+5. **Write the line** in the format's voice: short, concrete, with the key word last.
+
+You may adjust a beat's wording, or swap two adjacent beats, if it makes a sharper chain. Never drop the long loop.
+
+## Output
+Write exactly one JSON object (chain schema, `spine` = "planner-C") with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r02/run/drafts/D4.json`, then reply with the 10 lines only. Schema is in `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`. Non-fiction: every fact must be true. If unsure of a detail, say less rather than invent.

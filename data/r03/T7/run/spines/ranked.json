@@ -1,0 +1,14 @@
+{
+  "ranked": [
+    "A",
+    "B",
+    "C"
+  ],
+  "points": {
+    "A": 2.0,
+    "B": 1.0,
+    "C": 0.0
+  },
+  "disagreements": 0,
+  "pairs_judged": 3
+}

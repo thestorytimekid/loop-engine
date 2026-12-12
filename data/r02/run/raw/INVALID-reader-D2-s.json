@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "What made the first jet airliner break apart in mid-air?", "next_line_guess": "Everyone on board dies and nobody knows why.", "curiosity": 2, "swipe": false},
+{"i": 2, "held_question": "If they fixed the fire problem, what was the real cause, and did the fixes work?", "next_line_guess": "Another Comet crashes and the fixes turn out not to have worked.", "curiosity": 2, "swipe": false},
+{"i": 3, "held_question": "With both wrecks on the seabed, how will anyone find the real cause?", "next_line_guess": "Comets are grounded and investigators try to recover the wreckage.", "curiosity": 3, "swipe": false},
+{"i": 4, "held_question": "Why build a water tank around a plane? What is it meant to show?", "next_line_guess": "They fill the tank to put pressure on the fuselage, like flying.", "curiosity": 3, "swipe": false},
+{"i": 5, "held_question": "Does the tank plane fail the way the real ones did, and where?", "next_line_guess": "After thousands of cycles it cracks somewhere.", "curiosity": 3, "swipe": false},
+{"i": 6, "held_question": "Where in the cabin does it tear, and why there?", "next_line_guess": "It splits at a window or a door.", "curiosity": 3, "swipe": false},
+{"i": 7, "held_question": "Why does a square corner matter so much? What does it do to the metal?", "next_line_guess": "Stress piles up at sharp corners and cracks start there.", "curiosity": 3, "swipe": false},
+{"i": 8, "held_question": "Does the real Elba wreck show the same failure?", "next_line_guess": "The recovered wreck shows the same crack at a window corner.", "curiosity": 2, "swipe": false},
+{"i": 9, "held_question": "What changed in plane design because of this?", "next_line_guess": "Windows were redesigned with rounded corners.", "curiosity": 2, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "Nothing more, this is the ending.", "curiosity": 1, "swipe": false}
+]}

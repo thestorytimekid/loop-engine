@@ -1,0 +1,1122 @@
+# Pairwise judge brief
+
+You compare two candidates and choose the stronger one on a single criterion. Who wrote them doesn't matter, and neither does how long they are.
+
+## Criterion
+Which plan has the stronger long loop (a question a stranger would stop for, with a true payoff they wouldn't guess) and a ledger where every answer raises a higher-stakes question?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does it make sense the moment each answer lands?"
+
+## Context (may be empty)
+Topic: How a dog called Laika ended up in orbit (true story). Format: spoken storytelling reel, 10 lines. Each candidate is a question ledger (a plan), not finished prose.
+
+
+You will judge 3 separate comparisons below. Treat each one on its own, as if you had never seen the others. Apply the Steps to each comparison.
+
+# Comparison 1
+
+## Candidate A
+```
+{
+ "long_loop": {
+  "question": "Why would the doctor who picked Laika for space take her home to play with his children days before the launch?",
+  "payoff": "Because he had chosen her for a flight with no way back. Vladimir Yazdovsky later wrote that he wanted to do something nice for her: 'She had so little time left to live.' The plan gave her about a week in orbit. She got hours. The afternoon with his children was one of the last good things she had, and he was the one who'd picked her.",
+  "ending": "close"
+ },
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "Days before Sputnik 2 launched in November 1957, the Soviet doctor who had picked its passenger took the dog home to play with his children.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "Why would the man sending her into space take her home to play with his kids?",
+    "w": 2
+   },
+   "held_back": [
+    "his name",
+    "that the flight had no way back",
+    "the deadline he was under",
+    "how and when she died",
+    "his own words about the visit"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "He was Vladimir Yazdovsky, and he was under orders: after Sputnik 1, Khrushchev wanted a second satellite with a living passenger in orbit for the 40th anniversary of the revolution on 7 November, about four weeks away.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "What gets left out when you build a spacecraft for a dog in four weeks?",
+    "w": 2
+   },
+   "held_back": [
+    "that there was no re-entry system",
+    "which dog he chose",
+    "the plan for her death"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "The way home. There was no time, and no technology yet, to bring the capsule back down: whoever went up would not come back.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "So which dog do you choose for a flight that can't come back?",
+    "w": 3
+   },
+   "held_back": [
+    "who she was",
+    "how she was meant to die",
+    "what actually happened"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "A stray off the Moscow streets, about three years old and around six kilos. Strays were preferred because they had already survived cold and hunger. Her name was Laika.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "If she couldn't come back, how was she meant to die up there?",
+    "w": 3
+   },
+   "held_back": [
+    "the poisoned-food plan",
+    "how long she actually lived",
+    "the official cover story",
+    "Yazdovsky's own words"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "The plan gave her about a week in orbit, ending with a final serving of food laced with poison. Yazdovsky knew how much time she had left when he took her home.",
+   "closes": [
+    "Q4",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Did she get her week?",
+    "w": 3
+   },
+   "held_back": [
+    "that she died within hours",
+    "that the truth was hidden for decades",
+    "what killed her"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "Officially, yes: for years Soviet accounts had her alive in orbit for days.",
+   "closes": [
+    "Q5 (partly)"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "Was the official story true?",
+    "w": 3
+   },
+   "held_back": [
+    "who finally told the truth",
+    "how long she really lived",
+    "the cause"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "No. In 2002, Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she had died within hours of launch, by about the fourth orbit.",
+   "closes": [
+    "Q6",
+    "Q5"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "What killed her that fast?",
+    "w": 3
+   },
+   "held_back": [
+    "the cause of death",
+    "when she last left the capsule",
+    "Yazdovsky's words"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "Heat. Part of the rocket failed to separate from the satellite, the cooling couldn't keep up, and the cabin overheated with her inside it. (The only mechanics in the piece: one line, one image.)",
+   "closes": [
+    "Q7"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "So when had she last been anywhere but inside that capsule?",
+    "w": 3
+   },
+   "held_back": [
+    "the date she was sealed in",
+    "what Yazdovsky said about the visit"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "She was sealed into the capsule on 31 October, three days before launch, to wait. The afternoon at Yazdovsky's house came before that: one of her last days out in the world.",
+   "closes": [
+    "Q8",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "Did he ever say why he took her home?",
+    "w": 3
+   },
+   "held_back": [
+    "his own words"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "He wrote it down later: he wanted to do something nice for her, because 'she had so little time left to live.' The plan gave her a week. She got hours. Call back to the children in line 1: that afternoon playing with them was one of the last kind things she was given, and it came from the man who chose her.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": null,
+   "held_back": []
+  }
+ ]
+}
+```
+
+## Candidate B
+```
+{
+ "long_loop": {
+  "question": "Why did the capsule that carried Laika into orbit have to be built in under four weeks?",
+  "payoff": "Because it had to be flying before 7 November 1957, the fortieth anniversary of the Bolshevik Revolution. Sputnik 2 was never built to come home; it was built to hit a date, and Laika was riding in an anniversary present (launched 3 November 1957).",
+  "ending": "close"
+ },
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "The object: in October 1957 Soviet engineers were given under four weeks to design and build a capsule with a living passenger inside (decision taken around 10-12 October, launch 3 November). Sputnik 2.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "Why did it have to be built in under four weeks?",
+    "w": 2
+   },
+   "held_back": [
+    "the real deadline: 7 November, the revolution's 40th anniversary",
+    "who the passenger is",
+    "that the capsule had no way home"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "Partial answer: the order came from Khrushchev, weeks after Sputnik 1 (4 October 1957) stunned the world; he wanted another space first, fast.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "Who was going to ride in it?",
+    "w": 2
+   },
+   "held_back": [
+    "why Khrushchev needed it by that exact date",
+    "the passenger",
+    "the one-way design"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "A stray dog: a small mongrel female picked up off the streets of Moscow, first called Kudryavka ('Little Curly'), renamed Laika.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "Why send a street dog instead of a pampered lab animal?",
+    "w": 2
+   },
+   "held_back": [
+    "why strays were chosen",
+    "whether she was meant to come back",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "Scientists reckoned Moscow strays had already learned to survive cold and hunger. She was trained in smaller and smaller cages, for up to twenty days at a time.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "Was anyone planning to bring her back?",
+    "w": 3
+   },
+   "held_back": [
+    "the answer is no",
+    "how the people around her felt about it",
+    "how long she actually lived"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "Before the launch, scientist Vladimir Yazdovsky took her home to play with his children. He later wrote that he wanted to do something nice for her, because she had so little time left to live.",
+   "closes": [
+    "Q4"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Why build a capsule with no way home?",
+    "w": 3
+   },
+   "held_back": [
+    "the technical reason there was no return",
+    "how long she was meant to last",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "Nobody yet knew how to bring anything back down from orbit, and four weeks was no time to work it out. The rush made the trip one-way.",
+   "closes": [
+    "Q5",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "So how long did she last up there?",
+    "w": 3
+   },
+   "held_back": [
+    "the true time of death",
+    "the cause",
+    "the cover story",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "For decades the official story was that she lived for days in orbit (widely reported as about six days, or put down painlessly before the air ran out).",
+   "closes": [
+    "Q6 (partly)"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "Was that true?",
+    "w": 3
+   },
+   "held_back": [
+    "she died within hours",
+    "the overheating",
+    "who finally told the truth and when"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "In 2002, mission scientist Dimitri Malashenkov told the World Space Congress in Houston she died five to seven hours after launch: the cabin overheated. The rushed capsule cooked her.",
+   "closes": [
+    "Q7",
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "What happened to the capsule with her inside it?",
+    "w": 3
+   },
+   "held_back": [
+    "how long her body stayed in orbit",
+    "how it ended",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "Sputnik 2 kept circling the Earth with her body in it for 162 days, about 2,570 orbits, until it burned up on re-entry on 14 April 1958.",
+   "closes": [
+    "Q8"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "So what was the four-week deadline actually for?",
+    "w": 3
+   },
+   "held_back": [
+    "the date on the calendar: 7 November, the 40th anniversary of the October Revolution"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "Payoff, calling back to the four weeks in line 1: it had to be up before 7 November 1957, the revolution's fortieth anniversary. It went up on the 3rd. The capsule was never built to come back; it was built to hit a date, and Laika was inside the present.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": {},
+   "held_back": []
+  }
+ ]
+}
+```
+
+# Comparison 2
+
+## Candidate A
+```
+{
+ "long_loop": {
+  "question": "Why would the doctor who picked Laika for space take her home to play with his children days before the launch?",
+  "payoff": "Because he had chosen her for a flight with no way back. Vladimir Yazdovsky later wrote that he wanted to do something nice for her: 'She had so little time left to live.' The plan gave her about a week in orbit. She got hours. The afternoon with his children was one of the last good things she had, and he was the one who'd picked her.",
+  "ending": "close"
+ },
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "Days before Sputnik 2 launched in November 1957, the Soviet doctor who had picked its passenger took the dog home to play with his children.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "Why would the man sending her into space take her home to play with his kids?",
+    "w": 2
+   },
+   "held_back": [
+    "his name",
+    "that the flight had no way back",
+    "the deadline he was under",
+    "how and when she died",
+    "his own words about the visit"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "He was Vladimir Yazdovsky, and he was under orders: after Sputnik 1, Khrushchev wanted a second satellite with a living passenger in orbit for the 40th anniversary of the revolution on 7 November, about four weeks away.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "What gets left out when you build a spacecraft for a dog in four weeks?",
+    "w": 2
+   },
+   "held_back": [
+    "that there was no re-entry system",
+    "which dog he chose",
+    "the plan for her death"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "The way home. There was no time, and no technology yet, to bring the capsule back down: whoever went up would not come back.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "So which dog do you choose for a flight that can't come back?",
+    "w": 3
+   },
+   "held_back": [
+    "who she was",
+    "how she was meant to die",
+    "what actually happened"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "A stray off the Moscow streets, about three years old and around six kilos. Strays were preferred because they had already survived cold and hunger. Her name was Laika.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "If she couldn't come back, how was she meant to die up there?",
+    "w": 3
+   },
+   "held_back": [
+    "the poisoned-food plan",
+    "how long she actually lived",
+    "the official cover story",
+    "Yazdovsky's own words"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "The plan gave her about a week in orbit, ending with a final serving of food laced with poison. Yazdovsky knew how much time she had left when he took her home.",
+   "closes": [
+    "Q4",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Did she get her week?",
+    "w": 3
+   },
+   "held_back": [
+    "that she died within hours",
+    "that the truth was hidden for decades",
+    "what killed her"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "Officially, yes: for years Soviet accounts had her alive in orbit for days.",
+   "closes": [
+    "Q5 (partly)"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "Was the official story true?",
+    "w": 3
+   },
+   "held_back": [
+    "who finally told the truth",
+    "how long she really lived",
+    "the cause"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "No. In 2002, Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she had died within hours of launch, by about the fourth orbit.",
+   "closes": [
+    "Q6",
+    "Q5"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "What killed her that fast?",
+    "w": 3
+   },
+   "held_back": [
+    "the cause of death",
+    "when she last left the capsule",
+    "Yazdovsky's words"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "Heat. Part of the rocket failed to separate from the satellite, the cooling couldn't keep up, and the cabin overheated with her inside it. (The only mechanics in the piece: one line, one image.)",
+   "closes": [
+    "Q7"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "So when had she last been anywhere but inside that capsule?",
+    "w": 3
+   },
+   "held_back": [
+    "the date she was sealed in",
+    "what Yazdovsky said about the visit"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "She was sealed into the capsule on 31 October, three days before launch, to wait. The afternoon at Yazdovsky's house came before that: one of her last days out in the world.",
+   "closes": [
+    "Q8",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "Did he ever say why he took her home?",
+    "w": 3
+   },
+   "held_back": [
+    "his own words"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "He wrote it down later: he wanted to do something nice for her, because 'she had so little time left to live.' The plan gave her a week. She got hours. Call back to the children in line 1: that afternoon playing with them was one of the last kind things she was given, and it came from the man who chose her.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": null,
+   "held_back": []
+  }
+ ]
+}
+```
+
+## Candidate B
+```
+{
+ "long_loop": {
+  "question": "How did a stray dog off a Moscow street end up going round the Earth 2,570 times?",
+  "payoff": "Most of those laps weren't her: Sputnik 2, rushed out in about four weeks for the revolution's anniversary with no way home, overheated within hours, and her body circled for five months until it burned up in April 1958. 2,570 laps; she was alive for about four of them.",
+  "ending": "close"
+ },
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "The impossible-seeming outcome: a stray dog picked up off a Moscow street once went round the Earth 2,570 times.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "How did a street dog end up circling the Earth 2,570 times?",
+    "w": 1
+   },
+   "held_back": [
+    "her name",
+    "the year",
+    "why a stray",
+    "that there was no way home",
+    "the rush and its reason",
+    "when and how she died",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "Her name was Laika, November 1957, and the scientists chose a street dog on purpose; they wanted strays.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "Why would scientists want a street dog instead of a lab dog?",
+    "w": 1
+   },
+   "held_back": [
+    "the reason for picking strays",
+    "that there was no way home",
+    "the rush and its reason",
+    "when and how she died",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "Their reasoning: a dog that had already survived hunger and freezing Moscow winters was thought tough enough for anything.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "Tough enough to make it home again: was she ever meant to come back?",
+    "w": 2
+   },
+   "held_back": [
+    "that there was no way home",
+    "the rush and its reason",
+    "when and how she died",
+    "the official story",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "No. Sputnik 2 had no way back down, only about a week of food and air on board.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "Why would anyone build a spacecraft with no way home?",
+    "w": 2
+   },
+   "held_back": [
+    "the rush and its reason",
+    "whether she got her week",
+    "the official story",
+    "how she actually died",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "There wasn't time: after the first Sputnik, Khrushchev wanted another launch for the fortieth anniversary of the revolution, so engineers had roughly four weeks to build it.",
+   "closes": [
+    "Q4",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "So did she at least get her week up there?",
+    "w": 2
+   },
+   "held_back": [
+    "the official story",
+    "the 2002 revelation",
+    "what killed her",
+    "that the rush caused it",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "For forty-five years, the official story was that she survived for days in orbit.",
+   "closes": [
+    "Q5 (partly)"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "Was the official story true?",
+    "w": 3
+   },
+   "held_back": [
+    "who broke the story and when",
+    "how long she really lived",
+    "what killed her",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "No. In 2002, Dimitri Malashenkov, a scientist from the programme, told a space congress in Houston that she had died within hours of launch.",
+   "closes": [
+    "Q5",
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "What killed her so fast?",
+    "w": 3
+   },
+   "held_back": [
+    "the cause: heat",
+    "the link to the rushed build",
+    "what kept orbiting",
+    "how many laps she lived through"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "The heat. Part of the craft's thermal insulation had torn loose and the cabin climbed past 40 degrees: the four-week build had given way.",
+   "closes": [
+    "Q7"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "Then what was going round the Earth all those times?",
+    "w": 3
+   },
+   "held_back": [
+    "that her body stayed up for months",
+    "how the flight ended",
+    "how many laps she was alive for"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "Her body. The capsule kept circling for five months until it burned up coming back into the atmosphere in April 1958.",
+   "closes": [
+    "Q8",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "How many of those 2,570 laps was she actually alive for?",
+    "w": 3
+   },
+   "held_back": [
+    "the number of laps she lived through"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "Callback to the opening number: 2,570 laps. She was alive for about four of them.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": {
+    "id": null,
+    "question": null,
+    "w": 3
+   },
+   "held_back": []
+  }
+ ]
+}
+```
+
+# Comparison 3
+
+## Candidate A
+```
+{
+ "long_loop": {
+  "question": "Why did the capsule that carried Laika into orbit have to be built in under four weeks?",
+  "payoff": "Because it had to be flying before 7 November 1957, the fortieth anniversary of the Bolshevik Revolution. Sputnik 2 was never built to come home; it was built to hit a date, and Laika was riding in an anniversary present (launched 3 November 1957).",
+  "ending": "close"
+ },
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "The object: in October 1957 Soviet engineers were given under four weeks to design and build a capsule with a living passenger inside (decision taken around 10-12 October, launch 3 November). Sputnik 2.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "Why did it have to be built in under four weeks?",
+    "w": 2
+   },
+   "held_back": [
+    "the real deadline: 7 November, the revolution's 40th anniversary",
+    "who the passenger is",
+    "that the capsule had no way home"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "Partial answer: the order came from Khrushchev, weeks after Sputnik 1 (4 October 1957) stunned the world; he wanted another space first, fast.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "Who was going to ride in it?",
+    "w": 2
+   },
+   "held_back": [
+    "why Khrushchev needed it by that exact date",
+    "the passenger",
+    "the one-way design"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "A stray dog: a small mongrel female picked up off the streets of Moscow, first called Kudryavka ('Little Curly'), renamed Laika.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "Why send a street dog instead of a pampered lab animal?",
+    "w": 2
+   },
+   "held_back": [
+    "why strays were chosen",
+    "whether she was meant to come back",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "Scientists reckoned Moscow strays had already learned to survive cold and hunger. She was trained in smaller and smaller cages, for up to twenty days at a time.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "Was anyone planning to bring her back?",
+    "w": 3
+   },
+   "held_back": [
+    "the answer is no",
+    "how the people around her felt about it",
+    "how long she actually lived"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "Before the launch, scientist Vladimir Yazdovsky took her home to play with his children. He later wrote that he wanted to do something nice for her, because she had so little time left to live.",
+   "closes": [
+    "Q4"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "Why build a capsule with no way home?",
+    "w": 3
+   },
+   "held_back": [
+    "the technical reason there was no return",
+    "how long she was meant to last",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "Nobody yet knew how to bring anything back down from orbit, and four weeks was no time to work it out. The rush made the trip one-way.",
+   "closes": [
+    "Q5",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "So how long did she last up there?",
+    "w": 3
+   },
+   "held_back": [
+    "the true time of death",
+    "the cause",
+    "the cover story",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "For decades the official story was that she lived for days in orbit (widely reported as about six days, or put down painlessly before the air ran out).",
+   "closes": [
+    "Q6 (partly)"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "Was that true?",
+    "w": 3
+   },
+   "held_back": [
+    "she died within hours",
+    "the overheating",
+    "who finally told the truth and when"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "In 2002, mission scientist Dimitri Malashenkov told the World Space Congress in Houston she died five to seven hours after launch: the cabin overheated. The rushed capsule cooked her.",
+   "closes": [
+    "Q7",
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "What happened to the capsule with her inside it?",
+    "w": 3
+   },
+   "held_back": [
+    "how long her body stayed in orbit",
+    "how it ended",
+    "the anniversary"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "Sputnik 2 kept circling the Earth with her body in it for 162 days, about 2,570 orbits, until it burned up on re-entry on 14 April 1958.",
+   "closes": [
+    "Q8"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "So what was the four-week deadline actually for?",
+    "w": 3
+   },
+   "held_back": [
+    "the date on the calendar: 7 November, the 40th anniversary of the October Revolution"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "Payoff, calling back to the four weeks in line 1: it had to be up before 7 November 1957, the revolution's fortieth anniversary. It went up on the 3rd. The capsule was never built to come back; it was built to hit a date, and Laika was inside the present.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": {},
+   "held_back": []
+  }
+ ]
+}
+```
+
+## Candidate B
+```
+{
+ "long_loop": {
+  "question": "How did a stray dog off a Moscow street end up going round the Earth 2,570 times?",
+  "payoff": "Most of those laps weren't her: Sputnik 2, rushed out in about four weeks for the revolution's anniversary with no way home, overheated within hours, and her body circled for five months until it burned up in April 1958. 2,570 laps; she was alive for about four of them.",
+  "ending": "close"
+ },
+ "ledger": [
+  {
+   "i": 1,
+   "beat": "The impossible-seeming outcome: a stray dog picked up off a Moscow street once went round the Earth 2,570 times.",
+   "closes": [],
+   "opens": {
+    "id": "Q1",
+    "question": "How did a street dog end up circling the Earth 2,570 times?",
+    "w": 1
+   },
+   "held_back": [
+    "her name",
+    "the year",
+    "why a stray",
+    "that there was no way home",
+    "the rush and its reason",
+    "when and how she died",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 2,
+   "beat": "Her name was Laika, November 1957, and the scientists chose a street dog on purpose; they wanted strays.",
+   "closes": [
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q2",
+    "question": "Why would scientists want a street dog instead of a lab dog?",
+    "w": 1
+   },
+   "held_back": [
+    "the reason for picking strays",
+    "that there was no way home",
+    "the rush and its reason",
+    "when and how she died",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 3,
+   "beat": "Their reasoning: a dog that had already survived hunger and freezing Moscow winters was thought tough enough for anything.",
+   "closes": [
+    "Q2"
+   ],
+   "opens": {
+    "id": "Q3",
+    "question": "Tough enough to make it home again: was she ever meant to come back?",
+    "w": 2
+   },
+   "held_back": [
+    "that there was no way home",
+    "the rush and its reason",
+    "when and how she died",
+    "the official story",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 4,
+   "beat": "No. Sputnik 2 had no way back down, only about a week of food and air on board.",
+   "closes": [
+    "Q3"
+   ],
+   "opens": {
+    "id": "Q4",
+    "question": "Why would anyone build a spacecraft with no way home?",
+    "w": 2
+   },
+   "held_back": [
+    "the rush and its reason",
+    "whether she got her week",
+    "the official story",
+    "how she actually died",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 5,
+   "beat": "There wasn't time: after the first Sputnik, Khrushchev wanted another launch for the fortieth anniversary of the revolution, so engineers had roughly four weeks to build it.",
+   "closes": [
+    "Q4",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q5",
+    "question": "So did she at least get her week up there?",
+    "w": 2
+   },
+   "held_back": [
+    "the official story",
+    "the 2002 revelation",
+    "what killed her",
+    "that the rush caused it",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 6,
+   "beat": "For forty-five years, the official story was that she survived for days in orbit.",
+   "closes": [
+    "Q5 (partly)"
+   ],
+   "opens": {
+    "id": "Q6",
+    "question": "Was the official story true?",
+    "w": 3
+   },
+   "held_back": [
+    "who broke the story and when",
+    "how long she really lived",
+    "what killed her",
+    "that her body made most of the laps"
+   ]
+  },
+  {
+   "i": 7,
+   "beat": "No. In 2002, Dimitri Malashenkov, a scientist from the programme, told a space congress in Houston that she had died within hours of launch.",
+   "closes": [
+    "Q5",
+    "Q6"
+   ],
+   "opens": {
+    "id": "Q7",
+    "question": "What killed her so fast?",
+    "w": 3
+   },
+   "held_back": [
+    "the cause: heat",
+    "the link to the rushed build",
+    "what kept orbiting",
+    "how many laps she lived through"
+   ]
+  },
+  {
+   "i": 8,
+   "beat": "The heat. Part of the craft's thermal insulation had torn loose and the cabin climbed past 40 degrees: the four-week build had given way.",
+   "closes": [
+    "Q7"
+   ],
+   "opens": {
+    "id": "Q8",
+    "question": "Then what was going round the Earth all those times?",
+    "w": 3
+   },
+   "held_back": [
+    "that her body stayed up for months",
+    "how the flight ended",
+    "how many laps she was alive for"
+   ]
+  },
+  {
+   "i": 9,
+   "beat": "Her body. The capsule kept circling for five months until it burned up coming back into the atmosphere in April 1958.",
+   "closes": [
+    "Q8",
+    "Q1 (partly)"
+   ],
+   "opens": {
+    "id": "Q9",
+    "question": "How many of those 2,570 laps was she actually alive for?",
+    "w": 3
+   },
+   "held_back": [
+    "the number of laps she lived through"
+   ]
+  },
+  {
+   "i": 10,
+   "beat": "Callback to the opening number: 2,570 laps. She was alive for about four of them.",
+   "closes": [
+    "Q9",
+    "Q1"
+   ],
+   "opens": {
+    "id": null,
+    "question": null,
+    "w": 3
+   },
+   "held_back": []
+  }
+ ]
+}
+```
+
+## Steps
+1. Write two pieces of evidence for A: specific lines and what they do or fail to do.
+2. Write two pieces of evidence for B in the same way.
+3. Only then give a verdict. "tie" is allowed when neither is clearly stronger.
+
+
+## Output
+Do not reply with the JSON. Use the Write tool to write a single JSON array (no code fences, no other text), one object per comparison in order, to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T3/run/spines/judge-ab.json`
+Each object: {"comparison": <n>, "evidence_A": ["…", "…"], "evidence_B": ["…", "…"], "winner": "A|B|tie", "margin": "slight|clear|decisive"}
+"A" always means the candidate labelled Candidate A in that comparison. Then reply with only the word: done

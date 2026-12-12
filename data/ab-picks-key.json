@@ -1,0 +1,202 @@
+[
+ {
+  "n": 1,
+  "topic": "Lighthouse",
+  "line": 4,
+  "A": "D2",
+  "B": "D1",
+  "textA": "Clipped to each, a carbon copy of a reply: 'The light's on. Tom.'",
+  "textB": "Clipped to each, a carbon of his reply: 'The light's on.' Signed Tom.",
+  "user": "B"
+ },
+ {
+  "n": 2,
+  "topic": "Laika",
+  "line": 4,
+  "A": "D2",
+  "B": "D1",
+  "textA": "Laika, a Moscow street stray, picked because she'd already survived hunger and cold.",
+  "textB": "Laika, a Moscow street stray. They chose strays: they'd already survived starving winters.",
+  "user": "A"
+ },
+ {
+  "n": 3,
+  "topic": "Lighthouse",
+  "line": 5,
+  "A": "D3",
+  "B": "D1",
+  "textA": "Day one: 14 November 1976. The night that keeper drowned.",
+  "textB": "Back in seventy-four, Tom drowned saving a seven-year-old girl. Iris.",
+  "user": "B"
+ },
+ {
+  "n": 4,
+  "topic": "Lighthouse",
+  "line": 7,
+  "A": "D1",
+  "B": "D3",
+  "textA": "Tom's relief keeper, Walter Pym, wrote back. The tin passed down with the keys.",
+  "textB": "A boy reached the ledge. The next wave took the keeper.",
+  "user": "A"
+ },
+ {
+  "n": 5,
+  "topic": "Laika",
+  "line": 2,
+  "A": "D1",
+  "B": "D3",
+  "textA": "Food and air for a week, and wires radioing her heartbeat back to Earth.",
+  "textB": "Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.",
+  "user": "B"
+ },
+ {
+  "n": 6,
+  "topic": "Mars post",
+  "line": 3,
+  "A": "D2",
+  "B": "D4",
+  "textA": "Below about 80 km, it wouldn't survive. On paper, 110 still cleared that with room to spare. But the number kept falling.",
+  "textB": "Every number on that list was correct. And every one was read as four and a half times too small.",
+  "user": "B"
+ },
+ {
+  "n": 7,
+  "topic": "Lighthouse",
+  "line": 8,
+  "A": "D2",
+  "B": "D4",
+  "textA": "Skerrin goes automatic in March. So the new keeper, Ada Quayle, writes the last reply.",
+  "textB": "Ashore, Nell found the sender: Davey, 59, whose window faces the light.",
+  "user": "A"
+ },
+ {
+  "n": 8,
+  "topic": "Laika",
+  "line": 9,
+  "A": "D4",
+  "B": "D2",
+  "textA": "Part of the rocket had stayed attached, and her cabin passed forty degrees.",
+  "textB": "In 2002, a flight scientist admitted she had overheated. Forty degrees. Dead within hours.",
+  "user": "A"
+ },
+ {
+  "n": 9,
+  "topic": "Mars post",
+  "line": 9,
+  "A": "D2",
+  "B": "D4",
+  "textA": "More than nine months of flight since launch on 11 December 1998, and the whole mission with it: $327.6 million.",
+  "textB": "Lockheed Martin's team in Colorado wrote the file in pounds. The interface document both teams had agreed already demanded metric. The rule existed; nothing ever held the file up against it.",
+  "user": "B"
+ },
+ {
+  "n": 10,
+  "topic": "Laika",
+  "line": 3,
+  "A": "D1",
+  "B": "D3",
+  "textA": "Nobody knew if a living heart could survive launch. A dog would find out.",
+  "textB": "He wanted it up by the Revolution's fortieth anniversary. Something had to go.",
+  "user": "A"
+ },
+ {
+  "n": 11,
+  "topic": "Lighthouse",
+  "line": 10,
+  "A": "D2",
+  "B": "D4",
+  "textA": "Iris kept writing so each Christmas a keeper would still write Tom's name.",
+  "textB": "Every night at bedtime, he stands at that window and adds one.",
+  "user": "B"
+ },
+ {
+  "n": 12,
+  "topic": "Laika",
+  "line": 7,
+  "A": "D3",
+  "B": "D1",
+  "textA": "Moscow told the world she'd lasted about a week, then died painlessly.",
+  "textB": "Her heartbeat more than doubled at launch. But she reached orbit, alive.",
+  "user": "A"
+ },
+ {
+  "n": 13,
+  "topic": "Mars post",
+  "line": 10,
+  "A": "D1",
+  "B": "D2",
+  "textA": "At least two navigators had flagged the drift. Their concerns were dismissed because they hadn't filled in the form to document them. The warning was right, and it lost to a form.",
+  "textB": "The navigator wasn't the only one. At least two had flagged the drift, and their warnings were dismissed because they hadn't filled in the form.",
+  "user": "B"
+ },
+ {
+  "n": 14,
+  "topic": "Lighthouse",
+  "line": 9,
+  "A": "D2",
+  "B": "D4",
+  "textA": "She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'",
+  "textB": "Nell said sorry he'd spent fifty years counting a death. He shook his head.",
+  "user": "A"
+ },
+ {
+  "n": 15,
+  "topic": "Mars post",
+  "line": 8,
+  "A": "D3",
+  "B": "D1",
+  "textA": "About 57 km up, when the lowest it could survive was about 80. It burned up in the air or skipped off into orbit round the Sun, and nobody knows which.",
+  "textB": "Lockheed Martin's ground software reported every thruster push in pound-force seconds. NASA's navigation software read each number as newton-seconds. Every push was 4.45 times bigger than the books said.",
+  "user": "B"
+ },
+ {
+  "n": 16,
+  "topic": "Lighthouse",
+  "line": 11,
+  "A": "D2",
+  "B": "D4",
+  "textA": "So Ada binned the truth and wrote back: 'The light's on. Ada.'",
+  "textB": "Every number in that tin is a receipt for nights Ellis bought him.",
+  "user": "A"
+ },
+ {
+  "n": 17,
+  "topic": "Laika",
+  "line": 6,
+  "A": "D4",
+  "B": "D2",
+  "textA": "Before the flight, her doctor, Vladimir Yazdovsky, took her home to meet his children.",
+  "textB": "Sputnik 2 was built with no way back down. She was never coming home.",
+  "user": "B"
+ },
+ {
+  "n": 18,
+  "topic": "Laika",
+  "line": 10,
+  "A": "D2",
+  "B": "D4",
+  "textA": "The food never ran out. It was her week to live. She got hours.",
+  "textB": "A Moscow street's cold got her into orbit. Heat killed her within four orbits.",
+  "user": "A"
+ },
+ {
+  "n": 19,
+  "topic": "Laika",
+  "line": 5,
+  "A": "D1",
+  "B": "D2",
+  "textA": "Before launch, a scientist took her home, because she had so little time left.",
+  "textB": "A scientist took her home to his children. She had so little time left.",
+  "user": "A"
+ },
+ {
+  "n": 20,
+  "topic": "Laika",
+  "line": 8,
+  "A": "D2",
+  "B": "D4",
+  "textA": "Moscow told the world she lived for days up there, then died painlessly.",
+  "textB": "In 2002, one of the mission's scientists admitted she'd died within hours.",
+  "user": "B"
+ }
+]

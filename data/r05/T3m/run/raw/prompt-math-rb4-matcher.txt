@@ -1,0 +1,90 @@
+# Matcher brief
+
+For each question below, read the line that answers it and decide which listed option it matches. Count it as a match only if the line clearly gives that answer. If it gives a different answer, choose "other".
+
+## Items
+### c11|Q3: What had to go?
+Options:
+  0. The re-entry system and heat shield for returning home
+  1. Safety checks and testing
+  2. The life-support system
+  3. Most of the scientific instruments
+  4. Comfort features such as padding and room for the passenger
+  5. other
+Answering line (line 4): The way home. Sputnik 2 flew one-way. Why choose a rider off the street?
+
+### c11|Q2: How did they get a ship built in four weeks?
+Options:
+  0. They skipped safety testing and built it from spare parts of earlier rockets
+  1. Engineers worked round the clock in shifts, with no rest
+  2. They reused the design of Sputnik 1 and adapted it
+  3. They cut corners by dropping everything non-essential from the design
+  4. Khrushchev threatened engineers with punishment if they missed the deadline
+  5. other
+Answering line (line 4): The way home. Sputnik 2 flew one-way. Why choose a rider off the street?
+
+### c12|Q3: What had to go?
+Options:
+  0. The re-entry system and heat shield for returning home
+  1. Safety checks and testing
+  2. The life-support system
+  3. Most of the scientific instruments
+  4. Comfort features such as padding and room for the passenger
+  5. other
+Answering line (line 4): The way home. Sputnik 2 couldn't come back. Its rider was chosen off the street.
+
+### c12|Q2: How did they get a ship built in four weeks?
+Options:
+  0. They skipped safety testing and built it from spare parts of earlier rockets
+  1. Engineers worked round the clock in shifts, with no rest
+  2. They reused the design of Sputnik 1 and adapted it
+  3. They cut corners by dropping everything non-essential from the design
+  4. Khrushchev threatened engineers with punishment if they missed the deadline
+  5. other
+Answering line (line 4): The way home. Sputnik 2 couldn't come back. Its rider was chosen off the street.
+
+### c21|Q3: What had to go?
+Options:
+  0. The re-entry system and heat shield for returning home
+  1. Safety checks and testing
+  2. The life-support system
+  3. Most of the scientific instruments
+  4. Comfort features such as padding and room for the passenger
+  5. other
+Answering line (line 4): The return trip. Three dogs trained for a one-way seat. Only one got it.
+
+### c21|Q2: How did they get a ship built in four weeks?
+Options:
+  0. They skipped safety testing and built it from spare parts of earlier rockets
+  1. Engineers worked round the clock in shifts, with no rest
+  2. They reused the design of Sputnik 1 and adapted it
+  3. They cut corners by dropping everything non-essential from the design
+  4. Khrushchev threatened engineers with punishment if they missed the deadline
+  5. other
+Answering line (line 4): The return trip. Three dogs trained for a one-way seat. Only one got it.
+
+### c22|Q3: What had to go?
+Options:
+  0. The re-entry system and heat shield for returning home
+  1. Safety checks and testing
+  2. The life-support system
+  3. Most of the scientific instruments
+  4. Comfort features such as padding and room for the passenger
+  5. other
+Answering line (line 4): The trip back. So doctors hunted for the toughest passenger they could find.
+
+### c22|Q2: How did they get a ship built in four weeks?
+Options:
+  0. They skipped safety testing and built it from spare parts of earlier rockets
+  1. Engineers worked round the clock in shifts, with no rest
+  2. They reused the design of Sputnik 1 and adapted it
+  3. They cut corners by dropping everything non-essential from the design
+  4. Khrushchev threatened engineers with punishment if they missed the deadline
+  5. other
+Answering line (line 4): The trip back. So doctors hunted for the toughest passenger they could find.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb4/matches.json`, then reply only "done". One entry per item above, id exactly as shown (candidate|question). `match` is the option's index.
+```json
+{"matches": [{"id": "c11|Q3", "match": 5, "why": "one short clause"}]}
+```

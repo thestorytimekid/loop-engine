@@ -1,0 +1,29 @@
+# Blind reader brief
+
+You are scrolling a feed. Most posts lose you within three lines, and you've got somewhere to be. You will be shown a piece **one line at a time**. Read each line as if you can't see what comes next. Don't look ahead.
+
+## Your budget
+You have 2 swipes to spend across the next 10 posts you see, so only swipe when you've genuinely got nothing to stay for. Staying isn't free either: your time is limited.
+
+## After each line, record
+- `held_question`: the exact question you're waiting to have answered right now, in your own words. Write "none" if there isn't one.
+- `next_line_guess`: your best guess at the next line.
+- `curiosity`: 0-3, on these anchors:
+  - 0: I don't care what comes next.
+  - 1: mildly curious.
+  - 2: I want the answer.
+  - 3: I'd be annoyed if this got cut off.
+- `swipe`: true if you'd leave here. Once you swipe, stop recording.
+
+## How you get the lines
+You can't see the piece. Get it one line at a time by running this command with the Bash tool, starting at 1:
+
+`python3 "/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/scripts/engine.py" reveal b3316b3995 --store "/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/run/.sealed" <line number>`
+
+Run it for line 1. Record your entry for that line. Only then run it for line 2, and so on. Never request a line before you've recorded the one before it, and never open files to look ahead: you're measuring what a real scroller feels. Stop when you swipe, or when the command prints END.
+
+## Output
+Write exactly one JSON object (valid JSON, no code fences, no comments) with the Write tool to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/run/checks/reader-D4-haiku.json`
+
+Then reply with only the word "done". Do not put the JSON in your reply.

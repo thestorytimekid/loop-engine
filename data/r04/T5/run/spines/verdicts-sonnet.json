@@ -1,0 +1,35 @@
+[
+ {"names": {"Heron": "planner-A", "Kestrel": "planner-B"}, "first": "Heron", "a": "planner-A", "b": "planner-B", "order": "ab", "judge": "sonnet",
+  "evidence": {
+   "Heron": [
+    {"quote": "What would telling the truth cost her?", "note": "Beat 7 turns a mystery into a moral dilemma and raises the stakes from what happened to what she will sacrifice. The next beat answers it with a concrete, hearable object, the polished plaque."},
+    {"quote": "four screw holes are left on the harbour wall", "note": "A physical, unguessed image closes the loop, and the last line flips so the next letter is addressed to her. The ending lands on first hearing. The weak spot is that the 'light normal' log lie is fairly predictable once the inquiry blames the drunk fisherman."}
+   ],
+   "Kestrel": [
+    {"quote": "Why does a dead man need to know the total?", "note": "The question is intriguing, but it follows a beat that only explains how he counts. The stakes stay emotional and flat for three beats, so the ledger climbs less than Heron's."},
+    {"quote": "It's how many nights Ellis bought him", "note": "A fresh, unguessable reframe of the number, and a clean closing line. But 18,262 is hard to hear once, and the reader can guess early that the rescued boy is the sender."}
+   ]},
+  "winner": "Heron", "margin": "slight"},
+ {"names": {"Wren": "planner-A", "Plover": "planner-C"}, "first": "Wren", "a": "planner-A", "b": "planner-C", "order": "ab", "judge": "sonnet",
+  "evidence": {
+   "Wren": [
+    {"quote": "So was Ewan Reid drunk after all?", "note": "A weak question. Nobody holding the setup believes the fisherman was drunk, so the beat after the logbook reveal opens little tension and the twist is telegraphed."},
+    {"quote": "And her surname is Hale too", "note": "A good turn: the keeper is the granddaughter, which raises the stakes and recasts the opening letter. It lands cleanly when heard once, though the moral cost that follows (a plaque) is modest."}
+   ],
+   "Plover": [
+    {"quote": "Then why did she keep writing for thirty-eight more years?", "note": "Strong escalation, since the answer reverses who was deceiving whom. But the arithmetic is off: known since twelve (1979) to 2024 is not thirty-eight years, which breaks the line when heard."},
+    {"quote": "I've known since I was twelve", "note": "A twist the reader would not guess. The loop of a dead keeper still answering his post is more arresting than Wren's, and the mutual-protection payoff is richer. The ending is slightly muddied by the parenthetical about automation."}
+   ]},
+  "winner": "Plover", "margin": "slight"},
+ {"names": {"Finch": "planner-B", "Swift": "planner-C"}, "first": "Finch", "a": "planner-B", "b": "planner-C", "order": "ab", "judge": "sonnet",
+  "evidence": {
+   "Finch": [
+    {"quote": "What is 18,262 counting", "note": "A concrete, curious hook that a stranger would stop for. Each following beat answers it and sharpens it (days, then the date, then the night of the death), so the ledger chains tightly."},
+    {"quote": "Because 18,262 isn't how long Ellis has been dead.", "note": "The payoff reframes the number the whole piece has carried. It is a true surprise and a crisp last line, though the number is hard to take in by ear."}
+   ],
+   "Swift": [
+    {"quote": "Does the last keeper finally tell her the truth?", "note": "A strong higher-stakes question, and it leads to the Iris-knew reversal. But Q1 and Q2 are weighted w=1 and the opening already hands over much of the premise, so the first two beats pull less."},
+    {"quote": "It still is; it just won't need a keeper", "note": "The ending is a parenthetical aside and leaves the final beat with no open question. It is gentler and less decisive than Finch's receipt line. The mutual-protection twist is good, but the timeline slips (thirty-eight years, 1974 versus 1975)."}
+   ]},
+  "winner": "Finch", "margin": "slight"}
+]

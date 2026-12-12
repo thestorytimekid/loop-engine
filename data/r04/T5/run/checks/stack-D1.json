@@ -1,0 +1,35 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 9: 4 questions open (max 3)",
+    "line 7: UNASKED, answers a question no earlier line raised out loud"
+  ],
+  "soft_problems": [
+    "line 4: vague open ('What does 'The light's on' mean to the people exchanging these cards?')",
+    "line 7: opens nothing",
+    "line 8: closes nothing",
+    "line 10: opens nothing",
+    "line 3: takes a beat to land (Ada got his card, yet the tin holds cards signed Iris, so a listener must work out who is writing to whom.)",
+    "line 4: takes a beat to land (The carbon copies imply the replies were written at the desk, but a listener has to piece that together.)",
+    "line 5: takes a beat to land (The bare 'Iris.' as the answer has to be tied back to the signature in line 3.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    4,
+    2,
+    0
+  ],
+  "diagram": "( ( ( )( )( )( ) ( ( )) ))",
+  "unexpected_closes": 3,
+  "expected_closes": 3,
+  "vague_opens": 1,
+  "pointed_opens": 4,
+  "lines": 11
+}

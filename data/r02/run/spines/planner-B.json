@@ -1,0 +1,106 @@
+{
+  "angle": "the hidden mechanism: how something actually works, the reason behind the reason",
+  "long_loop": {
+    "id": "LL",
+    "opened_at": 1,
+    "question": "How could the corner of a window break apart a whole airliner?",
+    "payoff": "Every flight pressurises the cabin and swells the fuselage slightly, then lets it shrink back on landing. Stress in the skin has to flow around a window opening, and at a sharp corner it bunches into one point, several times higher than in the surrounding skin. Repeated thousands of times, that load grows a fatigue crack from the corner until the skin tears. A rounded corner isn't about surviving one flight: it spreads the stress along the edge, so the crack never gets a point to start from.",
+    "ending": "close"
+  },
+  "reader_predictions": [
+    "Round windows are simply stronger.",
+    "A square window would pop out or blow in the first time the cabin is pressurised.",
+    "It's for aerodynamics or drag.",
+    "Round shapes are cheaper or easier to make.",
+    "It's for looks or a better view.",
+    "The crashes were bombs or bad weather."
+  ],
+  "fact_notes": [
+    "de Havilland Comet: first commercial jet airliner, in service with BOAC from 1952.",
+    "Two Comets broke up in flight in 1954 (January, off Elba; April, near Naples), and the fleet was grounded.",
+    "The Royal Aircraft Establishment at Farnborough tested a whole Comet fuselage in a water tank, pressurising and depressurising it repeatedly to simulate flights; it split after roughly 3,000 pressurisation cycles in total. Say 'a few thousand' rather than an exact figure.",
+    "Cracks started at the corner of a window opening. Comet windows were squarer with tight corners, not perfectly square: say 'squarer' or 'sharp-cornered', never 'square'.",
+    "The Comet cruised much higher than propeller airliners of its day, so the pressure difference across its skin was larger.",
+    "Metal fatigue: repeated loads well below breaking strength can grow cracks. Stress concentrates at sharp corners of openings. Do not invent numbers for either."
+  ],
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "The rounded corners on plane windows exist because of two jet airliners that broke apart in the sky. This line also plants the long loop: how could a window corner do that?",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "Which airliners broke apart, and when?", "w": 1},
+      "held_back": ["the plane's name and year", "that the crack started at a window corner", "the mechanism: pressurisation, fatigue, stress concentration"]
+    },
+    {
+      "i": 2,
+      "beat": "The de Havilland Comet, the world's first jet airliner. In 1954 two of them broke up at cruising height within months of each other, and the fleet was grounded.",
+      "closes": ["Q1"],
+      "opens": {"id": "Q2", "question": "What tore them apart: a bomb, the weather, or the plane itself?", "w": 2},
+      "held_back": ["the cause", "any link to windows"]
+    },
+    {
+      "i": 3,
+      "beat": "The plane itself. To prove it, engineers sank a whole Comet fuselage in a water tank and pumped it up and let it down again and again, one cycle per simulated flight.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "Where did the fuselage finally give way?", "w": 2},
+      "held_back": ["where it failed", "how many cycles it took", "why pumping it up mimics flying"]
+    },
+    {
+      "i": 4,
+      "beat": "After a few thousand simulated flights it split open, and the crack started at the corner of a window opening.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "If the window corner was the weak spot, why did it survive thousands of flights before it broke?", "w": 2},
+      "held_back": ["that one flight was never the danger", "what each flight does to the fuselage"]
+    },
+    {
+      "i": 5,
+      "beat": "Because no single flight was the danger. On every flight the cabin is pressurised, so the fuselage swells very slightly, like a balloon, and on landing it shrinks back. Each flight is one squeeze.",
+      "closes": ["Q4"],
+      "opens": {"id": "Q5", "question": "Older propeller airliners were pressurised too, so why did the Comet suffer?", "w": 2},
+      "held_back": ["altitude", "what repeated squeezing does to metal"]
+    },
+    {
+      "i": 6,
+      "beat": "The Comet flew far higher than the propeller airliners before it, so the gap between cabin air and outside air was bigger, and every squeeze pushed harder on its skin.",
+      "closes": ["Q5"],
+      "opens": {"id": "Q6", "question": "What does a squeeze that small, repeated thousands of times, actually do to metal?", "w": 2},
+      "held_back": ["metal fatigue", "why the corner specifically"]
+    },
+    {
+      "i": 7,
+      "beat": "Metal fatigue. Aluminium that easily survives a load once can grow a tiny crack if it's loaded again and again, and each flight makes the crack a little longer.",
+      "closes": ["Q6"],
+      "opens": {"id": "Q7", "question": "Why did the crack start at the corner of a window and not anywhere else in the skin?", "w": 3},
+      "held_back": ["stress concentration", "what a round shape changes"]
+    },
+    {
+      "i": 8,
+      "beat": "A hole in the skin forces the stress to flow around it, like water round a rock. At a sharp corner the flow has to turn tightly, so the stress bunches into one point, several times higher than in the rest of the skin. That point is where every flight did its damage.",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "So what does a round window do differently?", "w": 3},
+      "held_back": ["that a curve has no point for stress to gather", "whether round means 'stronger'"]
+    },
+    {
+      "i": 9,
+      "beat": "A curve has no corner. The stress flows around it smoothly and spreads along the whole edge, so no single spot takes the hit. Every jet airliner since has had rounded window corners.",
+      "closes": ["Q8"],
+      "opens": {"id": "Q9", "question": "So is a round window just stronger?", "w": 3},
+      "held_back": ["that the difference isn't about one flight at all, but the thousandth"]
+    },
+    {
+      "i": 10,
+      "beat": "Not on any one flight. The Comet's windows held fine for over a thousand flights. A rounded corner just gives a crack nowhere to start, so the flight that would have torn the plane open never comes. That's what the corner of a window can do to a whole airliner.",
+      "closes": ["Q9", "LL"],
+      "opens": null,
+      "held_back": []
+    }
+  ],
+  "self_check": {
+    "every_line_but_last_opens": true,
+    "every_line_but_first_closes": true,
+    "max_open_at_once": 2,
+    "stack_by_line": [2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+    "all_paid_off": true,
+    "note": "The long loop (LL) is planted in line 1 alongside Q1 and stays open until line 10, so the stack is LL plus one short loop throughout. The most surprising true thing (the corner isn't weak on one flight, it's where repeated flights gather their damage) pays off Q4, held from line 4, and LL, held from line 1."
+  }
+}

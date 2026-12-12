@@ -1,0 +1,18 @@
+{"claims": [
+{"line":1,"claim":"Laika flew in 1957","verdict":"true","fix":null,"source":"NASA, 60 years ago: the first animal in orbit (Sputnik 2, 3 Nov 1957)"},
+{"line":1,"claim":"She was the first living thing to orbit Earth","verdict":"true","fix":null,"source":"NASA; Wikipedia Laika (first animal in orbit; earlier animals were suborbital only)"},
+{"line":1,"claim":"She was a Moscow street stray","verdict":"true","fix":null,"source":"Wikipedia Laika; russianspaceweb.com (picked up off Moscow streets)"},
+{"line":2,"claim":"Four weeks before launch, her ship (Sputnik 2) didn't exist","verdict":"true","fix":null,"source":"russianspaceweb.com/sputnik2.html; Wikipedia Sputnik 2 (go-ahead 10-12 Oct 1957, launch 3 Nov, under four weeks to design and build)"},
+{"line":2,"claim":"Khrushchev wanted a second satellite, fast","verdict":"true","fix":null,"source":"Wikipedia Sputnik 2; russianspaceweb.com"},
+{"line":3,"claim":"He wanted it up by the Revolution's fortieth anniversary","verdict":"true","fix":null,"source":"Wikipedia Sputnik 2 (40th anniversary of the October Revolution, 7 Nov 1957)"},
+{"line":4,"claim":"Sputnik 2 had no way home; whoever rode it up was never coming down","verdict":"true","fix":null,"source":"Wikipedia Sputnik 2 / Laika (no re-entry or recovery system; the mission was always one-way)"},
+{"line":5,"claim":"Her handlers favoured strays because street dogs already knew hunger and cold","verdict":"true","fix":null,"source":"Wikipedia Laika (strays assumed hardier against cold and hunger)"},
+{"line":6,"claim":"Her doctor was Vladimir Yazdovsky","verdict":"true","fix":null,"source":"Wikipedia Laika; historycollection.com"},
+{"line":6,"claim":"Yazdovsky took her home to his kids to say goodbye","verdict":"true","fix":null,"source":"Wikipedia Laika (took her home to play with his children before the flight); historycollection.com"},
+{"line":7,"claim":"Moscow told the world she lasted about a week, then died painlessly","verdict":"true","fix":null,"source":"Wikipedia Laika (Soviet statements: she lived about 6-7 days, then was put to sleep with poisoned food)"},
+{"line":8,"claim":"In 2002 a mission scientist admitted she died within hours","verdict":"true","fix":null,"source":"Wikipedia Laika; Guardian Oct 2002 (Dimitri Malashenkov, World Space Congress, Houston: died after about 5-7 hours)"},
+{"line":9,"claim":"A rocket stage never came loose","verdict":"true","fix":null,"source":"Wikipedia Laika / Sputnik 2 (core stage Blok A failed to separate from the payload)"},
+{"line":9,"claim":"Her cabin passed forty degrees","verdict":"true","fix":"Cabin temperature rose to about 40 C (104 F); the figure comes mostly from secondary write-ups of Malashenkov's paper, so keep the wording loose.","source":"Wikipedia Laika (temperature reached 40 C)"},
+{"line":10,"claim":"She was picked for surviving a Moscow street's cold, not heat","verdict":"true","fix":null,"source":"Wikipedia Laika (selected for cold and hunger tolerance)"},
+{"line":10,"claim":"She was dead by the fourth orbit","verdict":"true","fix":"Wikipedia gives the fourth orbit; Malashenkov's own account says 5-7 hours after launch, which is about three to four orbits. Consistent.","source":"Wikipedia Laika; Guardian Oct 2002"}
+]}

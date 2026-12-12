@@ -1,0 +1,220 @@
+# Pairwise judge brief
+
+You compare two pieces and choose the stronger one on a single criterion. Who wrote them doesn't matter. Being shown first or second means nothing: judges who favour whichever piece comes first are thrown out.
+
+## Criterion
+Which plan has the stronger long loop (a question a stranger would stop for, with a true payoff they wouldn't guess) and a ledger where every answer raises a higher-stakes question?
+
+The default criterion, used when none is given: "Which one keeps a reader moving? At every line, does it pay off what the reader was holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each line make sense the moment it lands, heard once? Does the ending land?"
+
+## Context (may be empty)
+You are judging 3 pairs in this call. Judge each pair on its own; codenames are different in every pair. The pieces are plans (question ledgers) for a 10-line storytelling reel, not finished scripts. Quote from the beats or questions.
+
+
+# Pair 1 of 3
+
+## Piece "Heron"
+```
+Long loop question: Yazdovsky said Laika had 'so little time left to live'. How little time did she actually have?
+Long loop payoff: About seven hours. She died of overheating on her fourth orbit, within about five to seven hours of launch, not the days Moscow claimed; it came out only in 2002. The afternoon at his house was close to all the life she had left.
+
+Ledger (beats, not finished lines):
+1. Autumn 1957. Vladimir Yazdovsky, the Soviet doctor who made the final choice of dog for the next Sputnik, picks Laika, a three-year-old Moscow stray, then takes her home to play with his children. He later wrote that he wanted to do something nice for her, because she had so little time left to live.
+   closes: - | opens Q1: How little time did Laika have left? (stakes w=1) | held back: what the ship is and why it's being rushed; that it has no way back down; when and how she died; the official story; the 2002 truth and the real number
+2. Her ride was Sputnik 2. Sputnik 1 had gone up on 4 October; Khrushchev wanted a second launch in time for the 40th anniversary of the Revolution on 7 November, so it was built in about four weeks.
+   closes: Q1 (partly: her time runs to a launch date set by a political anniversary) | opens Q2: Could a ship built in four weeks bring her back? (stakes w=2) | held back: that there is no way down; what goes wrong inside the cabin
+3. No. Sputnik 2 had no way to return to Earth. Whichever dog Yazdovsky picked was going to die up there, and he knew it when he chose her.
+   closes: Q2, Q1 (partly: her time ends in orbit) | opens Q3: So how did they send her off? (stakes w=2) | held back: the sealing-in and the goodbye; how long she lasts
+4. On 31 October, three days before launch, she was sealed into the capsule. Before closing the hatch, the team kissed her nose and wished her a good journey, knowing she would not survive the flight.
+   closes: Q3 | opens Q4: Would she even survive the launch? (stakes w=2) | held back: her heart rate at lift-off; the heat to come
+5. 3 November 1957, lift-off. Her heart rate more than doubled, from about 103 to about 240 beats a minute, but she reached orbit alive: the first animal ever to circle the Earth. The world heard about her from Moscow.
+   closes: Q4 | opens Q5: How long did Moscow say she lived up there? (stakes w=2) | held back: that the official story is false; the cause of death; the real time
+6. For decades the Soviet story was that she lived for days in orbit and died without suffering.
+   closes: Q5, Q1 (partly: the official answer, days) | opens Q6: Was that true? (stakes w=3) | held back: who finally told the truth, and when; the heat; the real number
+7. No. In 2002, 45 years later, Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she had died from overheating.
+   closes: Q6 | opens Q7: What made the cabin so hot? (stakes w=3) | held back: the torn insulation and the temperature; how long she lasted
+8. Part of the capsule's thermal insulation had torn loose during launch, and the cabin heated past 40 degrees C (104 F). Explain it in this one image only; no further mechanics.
+   closes: Q7 | opens Q8: How long did she last in that heat? (stakes w=3) | held back: the orbit count; the hours
+9. The instruments stopped showing signs of life on her fourth orbit. (Split the answer: the orbit count first, the hours on the last line.)
+   closes: Q8 (partly: the fourth orbit) | opens Q9: How long is four orbits? (stakes w=3) | held back: the time in hours; the callback to the doctor's afternoon
+10. Each orbit took about an hour and three quarters, so she was dead within about seven hours of launch (sources say five to seven). Call back to line 1: the 'so little time' Yazdovsky gave her an afternoon at home for came to a matter of hours. Hand over the concrete callback (the afternoon with his children, the hours), never a moral.
+   closes: Q9, Q8, Q1 | opens nothing | held back: -
+```
+
+## Piece "Kestrel"
+```
+Long loop question: What happened to the dog when her seven days of food ran out?
+Long loop payoff: The food never ran out. She died of heat within about five to seven hours of launch, and the week of food was never supplies for a trip there and back: there was no way back, so seven days was simply how long they had planned for her to live. She got a few hours of it.
+
+Ledger (beats, not finished lines):
+1. In November 1957, Soviet engineers sealed seven days of food, in gel form, into a small cabin for a dog they were sending into orbit.
+   closes: - | opens Q1: What happened to the dog when her seven days of food ran out? (stakes w=2) | held back: who the dog was; that there was no way back down; that she died within hours; that the truth came out only in 2002; what the seven days really measured
+2. A week was what the cabin's food and air were built to last, while sensors on her body radioed her pulse and breathing to the ground.
+   closes: Q1 (partly) | opens Q2: Why did anyone need a dog's heartbeat from orbit? (stakes w=2) | held back: who the dog was; that the flight was one-way; how she died
+3. Nobody knew whether a living body could survive a rocket launch and weightlessness. A dog would go before any person did.
+   closes: Q2 | opens Q3: Which dog gets that job? (stakes w=2) | held back: her name and where she came from; that she would not come back
+4. Kudryavka, 'Little Curly': a stray of about three, around six kilos, taken off the streets of Moscow. Strays were chosen because they had already survived hunger and freezing cold. The world would know her as Laika.
+   closes: Q3 | opens Q4: What did the people sending her up know that she didn't? (stakes w=3) | held back: that there was no way down; the scientist's visit home; how and when she died
+5. Shortly before launch, the scientist Vladimir Yazdovsky took her home to play with his children. He said he wanted to do something nice for her, because she had so little time left to live.
+   closes: Q4 (partly) | opens Q5: Why would she have so little time left? (stakes w=3) | held back: that Sputnik 2 could not come back; how long she actually lived
+6. Sputnik 2 was built with no way to come back down. Whatever happened, she would not return.
+   closes: Q5, Q4, Q1 (partly) | opens Q6: Did she at least survive the launch? (stakes w=3) | held back: that she died within hours; that the cabin overheated; what Moscow told the world; what the week of food really measured
+7. Launch, 3 November 1957. Her heart rate more than doubled as the rocket climbed, from about 103 beats a minute to about 240, but she reached orbit alive: the first animal ever to circle the Earth.
+   closes: Q6 | opens Q7: How long did she last up there? (stakes w=3) | held back: that she died within hours; the cause: heat; the official story; who finally told the truth
+8. Moscow's official line was that she lived in orbit for days and died painlessly.
+   closes: Q7 (partly) | opens Q8: Was that the truth? (stakes w=3) | held back: the real number of hours; the cause of death; who said it, and when
+9. In 2002, Dmitri Malashenkov, one of the scientists behind the flight, told a space congress in Houston that she died of overheating within about five to seven hours of launch, with the cabin at around 40 degrees Celsius.
+   closes: Q8, Q7 | opens Q9: Then what was the week of food ever for? (stakes w=3) | held back: what the seven days really measured
+10. The food never ran out, because she never got that far. With no way home, the seven days was never supplies for a trip: it was how long they had planned for her to live. She got a few hours of it.
+   closes: Q9, Q1 | opens nothing | held back: -
+```
+
+## Steps
+1. Two pieces of evidence about Heron. Each starts with an exact quote of at least 4 words copied from Heron, then says what it does or fails to do.
+2. The same for Kestrel, quoting Kestrel.
+3. Only then the verdict: "Heron", "Kestrel" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 2 of 3
+
+## Piece "Wren"
+```
+Long loop question: Yazdovsky said Laika had 'so little time left to live'. How little time did she actually have?
+Long loop payoff: About seven hours. She died of overheating on her fourth orbit, within about five to seven hours of launch, not the days Moscow claimed; it came out only in 2002. The afternoon at his house was close to all the life she had left.
+
+Ledger (beats, not finished lines):
+1. Autumn 1957. Vladimir Yazdovsky, the Soviet doctor who made the final choice of dog for the next Sputnik, picks Laika, a three-year-old Moscow stray, then takes her home to play with his children. He later wrote that he wanted to do something nice for her, because she had so little time left to live.
+   closes: - | opens Q1: How little time did Laika have left? (stakes w=1) | held back: what the ship is and why it's being rushed; that it has no way back down; when and how she died; the official story; the 2002 truth and the real number
+2. Her ride was Sputnik 2. Sputnik 1 had gone up on 4 October; Khrushchev wanted a second launch in time for the 40th anniversary of the Revolution on 7 November, so it was built in about four weeks.
+   closes: Q1 (partly: her time runs to a launch date set by a political anniversary) | opens Q2: Could a ship built in four weeks bring her back? (stakes w=2) | held back: that there is no way down; what goes wrong inside the cabin
+3. No. Sputnik 2 had no way to return to Earth. Whichever dog Yazdovsky picked was going to die up there, and he knew it when he chose her.
+   closes: Q2, Q1 (partly: her time ends in orbit) | opens Q3: So how did they send her off? (stakes w=2) | held back: the sealing-in and the goodbye; how long she lasts
+4. On 31 October, three days before launch, she was sealed into the capsule. Before closing the hatch, the team kissed her nose and wished her a good journey, knowing she would not survive the flight.
+   closes: Q3 | opens Q4: Would she even survive the launch? (stakes w=2) | held back: her heart rate at lift-off; the heat to come
+5. 3 November 1957, lift-off. Her heart rate more than doubled, from about 103 to about 240 beats a minute, but she reached orbit alive: the first animal ever to circle the Earth. The world heard about her from Moscow.
+   closes: Q4 | opens Q5: How long did Moscow say she lived up there? (stakes w=2) | held back: that the official story is false; the cause of death; the real time
+6. For decades the Soviet story was that she lived for days in orbit and died without suffering.
+   closes: Q5, Q1 (partly: the official answer, days) | opens Q6: Was that true? (stakes w=3) | held back: who finally told the truth, and when; the heat; the real number
+7. No. In 2002, 45 years later, Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she had died from overheating.
+   closes: Q6 | opens Q7: What made the cabin so hot? (stakes w=3) | held back: the torn insulation and the temperature; how long she lasted
+8. Part of the capsule's thermal insulation had torn loose during launch, and the cabin heated past 40 degrees C (104 F). Explain it in this one image only; no further mechanics.
+   closes: Q7 | opens Q8: How long did she last in that heat? (stakes w=3) | held back: the orbit count; the hours
+9. The instruments stopped showing signs of life on her fourth orbit. (Split the answer: the orbit count first, the hours on the last line.)
+   closes: Q8 (partly: the fourth orbit) | opens Q9: How long is four orbits? (stakes w=3) | held back: the time in hours; the callback to the doctor's afternoon
+10. Each orbit took about an hour and three quarters, so she was dead within about seven hours of launch (sources say five to seven). Call back to line 1: the 'so little time' Yazdovsky gave her an afternoon at home for came to a matter of hours. Hand over the concrete callback (the afternoon with his children, the hours), never a moral.
+   closes: Q9, Q8, Q1 | opens nothing | held back: -
+```
+
+## Piece "Plover"
+```
+Long loop question: How does a stray dog off a Moscow street end up as the first living thing in orbit?
+Long loop payoff: Khrushchev wanted a new space first for the Revolution's fortieth anniversary, so a ship was built in about four weeks with no way home, and a stray was chosen because street dogs were thought hardened to hunger and cold. That toughness was the wrong kind: the cabin overheated and she was dead by the fourth orbit.
+
+Ledger (beats, not finished lines):
+1. On 3 November 1957, the first living creature ever to orbit the Earth was a stray dog picked up off a Moscow street.
+   closes: - | opens Q1: How does a stray off a Moscow street end up in orbit? (stakes w=2) | held back: her name; the political deadline; that the ship had no way home; why a stray was chosen; how and when she died; the cover-up
+2. The one jump back: four weeks before that launch, her spacecraft didn't exist. Sputnik 1 had just gone up on 4 October, and Khrushchev demanded another launch, fast.
+   closes: Q1 (partly) | opens Q2: Why did Khrushchev need another one so fast? (stakes w=2) | held back: the anniversary date; that the ship couldn't come back; the dog
+3. He wanted it flying by 7 November, the fortieth anniversary of the Revolution. The engineers had about four weeks to build it.
+   closes: Q2 | opens Q3: What gets left out of a spaceship built in four weeks? (stakes w=2) | held back: that there was no way home; who the passenger was
+4. A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.
+   closes: Q3 | opens Q4: So who do you put on a ship that can't come back? (stakes w=3) | held back: that it's a stray; why a stray; her name
+5. A stray: a small female, about three years old, named Laika. Soviet doctors chose street dogs because they believed strays had already learned to survive hunger and freezing cold.
+   closes: Q4, Q1 (partly) | opens Q5: Did the people training her know she wasn't coming back? (stakes w=3) | held back: the doctor's goodbye; how long she lasted; what killed her
+6. They knew. Before the launch, Vladimir Yazdovsky, one of her doctors, took her home to play with his children, because she had so little time left to live.
+   closes: Q5 | opens Q6: How long did she actually last up there? (stakes w=3) | held back: the official story; the real time of death; the cause
+7. Moscow told the world she'd lived about a week in orbit and died painlessly.
+   closes: Q6 (partly) | opens Q7: Was that true? (stakes w=3) | held back: that it was false; the real time of death; the cause
+8. No. In 2002 Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she'd died within hours of launch.
+   closes: Q7, Q6 | opens Q8: What killed her so fast? (stakes w=3) | held back: the cause: heat; the irony against why she was chosen
+9. Heat. Part of the rocket failed to separate, and the cabin climbed past forty degrees.
+   closes: Q8 | opens Q9: Wasn't she picked because she was tough? (stakes w=3) | held back: what kind of tough they'd picked her for; the fourth orbit
+10. She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.
+   closes: Q9, Q1 | opens nothing | held back: -
+```
+
+## Steps
+1. Two pieces of evidence about Wren. Each starts with an exact quote of at least 4 words copied from Wren, then says what it does or fails to do.
+2. The same for Plover, quoting Plover.
+3. Only then the verdict: "Wren", "Plover" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+# Pair 3 of 3
+
+## Piece "Swift"
+```
+Long loop question: What happened to the dog when her seven days of food ran out?
+Long loop payoff: The food never ran out. She died of heat within about five to seven hours of launch, and the week of food was never supplies for a trip there and back: there was no way back, so seven days was simply how long they had planned for her to live. She got a few hours of it.
+
+Ledger (beats, not finished lines):
+1. In November 1957, Soviet engineers sealed seven days of food, in gel form, into a small cabin for a dog they were sending into orbit.
+   closes: - | opens Q1: What happened to the dog when her seven days of food ran out? (stakes w=2) | held back: who the dog was; that there was no way back down; that she died within hours; that the truth came out only in 2002; what the seven days really measured
+2. A week was what the cabin's food and air were built to last, while sensors on her body radioed her pulse and breathing to the ground.
+   closes: Q1 (partly) | opens Q2: Why did anyone need a dog's heartbeat from orbit? (stakes w=2) | held back: who the dog was; that the flight was one-way; how she died
+3. Nobody knew whether a living body could survive a rocket launch and weightlessness. A dog would go before any person did.
+   closes: Q2 | opens Q3: Which dog gets that job? (stakes w=2) | held back: her name and where she came from; that she would not come back
+4. Kudryavka, 'Little Curly': a stray of about three, around six kilos, taken off the streets of Moscow. Strays were chosen because they had already survived hunger and freezing cold. The world would know her as Laika.
+   closes: Q3 | opens Q4: What did the people sending her up know that she didn't? (stakes w=3) | held back: that there was no way down; the scientist's visit home; how and when she died
+5. Shortly before launch, the scientist Vladimir Yazdovsky took her home to play with his children. He said he wanted to do something nice for her, because she had so little time left to live.
+   closes: Q4 (partly) | opens Q5: Why would she have so little time left? (stakes w=3) | held back: that Sputnik 2 could not come back; how long she actually lived
+6. Sputnik 2 was built with no way to come back down. Whatever happened, she would not return.
+   closes: Q5, Q4, Q1 (partly) | opens Q6: Did she at least survive the launch? (stakes w=3) | held back: that she died within hours; that the cabin overheated; what Moscow told the world; what the week of food really measured
+7. Launch, 3 November 1957. Her heart rate more than doubled as the rocket climbed, from about 103 beats a minute to about 240, but she reached orbit alive: the first animal ever to circle the Earth.
+   closes: Q6 | opens Q7: How long did she last up there? (stakes w=3) | held back: that she died within hours; the cause: heat; the official story; who finally told the truth
+8. Moscow's official line was that she lived in orbit for days and died painlessly.
+   closes: Q7 (partly) | opens Q8: Was that the truth? (stakes w=3) | held back: the real number of hours; the cause of death; who said it, and when
+9. In 2002, Dmitri Malashenkov, one of the scientists behind the flight, told a space congress in Houston that she died of overheating within about five to seven hours of launch, with the cabin at around 40 degrees Celsius.
+   closes: Q8, Q7 | opens Q9: Then what was the week of food ever for? (stakes w=3) | held back: what the seven days really measured
+10. The food never ran out, because she never got that far. With no way home, the seven days was never supplies for a trip: it was how long they had planned for her to live. She got a few hours of it.
+   closes: Q9, Q1 | opens nothing | held back: -
+```
+
+## Piece "Linnet"
+```
+Long loop question: How does a stray dog off a Moscow street end up as the first living thing in orbit?
+Long loop payoff: Khrushchev wanted a new space first for the Revolution's fortieth anniversary, so a ship was built in about four weeks with no way home, and a stray was chosen because street dogs were thought hardened to hunger and cold. That toughness was the wrong kind: the cabin overheated and she was dead by the fourth orbit.
+
+Ledger (beats, not finished lines):
+1. On 3 November 1957, the first living creature ever to orbit the Earth was a stray dog picked up off a Moscow street.
+   closes: - | opens Q1: How does a stray off a Moscow street end up in orbit? (stakes w=2) | held back: her name; the political deadline; that the ship had no way home; why a stray was chosen; how and when she died; the cover-up
+2. The one jump back: four weeks before that launch, her spacecraft didn't exist. Sputnik 1 had just gone up on 4 October, and Khrushchev demanded another launch, fast.
+   closes: Q1 (partly) | opens Q2: Why did Khrushchev need another one so fast? (stakes w=2) | held back: the anniversary date; that the ship couldn't come back; the dog
+3. He wanted it flying by 7 November, the fortieth anniversary of the Revolution. The engineers had about four weeks to build it.
+   closes: Q2 | opens Q3: What gets left out of a spaceship built in four weeks? (stakes w=2) | held back: that there was no way home; who the passenger was
+4. A way back. Sputnik 2 had no means of bringing its passenger home: the trip was one-way from the start.
+   closes: Q3 | opens Q4: So who do you put on a ship that can't come back? (stakes w=3) | held back: that it's a stray; why a stray; her name
+5. A stray: a small female, about three years old, named Laika. Soviet doctors chose street dogs because they believed strays had already learned to survive hunger and freezing cold.
+   closes: Q4, Q1 (partly) | opens Q5: Did the people training her know she wasn't coming back? (stakes w=3) | held back: the doctor's goodbye; how long she lasted; what killed her
+6. They knew. Before the launch, Vladimir Yazdovsky, one of her doctors, took her home to play with his children, because she had so little time left to live.
+   closes: Q5 | opens Q6: How long did she actually last up there? (stakes w=3) | held back: the official story; the real time of death; the cause
+7. Moscow told the world she'd lived about a week in orbit and died painlessly.
+   closes: Q6 (partly) | opens Q7: Was that true? (stakes w=3) | held back: that it was false; the real time of death; the cause
+8. No. In 2002 Dimitri Malashenkov, one of the scientists behind the mission, told a space congress in Houston that she'd died within hours of launch.
+   closes: Q7, Q6 | opens Q8: What killed her so fast? (stakes w=3) | held back: the cause: heat; the irony against why she was chosen
+9. Heat. Part of the rocket failed to separate, and the cabin climbed past forty degrees.
+   closes: Q8 | opens Q9: Wasn't she picked because she was tough? (stakes w=3) | held back: what kind of tough they'd picked her for; the fourth orbit
+10. She was: tough against the hunger and cold of a Moscow street, the reason a stray was in orbit at all. Not against heat. By the fourth orbit she was dead. Callback to the Moscow street of line 1 and the cold of line 5.
+   closes: Q9, Q1 | opens nothing | held back: -
+```
+
+## Steps
+1. Two pieces of evidence about Swift. Each starts with an exact quote of at least 4 words copied from Swift, then says what it does or fails to do.
+2. The same for Linnet, quoting Linnet.
+3. Only then the verdict: "Swift", "Linnet" or "tie" when neither is clearly stronger.
+
+A script checks every quote against the piece it is filed under. A verdict with a misfiled quote is thrown out.
+
+
+## Output
+Write one JSON list, one object per pair in the order above, with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T3/run/spines/verdicts-sonnet.json` (absolute path), then reply only "done". Fill in every field; keep `names`, `first`, `a`, `b`, `order` and `judge` exactly as given:
+```json
+[
+{"names": {"Heron": "planner-A", "Kestrel": "planner-B"}, "first": "Heron", "a": "planner-A", "b": "planner-B", "order": "ab", "judge": "sonnet", "evidence": {"Heron": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Kestrel": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Heron|Kestrel|tie", "margin": "slight|clear|decisive"},
+{"names": {"Wren": "planner-A", "Plover": "planner-C"}, "first": "Wren", "a": "planner-A", "b": "planner-C", "order": "ab", "judge": "sonnet", "evidence": {"Wren": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Plover": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Wren|Plover|tie", "margin": "slight|clear|decisive"},
+{"names": {"Swift": "planner-B", "Linnet": "planner-C"}, "first": "Swift", "a": "planner-B", "b": "planner-C", "order": "ab", "judge": "sonnet", "evidence": {"Swift": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}], "Linnet": [{"quote": "...", "note": "..."}, {"quote": "...", "note": "..."}]}, "winner": "Swift|Linnet|tie", "margin": "slight|clear|decisive"}
+]
+```

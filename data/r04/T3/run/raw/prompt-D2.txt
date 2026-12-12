@@ -1,0 +1,147 @@
+# Drafter brief
+
+You write a piece one line at a time, following a ledger that is already planned. You are a scriptwriter, not an assistant: no preamble, no sign-off, no summary.
+
+First, read these three files in full: `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/method.md`, `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/examples.md` and `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/formats.md`. Never reuse a phrase from the examples.
+
+## Inputs
+- Format: reel (spoken storytelling reel), 10 lines, ending: close the long loop on the last line
+- The ledger to follow:
+```json
+{
+  "angle": "the object: tell it through one concrete thing (an object, a number, a document, a place) that carries the whole story, and reveal what it really means last. Object: the seven days of gel food sealed into Sputnik 2's cabin.",
+  "long_loop": {
+    "question": "What happened to the dog when her seven days of food ran out?",
+    "payoff": "The food never ran out. She died of heat within about five to seven hours of launch, and the week of food was never supplies for a trip there and back: there was no way back, so seven days was simply how long they had planned for her to live. She got a few hours of it.",
+    "ending": "close"
+  },
+  "predictions": [
+    "She lived the week, then they brought her home",
+    "She starved when the food ran out",
+    "She was put to sleep on purpose at the end of the week",
+    "She died quickly and painlessly, as Moscow said",
+    "The food was a margin of safety for a return trip"
+  ],
+  "story": {
+    "person": "Laika, born Kudryavka, a Moscow street stray about three years old; with Vladimir Yazdovsky, the scientist who took her home before launch",
+    "moment": "3 November 1957, the launch of Sputnik 2, and the first hours in orbit",
+    "stakes": "her life: whether the first animal sent into orbit lives, and for how long",
+    "turn": "the cabin overheated and she died within hours, a fact hidden until a scientist said it out loud in 2002; the week of food was a planned lifespan, not a supply"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "In November 1957, Soviet engineers sealed seven days of food, in gel form, into a small cabin for a dog they were sending into orbit.",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "What happened to the dog when her seven days of food ran out?", "w": 2},
+      "held_back": ["who the dog was", "that there was no way back down", "that she died within hours", "that the truth came out only in 2002", "what the seven days really measured"]
+    },
+    {
+      "i": 2,
+      "beat": "A week was what the cabin's food and air were built to last, while sensors on her body radioed her pulse and breathing to the ground.",
+      "closes": ["Q1 (partly)"],
+      "opens": {"id": "Q2", "question": "Why did anyone need a dog's heartbeat from orbit?", "w": 2},
+      "held_back": ["who the dog was", "that the flight was one-way", "how she died"]
+    },
+    {
+      "i": 3,
+      "beat": "Nobody knew whether a living body could survive a rocket launch and weightlessness. A dog would go before any person did.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "Which dog gets that job?", "w": 2},
+      "held_back": ["her name and where she came from", "that she would not come back"]
+    },
+    {
+      "i": 4,
+      "beat": "Kudryavka, 'Little Curly': a stray of about three, around six kilos, taken off the streets of Moscow. Strays were chosen because they had already survived hunger and freezing cold. The world would know her as Laika.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "What did the people sending her up know that she didn't?", "w": 3},
+      "held_back": ["that there was no way down", "the scientist's visit home", "how and when she died"]
+    },
+    {
+      "i": 5,
+      "beat": "Shortly before launch, the scientist Vladimir Yazdovsky took her home to play with his children. He said he wanted to do something nice for her, because she had so little time left to live.",
+      "closes": ["Q4 (partly)"],
+      "opens": {"id": "Q5", "question": "Why would she have so little time left?", "w": 3},
+      "held_back": ["that Sputnik 2 could not come back", "how long she actually lived"]
+    },
+    {
+      "i": 6,
+      "beat": "Sputnik 2 was built with no way to come back down. Whatever happened, she would not return.",
+      "closes": ["Q5", "Q4", "Q1 (partly)"],
+      "opens": {"id": "Q6", "question": "Did she at least survive the launch?", "w": 3},
+      "held_back": ["that she died within hours", "that the cabin overheated", "what Moscow told the world", "what the week of food really measured"]
+    },
+    {
+      "i": 7,
+      "beat": "Launch, 3 November 1957. Her heart rate more than doubled as the rocket climbed, from about 103 beats a minute to about 240, but she reached orbit alive: the first animal ever to circle the Earth.",
+      "closes": ["Q6"],
+      "opens": {"id": "Q7", "question": "How long did she last up there?", "w": 3},
+      "held_back": ["that she died within hours", "the cause: heat", "the official story", "who finally told the truth"]
+    },
+    {
+      "i": 8,
+      "beat": "Moscow's official line was that she lived in orbit for days and died painlessly.",
+      "closes": ["Q7 (partly)"],
+      "opens": {"id": "Q8", "question": "Was that the truth?", "w": 3},
+      "held_back": ["the real number of hours", "the cause of death", "who said it, and when"]
+    },
+    {
+      "i": 9,
+      "beat": "In 2002, Dmitri Malashenkov, one of the scientists behind the flight, told a space congress in Houston that she died of overheating within about five to seven hours of launch, with the cabin at around 40 degrees Celsius.",
+      "closes": ["Q8", "Q7"],
+      "opens": {"id": "Q9", "question": "Then what was the week of food ever for?", "w": 3},
+      "held_back": ["what the seven days really measured"]
+    },
+    {
+      "i": 10,
+      "beat": "The food never ran out, because she never got that far. With no way home, the seven days was never supplies for a trip: it was how long they had planned for her to live. She got a few hours of it.",
+      "closes": ["Q9", "Q1"],
+      "opens": null,
+      "held_back": []
+    }
+  ],
+  "self_check": {
+    "every_line_but_last_opens": true,
+    "every_line_but_first_closes": true,
+    "max_open_at_once": 3,
+    "max_open_note": "Peak is after line 5: Q1, Q4, Q5.",
+    "all_opens_paid": true,
+    "time": "Told forward from November 1957; one jump, to 2002 at line 9, and it is the turn.",
+    "fact_flags": [
+      "Line 2: 'about a week' of life support is the commonly given figure; drafters should not state an exact hour count.",
+      "Line 7: heart rate figures (about 103 to about 240 beats a minute) are the commonly cited telemetry numbers; 'more than doubled' is the safe wording.",
+      "Line 8: Soviet accounts varied (died after several days; put down painlessly before the air ran out). Keep it to 'lived for days and died painlessly'.",
+      "Line 10: do not claim the food was untouched; say it never ran out, or that she got only hours of it."
+    ]
+  }
+}
+```
+- **Your lead turn types:** reverse, escalate, confirm-then-twist. Lean on these wherever they fit, and rotate in others so the rhythm doesn't repeat.
+
+## Hard limits (a script checks these, and a draft that breaks them is thrown out)
+- **Reel:** at most 14 words a line and 140 words in total. Count them as you go. A reel that runs past a minute loses the viewer, however good it is.
+- **Post:** at most 30 words a line.
+- **Say every question out loud.** The question a line answers must already be in the words the reader has seen, not only in the ledger. "Some did." only works if the line before asked who. If the ledger's question isn't voiced yet, voice it in the line before.
+- **Move forward in time.** Tell the story in order. Use at most one time jump, and only when the jump is itself the turn.
+- **One new name at a time.** Introduce a person only when the story needs them, and say who they are in the same breath.
+
+## For every line, in order
+1. Read the lines you've already written, and **count the questions the reader is holding right now**. The long loop counts.
+   - If 3 are open, this line must pay one off before it opens anything new, or pay off two at once. Four open questions is one too many to hold: the reader loses the thread.
+   - If only the long loop is open, this line must open a new short question. One thread on its own goes slack.
+2. **Predict the obvious.** Write down 3 answers a reader would expect next. Save them in `obvious`.
+3. **Sample wide.** Privately list 5 ways the line could go, and give each a rough probability of being what a typical writer would write. Then list 3 more that are unlikely (under 10%) but true to the ledger and consistent with everything so far.
+4. **Pick** from the unlikely set the line that:
+   - is a real answer to the held question;
+   - is none of the obvious answers;
+   - makes sense the moment it lands;
+   - makes the ledger's next question unavoidable.
+5. **Write the line** in the format's voice: short, concrete, with the key word last.
+6. **Hear it once.** Read the line as a stranger hearing it once at speaking pace, knowing only the lines before it. If they'd have to stop and work it out, rewrite it plainer. Surprise comes from the answer, never from a puzzle about what the line means.
+
+**The last line** pays off the long loop with a callback to something concrete from earlier, ideally handed to the viewer ("that window beside your seat"). It never ends on a general moral.
+
+You may adjust a beat's wording, or swap two adjacent beats, if it makes a sharper chain. Never drop the long loop.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T3/run/drafts/D2.json` (an absolute path), with `"spine": "planner-B"`, using the chain schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`. Then reply only "done".

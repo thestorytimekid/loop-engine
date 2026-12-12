@@ -1,0 +1,41 @@
+You are a judge. Compare two reel scripts (spoken to camera) on one criterion. Who wrote them doesn't matter. Being shown first or second means nothing.
+
+Criterion: Which piece keeps a viewer or reader moving to the end? At every line, does it pay off what they were holding with an answer they didn't see coming, and leave them with a sharper, higher-stakes question? Does each answer make sense the moment it lands? Does the ending land? Would it work spoken aloud in under a minute?
+
+## Piece "Heron"
+```
+1. Yesterday the postman brought me a letter for a man who drowned fifty years ago.
+2. Thomas Hale. Keeper of this lighthouse before me. Swept off the rocks in the storm of '74.
+3. They never found his body.
+4. Local postmark. Fresh stamp. Handwriting shaking like whoever wrote it was very old, or very scared.
+5. Inside, one line: 'I know you didn't drown, Thomas. I watched you swim to shore.'
+6. I've kept this light for fifty years, and nobody comes out here. Nobody.
+7. So whoever wrote this has been watching this island for half a century.
+8. I burned the letter. Locked the door. Checked the windows twice.
+9. But that's not what's keeping me up tonight.
+10. It's that nobody on this coast knows my real name is Thomas.
+```
+
+## Piece "Kestrel"
+```
+1. Skerrin Point's lighthouse keeper drowned in 1974. He still answers his Christmas post.
+2. Last December, the new keeper got a card for 'Tom Rennick, Keeper.'
+3. In the desk, a biscuit tin held forty-nine more, all signed Iris.
+4. Clipped to each, a carbon of a reply: 'The light's on. Tom.'
+5. He drowned saving a seven-year-old from a capsized boat. Her name was Iris.
+6. Her mother said he'd moved lighthouses, so she'd never blame herself.
+7. The tin passed keeper to keeper. Each replied as Tom. Until March.
+8. March, the light goes automatic. The new keeper, Ada Quayle, writes the last reply.
+9. She wrote the truth, then opened Iris's card: 'I've known since I was twelve.'
+10. Iris kept writing so a keeper would still write Tom's name. Soon, none would.
+11. So Ada binned the truth and wrote: 'Tom's light is still on. Ada.'
+```
+
+Steps:
+1. Two pieces of evidence about Heron. Each starts with an exact quote of at least 4 words copied from Heron, then says what it does or fails to do.
+2. The same for Kestrel, quoting Kestrel.
+3. Only then the verdict: "Heron", "Kestrel" or "tie".
+
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r04/T5/h2h/v-opus-ba.json`:
+{"judge":"opus","order":"ba","evidence":{"Heron":[{"quote":"...","note":"..."},{"quote":"...","note":"..."}],"Kestrel":[{"quote":"...","note":"..."},{"quote":"...","note":"..."}]},"winner":"Heron|Kestrel|tie","margin":"slight|clear|decisive"}
+Then reply with your verdict in one line.

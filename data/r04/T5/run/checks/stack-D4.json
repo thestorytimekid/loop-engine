@@ -1,0 +1,33 @@
+{
+  "pass": false,
+  "hard_problems": [
+    "line 5: 4 questions open (max 3)"
+  ],
+  "soft_problems": [
+    "line 2: vague open ('What does the number 18,262 mean?')",
+    "line 2: closes nothing",
+    "line 10: opens nothing",
+    "line 4: takes a beat to land (The listener has to hold 365 and count back a year in their head to see it points to the night of the death.)",
+    "line 10: takes a beat to land (The listener has to work out that 'adds one' means one more day and the number is a running day count.)",
+    "line 11: takes a beat to land (The 'receipt' image needs a moment to land as each number counting a night of life Ellis gave him.)"
+  ],
+  "depth_by_line": [
+    1,
+    2,
+    3,
+    3,
+    4,
+    3,
+    3,
+    2,
+    3,
+    3,
+    0
+  ],
+  "diagram": "( ( ( )( ( ))( )( ))( (  )))",
+  "unexpected_closes": 1,
+  "expected_closes": 4,
+  "vague_opens": 1,
+  "pointed_opens": 3,
+  "lines": 11
+}

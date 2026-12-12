@@ -1,0 +1,41 @@
+[
+ {
+  "pair": 1,
+  "evidence_A": [
+   "Line 1's long loop ('How could a file called \"Small Forces\" lose a $125 million spacecraft?') has a strong ironic hook, and line 3's 'Nothing, on their own terms: every number was correct' is a genuine confirm-then-twist that raises a sharper question (how can a correct number be read wrong?).",
+   "The payoff undercuts itself. Line 6 says navigators noticed the drift and raised it, but line 10 claims the pushes were 'too small to look wrong' and calls a 4.45x error 'a rounding error'. The callback to the name is clever but not quite true, and the units cause is spent at line 4, so lines 5-9 drift into chronology (what happened at Mars, how low, whose fault) rather than escalating."
+  ],
+  "evidence_B": [
+   "Line 1's long loop ('A navigator warned... Why did nobody act on the warning?') is a human question a stranger would stop for. The payoff, that the warning lost to an unfilled form, is true, concrete and hard to guess, and line 10 makes line 1 read differently.",
+   "The ledger escalates at almost every step: line 3 ('on paper 110 km still looked safe') reverses the threat, line 4 ('people who were there recall agreeing to do it') sets up line 5's 'It was never done', and line 7 ('The navigator had been right') lifts the stakes before the cause. Line 9's cost question is the one flatter beat."
+  ],
+  "winner": "B",
+  "margin": "clear"
+ },
+ {
+  "pair": 2,
+  "evidence_A": [
+   "Line 1's '49 seconds early' is a crisp hook, but line 2 ('Early meant low... about 57 km') answers most of it straight away. That deflates the long loop above the fold, and lines 4-7 become a unit-conversion explainer (pounds, newtons, 4.45) where each answer is technical rather than higher-stakes.",
+   "Line 9 delivers the strongest reveal ('set aside because they hadn't filed it on the proper form') and then drops it for a callback in line 10 ('nine months of nudges catching up at once'). That callback is poetic but loose as a true payoff, because the 49 seconds is a sign of the low altitude, not the nudges arriving together."
+  ],
+  "evidence_B": [
+   "The long loop is built around the human warning and pays it off with the form in line 10, so the most surprising true fact is the ending rather than a detail in the middle.",
+   "The answers raise the stakes in order. Line 2 kills 'they had no proof' (110 km estimate), line 3 makes it look safe, lines 4-5 take away the last-chance burn ('It was never done'), and line 7 confirms 'The navigator had been right' before the cause. Each step leaves a sharper question."
+  ],
+  "winner": "B",
+  "margin": "clear"
+ },
+ {
+  "pair": 3,
+  "evidence_A": [
+   "The chain is clean: every line closes the previous question and opens one, and line 3's 'Either way, gone' raises the stakes early. But line 2 ('Early meant low... 57 km') answers most of the long loop at once, so lines 4-7 turn into a units explainer with flat questions ('How big a difference is a pound versus a newton?').",
+   "Line 9's form reveal is the highest-stakes answer in the plan, but it is pushed aside by line 10's callback ('nine months of nudges catching up at once'), which is a loose reframe rather than a true payoff the reader wouldn't guess."
+  ],
+  "evidence_B": [
+   "The long loop question ('How could a file called \"Small Forces\" lose a $125 million spacecraft?') holds until line 10. Line 3's twist ('every number was correct, and every number was read about four and a half times too small') and line 9's reversal ('The rule existed; the file broke it') both turn expectations and raise the stakes.",
+   "Line 2 opens without closing anything. Line 10's payoff ('too small to look wrong... nobody checks a rounding error') conflicts with line 6, where navigators did notice, and calling a 4.45x error a rounding error is wrong. So the name callback is satisfying but only partly true."
+  ],
+  "winner": "B",
+  "margin": "slight"
+ }
+]

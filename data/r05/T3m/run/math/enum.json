@@ -1,0 +1,104 @@
+{
+ "questions": [
+  {
+   "id": "Q1",
+   "options": [
+    "She was sent up to orbit and never returned; she died in space",
+    "She came back alive and was celebrated as a hero",
+    "She orbited for a few days and then the craft burned up on re-entry",
+    "She became a Soviet propaganda symbol and was honoured with statues and stamps",
+    "She survived in orbit for weeks until her oxygen ran out"
+   ]
+  },
+  {
+   "id": "Q2",
+   "options": [
+    "They skipped safety testing and built it from spare parts of earlier rockets",
+    "Engineers worked round the clock in shifts, with no rest",
+    "They reused the design of Sputnik 1 and adapted it",
+    "They cut corners by dropping everything non-essential from the design",
+    "Khrushchev threatened engineers with punishment if they missed the deadline"
+   ]
+  },
+  {
+   "id": "Q3",
+   "options": [
+    "The re-entry system and heat shield for returning home",
+    "Safety checks and testing",
+    "The life-support system",
+    "Most of the scientific instruments",
+    "Comfort features such as padding and room for the passenger"
+   ]
+  },
+  {
+   "id": "Q4",
+   "options": [
+    "A dog",
+    "A monkey",
+    "A human cosmonaut volunteer",
+    "A rabbit or other small animal",
+    "A mouse or rat"
+   ]
+  },
+  {
+   "id": "Q5",
+   "options": [
+    "Yes, strays were hardier and coped better than pedigree dogs",
+    "No, hunger and cold had nothing to do with the dangers of spaceflight",
+    "Partly, she coped with confinement and poor food but not with stress or heat",
+    "It made her easy to find, cheap and disposable rather than better suited",
+    "It helped her tolerate the cramped, cold cabin"
+   ]
+  },
+  {
+   "id": "Q7",
+   "options": [
+    "No, she actually died much sooner than claimed",
+    "No, she lived much longer than claimed",
+    "Yes, she lasted about a week and died painlessly",
+    "No, she did not die painlessly; she suffered",
+    "Yes, though the details were exaggerated"
+   ]
+  },
+  {
+   "id": "Q8",
+   "options": [
+    "Overheating in the cabin",
+    "Stress and panic from the launch",
+    "Lack of oxygen",
+    "A fault with the life-support system",
+    "Radiation exposure"
+   ]
+  },
+  {
+   "id": "Q9",
+   "options": [
+    "Only a few minutes",
+    "A few hours",
+    "About a day",
+    "Several days",
+    "About a week, as first claimed"
+   ]
+  },
+  {
+   "id": "LL@4",
+   "options": [
+    "She was sent up to orbit and never returned; she died in space",
+    "She came back alive and was celebrated as a hero",
+    "She orbited for a few days and then the craft burned up on re-entry",
+    "She became a Soviet propaganda symbol and was honoured with statues and stamps",
+    "She survived in orbit for weeks until her oxygen ran out"
+   ]
+  },
+  {
+   "id": "LL@7",
+   "options": [
+    "She was sent up to orbit and never returned; she died in space",
+    "She came back alive and was celebrated as a hero",
+    "She orbited for a few days and then the craft burned up on re-entry",
+    "She became a Soviet propaganda symbol and was honoured with statues and stamps",
+    "She survived in orbit for weeks until her oxygen ran out"
+   ]
+  }
+ ]
+}

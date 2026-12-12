@@ -1,0 +1,5 @@
+{"lines":[
+{"i":1,"closes":[],"opens":{"id":"Q1","question":"How many hearts?","specificity":"specific"},"label":"open"},
+{"i":2,"closes":["Q1"],"close_quality":"expected","opens":{},"label":"close"},
+{"i":3,"closes":[],"opens":{},"label":"neither"},
+{"i":4,"closes":[],"opens":{},"label":"neither"}]}

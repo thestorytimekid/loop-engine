@@ -1,0 +1,34 @@
+[
+ {
+  "a": "X",
+  "b": "Y",
+  "order": "ab",
+  "winner": "B",
+  "margin": "slight",
+  "judge": "judge-lines-sonnet.json"
+ },
+ {
+  "a": "P",
+  "b": "Q",
+  "order": "ab",
+  "winner": "B",
+  "margin": "slight",
+  "judge": "judge-lines-sonnet.json"
+ },
+ {
+  "a": "X",
+  "b": "Y",
+  "order": "ba",
+  "winner": "A",
+  "margin": "clear",
+  "judge": "judge-lines-opus.json"
+ },
+ {
+  "a": "P",
+  "b": "Q",
+  "order": "ba",
+  "winner": "A",
+  "margin": "slight",
+  "judge": "judge-lines-opus.json"
+ }
+]

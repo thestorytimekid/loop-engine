@@ -1,0 +1,115 @@
+# Drafter brief
+
+You write a piece one line at a time, following a ledger that is already planned. You are a scriptwriter, not an assistant: no preamble, no sign-off, no summary.
+
+First, read these three files in full: `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/method.md`, `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/examples.md` and `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/formats.md`. Never reuse a phrase from the examples.
+
+## Inputs
+- Format: post (written post, 10 lines; spine id for the "spine" field: planner-A)
+- The ledger to follow:
+```json
+{
+  "angle": "the person: tell it through one person at one moment of decision, and what it cost them",
+  "long_loop": {
+    "question": "A NASA navigator warned that the Mars Climate Orbiter was coming in too low. Why did nobody act on the warning?",
+    "payoff": "The navigator was right: the orbiter was flying far lower than the official numbers said, because Lockheed Martin's ground software was reporting thruster pushes in pound-force seconds, which NASA's software read as newton-seconds, a factor of 4.45. At least two navigators had flagged the drift, and their concerns were dismissed because they hadn't filled out the form to document them. The warning that could have saved a $327.6 million mission lost to a form.",
+    "ending": "close"
+  },
+  "ledger": [
+    {
+      "i": 1,
+      "beat": "September 1999. One of the navigators flying NASA's Mars Climate Orbiter warns that it is coming in to Mars too low. The person is the navigator; no name, because none is verified (never invent one). Reader predictions to avoid or twist late: they had no proof; a manager overruled them out of arrogance; a typo by one engineer; it crashed into the ground.",
+      "closes": [],
+      "opens": {"id": "Q1", "question": "Why did nobody act on the navigator's warning?", "w": 2},
+      "held_back": ["that the warning was right", "the units error", "the form", "the last-chance burn", "that the orbiter was lost", "that someone else had seen it too"]
+    },
+    {
+      "i": 2,
+      "beat": "It wasn't for lack of numbers. The orbiter was meant to pass about 226 km above Mars; the week before arrival the team's own estimate had sunk to 150-170 km, and 24 hours out it read 110 km. Kills the prediction 'they had no proof' while keeping the long loop open (stays below the fold, must not close Q1).",
+      "closes": ["Q1 (partly)"],
+      "opens": {"id": "Q2", "question": "How low was too low for it to survive?", "w": 2},
+      "held_back": ["the survival floor", "the real altitude", "why the estimates were sinking"]
+    },
+    {
+      "i": 3,
+      "beat": "About 80 km: the lowest the orbiter was thought able to survive. So on paper 110 km still looked safe, with room to spare.",
+      "closes": ["Q2"],
+      "opens": {"id": "Q3", "question": "Was there still a way to lift it higher before it arrived?", "w": 2},
+      "held_back": ["the last-chance burn", "the real altitude", "the units error"]
+    },
+    {
+      "i": 4,
+      "beat": "Yes: one last optional course correction, Trajectory Correction Maneuver 5. A meeting was called to consider firing it, and people who were there recall agreeing to do it. This is the moment of decision.",
+      "closes": ["Q3"],
+      "opens": {"id": "Q4", "question": "Did they fire it?", "w": 3},
+      "held_back": ["that it was never done", "what happened on arrival"]
+    },
+    {
+      "i": 5,
+      "beat": "It was never done. Confirm-then-twist: the reader's hope after 'they agreed' is taken away in four words.",
+      "closes": ["Q4"],
+      "opens": {"id": "Q5", "question": "What happened when it reached Mars?", "w": 3},
+      "held_back": ["the 49 seconds", "the real altitude", "the units error", "the form"]
+    },
+    {
+      "i": 6,
+      "beat": "23 September 1999. The orbiter slipped behind Mars 49 seconds earlier than expected, and was never heard from again. Zoom: the 49 seconds is the first sign it was lower than anyone's numbers said.",
+      "closes": ["Q5"],
+      "opens": {"id": "Q6", "question": "How low had it actually gone?", "w": 3},
+      "held_back": ["the real altitude", "the cause", "the cost", "the form"]
+    },
+    {
+      "i": 7,
+      "beat": "Later calculations put its path about 57 km above the surface. Under the 80 km floor from line 3, and roughly half the 110 km the official estimate showed. The navigator had been right.",
+      "closes": ["Q6", "Q1 (partly)"],
+      "opens": {"id": "Q7", "question": "How could the official numbers be that far off?", "w": 3},
+      "held_back": ["the units error", "the cost", "that a second navigator had seen it", "the form"]
+    },
+    {
+      "i": 8,
+      "beat": "Hidden cause, one line, one image: Lockheed Martin's ground software reported the push from each thruster firing in pound-force seconds; NASA's navigation software read every number as newton-seconds. Each push was 4.45 times bigger than the books said. Explanation only as the answer to Q7, just before the last reveals.",
+      "closes": ["Q7"],
+      "opens": {"id": "Q8", "question": "What did that mistake cost?", "w": 3},
+      "held_back": ["the price", "that at least two navigators had flagged it", "the form"]
+    },
+    {
+      "i": 9,
+      "beat": "Cost: the whole mission, $327.6 million, after more than nine months flying to Mars (launched 11 December 1998). The reader now knows the warning was right and what ignoring it cost, so the long loop is at its tightest.",
+      "closes": ["Q8"],
+      "opens": {"id": "Q9", "question": "Was the navigator the only one who'd seen it coming?", "w": 3},
+      "held_back": ["the second navigator", "why the warnings were dismissed: the form"]
+    },
+    {
+      "i": 10,
+      "beat": "No. At least two navigators had flagged the drift. Their concerns were dismissed because they hadn't filled out the form to document them. Closes the long loop on one concrete object, the form, and makes line 1 read differently: the warning didn't lose to a lack of proof or to arrogance, it lost to paperwork. End on the form, no moral.",
+      "closes": ["Q9", "Q1"],
+      "opens": null,
+      "held_back": []
+    }
+  ]
+}
+```
+- **Your lead turn types:** reframe, hidden cause, zoom. Lean on these wherever they fit, and rotate in others so the rhythm doesn't repeat.
+
+## For every line, in order
+1. Read the lines you've already written, and **count the questions the reader is holding right now**. The long loop counts.
+   - If 3 are open, this line must pay one off before it opens anything new, or pay off two at once. Four open questions is one too many to hold: the reader loses the thread.
+   - If only the long loop is open, this line must open a new short question. One thread on its own goes slack.
+2. **Predict the obvious.** Write down 3 answers a reader would expect next. Save them in `obvious`.
+3. **Sample wide.** Privately list 5 ways the line could go, and give each a rough probability of being what a typical writer would write. Then list 3 more that are unlikely (under 10%) but true to the ledger and consistent with everything so far.
+4. **Pick** from the unlikely set the line that:
+   - is a real answer to the held question;
+   - is none of the obvious answers;
+   - makes sense the moment it lands;
+   - makes the ledger's next question unavoidable.
+5. **Write the line** in the format's voice: short, concrete, with the key word last.
+
+**The last line** pays off the long loop with a callback to something concrete from earlier, ideally handed to the viewer ("that window beside your seat"). It never ends on a general moral.
+
+You may adjust a beat's wording, or swap two adjacent beats, if it makes a sharper chain. Never drop the long loop.
+
+## Output
+Write exactly one JSON object (valid JSON, no code fences, no comments) with the Write tool to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/run/drafts/D1.json`
+ Use the chain schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`.
+Then reply with only the word "done". Do not put the JSON in your reply.

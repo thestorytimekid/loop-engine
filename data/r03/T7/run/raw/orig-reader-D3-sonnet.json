@@ -1,0 +1,12 @@
+{"entries":[
+{"line":1,"held_question":"What did that one file do to destroy the spacecraft?","next_line_guess":"It contained a wrong number or a unit mix-up.","curiosity":3,"swipe":false},
+{"line":2,"held_question":"What was wrong with the numbers it handed over?","next_line_guess":"They were in the wrong units.","curiosity":3,"swipe":false},
+{"line":3,"held_question":"Why were correct numbers read about 4.5 times too small?","next_line_guess":"Imperial vs metric mix-up.","curiosity":3,"swipe":false},
+{"line":4,"held_question":"If it was a known unit error, why did nobody catch it over nine months?","next_line_guess":"Small errors accumulated and went unnoticed.","curiosity":2,"swipe":false},
+{"line":5,"held_question":"Did anyone notice the drift, and why did nobody act?","next_line_guess":"Some navigators noticed but were ignored.","curiosity":2,"swipe":false},
+{"line":6,"held_question":"What happened when the engine fired at Mars?","next_line_guess":"The probe came in too low and was lost.","curiosity":2,"swipe":false},
+{"line":7,"held_question":"How far off was it and what became of it?","next_line_guess":"It was far too low and burned up.","curiosity":2,"swipe":false},
+{"line":8,"held_question":"Who wrote the file in the wrong units, and why wasn't it checked?","next_line_guess":"The contractor used pounds despite the spec.","curiosity":2,"swipe":false},
+{"line":9,"held_question":"What is the takeaway tying it together?","next_line_guess":"A closing line on small errors adding up.","curiosity":1,"swipe":false},
+{"line":10,"held_question":"none","next_line_guess":"END","curiosity":0,"swipe":false}
+]}

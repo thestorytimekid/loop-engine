@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Why send a dog up with only a week of food, and what happened to her?", "next_line_guess": "She was never meant to come back, or something about how she was chosen.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 2, "held_question": "Does her heartbeat tell us she is alive up there, and for how long?", "next_line_guess": "The signal goes quiet at some point.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 3, "held_question": "Did her heart survive the launch?", "next_line_guess": "Her name, or details of the dog and the launch.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 4, "held_question": "Why this particular dog, and what happened to her?", "next_line_guess": "Why strays were chosen, and the dog's name.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 5, "held_question": "Why does she have so little time left, and what happens to her?", "next_line_guess": "Something about her time running out before launch, or her fate in orbit.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 6, "held_question": "Is this a one-way trip, and how does she die?", "next_line_guess": "How she died, and when.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 7, "held_question": "What killed her, and how long did she last?", "next_line_guess": "She died in orbit, and the cause is in dispute.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 8, "held_question": "Is the official story true?", "next_line_guess": "No, the real account came out later.", "curiosity": 3, "lost": false, "swipe": false},
+{"i": 9, "held_question": "What was the real cause of her death?", "next_line_guess": "A callback to the seven days, or the story's final turn.", "curiosity": 2, "lost": false, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "END", "curiosity": 2, "lost": false, "swipe": false}
+]}

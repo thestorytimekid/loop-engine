@@ -1,0 +1,26 @@
+[
+{"names": {"Heron": "planner-B", "Kestrel": "planner-A"}, "first": "Heron", "a": "planner-A", "b": "planner-B", "order": "ba", "judge": "opus",
+ "evidence": {"Heron": [
+   {"quote": "It's how many nights Ellis bought him, and Davey wants him to have the receipt.", "note": "The payoff reframes the one object the reader has held since line 2: the same number flips from a count of grief to a count of life given. A stranger would not guess it, and it is true to everything set up before."},
+   {"quote": "Counting days from when?", "note": "The middle of the ledger is procedural. Lines 3 to 5 answer puzzle questions (what is it counting, from when, what happened) without raising the stakes much, so the climb only really starts at line 8."}],
+  "Kestrel": [
+   {"quote": "He asks one thing: was the light burning that night?", "note": "Once this question is asked, the answer (the dead keeper let it go out and lied) is fairly easy to guess. The main payoff of the long loop is predictable, even though it is well built."},
+   {"quote": "And her surname is Hale too: Tomas was her grandfather", "note": "This turn sharply raises the stakes and makes the questions that follow (what would it cost her, what does she write back) feel more personal. The ledger climbs well from here, but the surprise is in the cost, not in the answer to the long loop."}]},
+ "winner": "Heron", "margin": "slight"},
+{"names": {"Wren": "planner-C", "Plover": "planner-A"}, "first": "Wren", "a": "planner-A", "b": "planner-C", "order": "ba", "judge": "opus",
+ "evidence": {"Wren": [
+   {"quote": "the keeper of Skerrin Point lighthouse drowned in 1974, and he has answered a letter every Christmas since.", "note": "A long-loop question a stranger would stop for: an impossible event stated flat. Every answer that follows (the girl he saved, the promise, the handed-on tin) explains it while raising a new question."},
+   {"quote": "It says: 'I've known since I was twelve.'", "note": "A double reversal nobody would guess. The protected party was protecting the protectors, and the automation deadline gives the last question real stakes. One small flaw: 'thirty-eight more years' doesn't add up (twelve in 1979 to 2024 is 45)."}],
+  "Plover": [
+   {"quote": "He asks one thing: was the light burning that night?", "note": "Once asked, this question points straight at the answer (the light was out and the log lies). The core payoff of the long loop is guessable."},
+   {"quote": "Her mother polishes it every Sunday.", "note": "A strong, concrete stake that makes the choice cost something, and the ledger does climb. But the escalation is in the consequences, not in a surprising truth, so it falls behind Wren's twist."}]},
+ "winner": "Wren", "margin": "clear"},
+{"names": {"Finch": "planner-C", "Swift": "planner-B"}, "first": "Finch", "a": "planner-B", "b": "planner-C", "order": "ba", "judge": "opus",
+ "evidence": {"Finch": [
+   {"quote": "Ada is the last keeper it will ever have, so this reply is the last one.", "note": "It adds a ticking deadline in the middle of the ledger, so each question that follows (will she tell the truth, why did Iris keep writing, what does Ada write back) carries more weight than the one before."},
+   {"quote": "so she kept writing for them, so that every Christmas somebody at Skerrin Point would still sit down and say Tom's name.", "note": "A payoff nobody would guess that turns the whole fifty years inside out: both ends were protecting each other. It is earned and it pays off the opening impossibility."}],
+  "Swift": [
+   {"quote": "The oldest says 365, and each one after is a year of days higher.", "note": "A clean, concrete clue, but lines 3 to 5 solve a puzzle rather than raise the stakes. The questions stay at about the same weight until Davey is found."},
+   {"quote": "18,262 isn't how long Ellis has been dead. It's how many nights Ellis bought him", "note": "A moving reframe of the central object, but it is one reveal at the very end. Finch has two reversals and a deadline, so its ledger climbs harder."}]},
+ "winner": "Finch", "margin": "clear"}
+]

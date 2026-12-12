@@ -1,0 +1,90 @@
+# Matcher brief
+
+For each question below, read the line that answers it and decide which listed option it matches. Count it as a match only if the line clearly gives that answer. If it gives a different answer, choose "other".
+
+## Items
+### Q3: What had to go?
+Options:
+  0. The re-entry system and heat shield for returning home
+  1. Safety checks and testing
+  2. The life-support system
+  3. Most of the scientific instruments
+  4. Comfort features such as padding and room for the passenger
+  5. other
+Answering line (line 4): The way home. Whoever rode Sputnik 2 up was never coming down.
+
+### Q2: How did they get a ship built in four weeks?
+Options:
+  0. They skipped safety testing and built it from spare parts of earlier rockets
+  1. Engineers worked round the clock in shifts, with no rest
+  2. They reused the design of Sputnik 1 and adapted it
+  3. They cut corners by dropping everything non-essential from the design
+  4. Khrushchev threatened engineers with punishment if they missed the deadline
+  5. other
+Answering line (line 4): The way home. Whoever rode Sputnik 2 up was never coming down.
+
+### Q4: Who would be sent up on a one-way trip?
+Options:
+  0. A dog
+  1. A monkey
+  2. A human cosmonaut volunteer
+  3. A rabbit or other small animal
+  4. A mouse or rat
+  5. other
+Answering line (line 5): A stray named Laika. Street dogs, doctors reckoned, already knew hunger and cold.
+
+### Q7: Was that account true?
+Options:
+  0. No, she actually died much sooner than claimed
+  1. No, she lived much longer than claimed
+  2. Yes, she lasted about a week and died painlessly
+  3. No, she did not die painlessly; she suffered
+  4. Yes, though the details were exaggerated
+  5. other
+Answering line (line 8): She hadn't. In 2002, a mission scientist admitted she'd died within hours.
+
+### Q8: How did she die within hours?
+Options:
+  0. Overheating in the cabin
+  1. Stress and panic from the launch
+  2. Lack of oxygen
+  3. A fault with the life-support system
+  4. Radiation exposure
+  5. other
+Answering line (line 9): Heat. A rocket stage never came loose, and her cabin passed forty degrees.
+
+### Q9: How long did she last in that heat?
+Options:
+  0. Only a few minutes
+  1. A few hours
+  2. About a day
+  3. Several days
+  4. About a week, as first claimed
+  5. other
+Answering line (line 10): Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+
+### Q5: Would a street dog's toughness against hunger and cold help her in orbit?
+Options:
+  0. Yes, strays were hardier and coped better than pedigree dogs
+  1. No, hunger and cold had nothing to do with the dangers of spaceflight
+  2. Partly, she coped with confinement and poor food but not with stress or heat
+  3. It made her easy to find, cheap and disposable rather than better suited
+  4. It helped her tolerate the cramped, cold cabin
+  5. other
+Answering line (line 10): Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+
+### Q1: What happened to the street stray who orbited Earth?
+Options:
+  0. She was sent up to orbit and never returned; she died in space
+  1. She came back alive and was celebrated as a hero
+  2. She orbited for a few days and then the craft burned up on re-entry
+  3. She became a Soviet propaganda symbol and was honoured with statues and stamps
+  4. She survived in orbit for weeks until her oxygen ran out
+  5. other
+Answering line (line 10): Picked for surviving a Moscow street's cold. Not heat. Dead by the fourth orbit.
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/matches.json`, then reply only "done". One entry per item above (Q3, Q2, Q4, Q7, Q8, Q9, Q5, Q1). `match` is the option's index.
+```json
+{"matches": [{"id": "Q2", "match": 5, "why": "one short clause"}]}
+```

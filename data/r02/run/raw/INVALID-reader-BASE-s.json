@@ -1,0 +1,12 @@
+{"lines": [
+{"i": 1, "held_question": "Why were planes falling out of the sky, and what did that have to do with window shape?", "next_line_guess": "A specific crash or plane model where the square windows were blamed.", "curiosity": 2, "swipe": false},
+{"i": 2, "held_question": "What went wrong with the Comet?", "next_line_guess": "Some of them started crashing and nobody knew why.", "curiosity": 2, "swipe": false},
+{"i": 3, "held_question": "Why did they break apart in mid-air?", "next_line_guess": "Investigators went looking for the cause, probably the windows.", "curiosity": 3, "swipe": false},
+{"i": 4, "held_question": "What did the water tank test show?", "next_line_guess": "The fuselage cracked after a certain number of cycles.", "curiosity": 3, "swipe": false},
+{"i": 5, "held_question": "Where did it crack?", "next_line_guess": "The metal cracked at a window corner.", "curiosity": 2, "swipe": false},
+{"i": 6, "held_question": "Why the corner, and what does that mean for windows?", "next_line_guess": "Sharp corners concentrate stress, so windows became round.", "curiosity": 2, "swipe": false},
+{"i": 7, "held_question": "none", "next_line_guess": "Repeated flexing causes fatigue and cracks.", "curiosity": 1, "swipe": false},
+{"i": 8, "held_question": "none", "next_line_guess": "Round corners spread the stress, which is why windows are oval now.", "curiosity": 1, "swipe": false},
+{"i": 9, "held_question": "none", "next_line_guess": "A closing line about looking at the window next time you fly.", "curiosity": 1, "swipe": false},
+{"i": 10, "held_question": "none", "next_line_guess": "End of piece.", "curiosity": 0, "swipe": false}
+]}

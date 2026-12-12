@@ -1,0 +1,78 @@
+{
+  "reader": "D4-haiku",
+  "piece_id": "b3316b3995",
+  "swiped": false,
+  "swipe_line": null,
+  "entries": [
+    {
+      "line": 1,
+      "held_question": "How did one ground software file lose a 125 million dollar spacecraft?",
+      "next_line_guess": "It was a units mix-up, probably pounds versus newtons or similar.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 2,
+      "held_question": "What went wrong with a file whose job sounds so dull, and how did that sink the probe?",
+      "next_line_guess": "The file's numbers were in the wrong units when the navigators used them.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 3,
+      "held_question": "Why were the numbers wrong by a factor of four and a half, and what caused that?",
+      "next_line_guess": "A unit conversion gap explains the 4.5 times difference.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 4,
+      "held_question": "Why did nobody catch the pounds versus newtons mismatch before it hit the flight plan?",
+      "next_line_guess": "Someone assumed the units matched and no check existed.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 5,
+      "held_question": "How did the probe end up so far off course from these small errors?",
+      "next_line_guess": "The probe fired more often than planned and the errors piled up.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 6,
+      "held_question": "Why did no one formally flag the disagreement, and what happened to the optional correction?",
+      "next_line_guess": "The correction was skipped and the warning stayed informal.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 7,
+      "held_question": "How did a 49 second early burn lose the probe, and what happened after that?",
+      "next_line_guess": "The probe was too low on the approach and was destroyed or lost in the atmosphere.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 8,
+      "held_question": "Did it burn up or skip off into orbit around the Sun?",
+      "next_line_guess": "The piece will say the fate is unknown, then draw a lesson.",
+      "curiosity": 1,
+      "swipe": false
+    },
+    {
+      "line": 9,
+      "held_question": "Why was the file in pounds when a metric rule existed, and why did nothing enforce it?",
+      "next_line_guess": "The point is that a rule without a check does nothing.",
+      "curiosity": 2,
+      "swipe": false
+    },
+    {
+      "line": 10,
+      "held_question": "none",
+      "next_line_guess": "The piece ends on the file name and the lesson of small errors adding up.",
+      "curiosity": 1,
+      "swipe": false
+    }
+  ]
+}

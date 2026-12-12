@@ -1,0 +1,16 @@
+{
+  "spine": "planner-B",
+  "lines": [
+    {"i": 1, "line": "Skerrow Lighthouse got a letter for Ellis Marr, a keeper fifty years dead.", "closes": [], "opens": {"id": "Q1", "question": "Who would write to a keeper fifty years dead, and why?"}, "turn": "none", "obvious": ["a letter from a lost relative", "junk mail never updated", "a prank"]},
+    {"i": 2, "line": "Nell, the new keeper, opened it. No note. Just one pencilled number: 18,262.", "closes": ["Q1 (partly: what the letter says)"], "opens": {"id": "Q2", "question": "What is 18,262 counting?"}, "turn": "zoom", "obvious": ["a love letter", "an apology", "a name and an address"]},
+    {"i": 3, "line": "In the stores, a biscuit tin held forty-nine more, one each November.", "closes": [], "opens": {"id": "Q3", "question": "What do the older letters say?"}, "turn": "escalate", "obvious": ["a code to crack", "a phone number", "an old account number"]},
+    {"i": 4, "line": "The oldest said 365. Count back that many days: the night Ellis drowned.", "closes": ["Q3", "Q2"], "opens": {"id": "Q4", "question": "How did Ellis drown?"}, "turn": "reframe", "obvious": ["random numbers", "a lottery ticket", "the same number every year"]},
+    {"i": 5, "line": "That night's log: a boat on the rocks. Ellis roped down to it.", "closes": ["Q4 (partly: how it happened)"], "opens": {"id": "Q5", "question": "Did he save anyone down there?"}, "turn": "hidden-cause", "obvious": ["he fell from the gallery", "he slipped on the rocks", "he was lost in a storm"]},
+    {"i": 6, "line": "He got a boy onto the ledge. The next wave took Ellis.", "closes": ["Q5", "Q4"], "opens": {"id": "Q6", "question": "What happened to the boy?"}, "turn": "cost", "obvious": ["nobody was saved", "the whole crew drowned", "he saved everyone and survived"]},
+    {"i": 7, "line": "The boy was Davey Pask, nine. The log's last line: \"Boy safe.\"", "closes": ["Q6"], "opens": {"id": "Q7", "question": "Is that boy still alive, and is he the one writing?"}, "turn": "zoom", "obvious": ["the boy drowned too", "the boy was never named", "a long account of the rescue"]},
+    {"i": 8, "line": "Ashore, Nell found the sender: Davey, 59, whose window faces the light.", "closes": ["Q7", "Q1 (partly: who)"], "opens": {"id": "Q8", "question": "Why would Davey write to the man who died saving him?"}, "turn": "who", "obvious": ["Ellis's widow", "Ellis's grown-up child", "the old assistant keeper"]},
+    {"i": 9, "line": "Nell said sorry he'd spent fifty years counting a death. He shook his head.", "closes": ["Q8 (partly: it isn't grief)"], "opens": {"id": "Q9", "question": "If it isn't counting a death, what is it counting?"}, "turn": "reverse", "obvious": ["he says it's guilt", "he cries and thanks her", "he says he never got over it"]},
+    {"i": 10, "line": "Every night at bedtime, he stands at that window and adds one.", "closes": ["Q9 (partly: how he counts it)"], "opens": null, "turn": "zoom", "obvious": ["he marks the anniversary once a year", "he visits the grave", "he lights a candle"]},
+    {"i": 11, "line": "Every number in that tin is a receipt for nights Ellis bought him.", "closes": ["Q9", "Q8", "Q1"], "opens": null, "turn": "reframe", "obvious": ["it's days since Ellis died", "it's a way of saying sorry", "it's grief he can't let go of"]}
+  ]
+}

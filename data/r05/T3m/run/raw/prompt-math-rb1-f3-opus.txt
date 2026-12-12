@@ -1,0 +1,56 @@
+# Forecaster brief
+
+You are a reader. You've only seen the lines shown for each question, nothing after them. For each question, spread **exactly 100 points** across its options, according to how likely you think each one is to be the real answer.
+
+Be honest. If you're sure, put most of the points on one option. If you're torn, spread them. "other" means "none of these".
+
+## Questions
+### c11: Was the stray chosen for a reason, or grabbed because they were in a hurry?
+Lines you have seen:
+1. The first animal to orbit Earth was a Moscow stray. Picked, or just grabbed?
+Options:
+  0. It was chosen deliberately: the scientists screened strays for toughness and temperament
+  1. It was grabbed in a hurry because the launch deadline left no time to choose properly
+  2. It was picked because strays were cheap and expendable, so nobody would mind losing one
+  3. It was chosen because it was small, calm and easy to fit in the capsule
+  4. It was a mix: a quick grab off the street, then tested and kept because it coped well
+  5. other
+### c12: Why would scientists want a street stray, not a lab dog, in orbit?
+Lines you have seen:
+1. In 1957, Soviet scientists picked a dog for orbit. On purpose, a street stray.
+Options:
+  0. Strays were tougher and could survive hunger, cold and stress better than pampered lab dogs
+  1. Strays were cheap and expendable, so losing one mattered less
+  2. Strays were used to harsh conditions, so they would cope with the cramped, noisy capsule
+  3. Lab dogs were already needed for other experiments, and strays were easy to find
+  4. Propaganda: a street dog made a better story for the Soviet public
+  5. Strays were seen as adaptable and calm, with fewer fussy habits than bred dogs
+  6. other
+### c21: Why would living on the street win you the first seat into orbit: nobody would miss you, you were tough, or you were cheap?
+Lines you have seen:
+1. In 1957, the first passenger to orbit Earth got the seat for being homeless.
+Options:
+  0. Nobody would miss a homeless dog, so it was expendable
+  1. A street survivor was tougher and could endure hunger, cold and stress
+  2. It was cheap, since strays cost nothing to get and keep
+  3. Strays were used to being cold, cramped and underfed, like the capsule
+  4. It was a good story: a dog from nowhere reaching space
+  5. Stray dogs were assumed to be smart from having to survive
+  6. other
+### c22: Who was this passenger off a Moscow street, and why send someone sleeping rough into orbit first?
+Lines you have seen:
+1. In 1957, the first passenger to orbit Earth had been sleeping rough in Moscow.
+Options:
+  0. A small stray dog the scientists picked up off a Moscow street
+  1. A dog caught by a lab worker while out walking and chosen on a whim
+  2. A mongrel chosen for its calm temperament after a round of tests
+  3. Because strays were cheap and expendable, so the risk cost little
+  4. Because a tough street survivor could endure the cold, hunger and stress of launch
+  5. Because a street dog would make a good story for the Soviet public
+  6. other
+
+## Output
+Write exactly one JSON object with the Write tool to `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r05/T3m/run/math/rb1/f3.json`, then reply only "done". Each points list has one number per option, in the same order, with "other" last, and adds up to 100. One entry for every question above (c11, c12, c21, c22).
+```json
+{"forecasts": [{"id": "c11", "points": [40, 30, 10, 10, 5, 5]}]}
+```

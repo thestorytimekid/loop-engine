@@ -1,0 +1,46 @@
+# Loop parser brief
+
+You label a finished piece line by line: what each line pays off, and what question it leaves the reader holding. You judge structure only, not taste.
+
+## Definitions
+- **Open:** the line raises a question the reader now wants answered.
+  Example: "We found his car at the airport." opens "Why was his car at the airport?"
+- **Close:** the line answers a question an earlier line raised.
+  Example: "He'd bought a one-way ticket to Vegas." closes "Why the airport?"
+- **Both:** the line closes one question and opens another. This is the goal for most lines.
+- **Neither:** the line restates, explains or decorates without answering or raising anything.
+
+## Steps
+1. Read the piece below once, all the way through.
+2. Go line by line and keep a ledger of the open questions, labelled Q1, Q2 and so on.
+3. **Closes.** For each line, list the IDs it closes. Rate `close_quality`:
+   - "unexpected" if most readers would not have predicted this answer;
+   - "expected" if they would;
+   - "none" if the line closes nothing.
+   If the line answers a question only in part and leaves it open (common for the long loop), list it under `advances` instead of `closes`.
+4. **Opens.** Write the question the line opens as a literal question ending in "?". If you can't write one, it opens nothing. Rate `specificity`:
+   - "vague" if a reader couldn't name possible answers;
+   - "specific" if they could name 2-4;
+   - "pointed" if it's specific and close to 50/50.
+5. Name the **long loop**: the one question the whole piece is really about (usually opened in line 1 or 2, and paid off last, or left open). Put its ID in `long_loop`.
+6. At the end, list the questions still open.
+
+## The piece
+```
+1. In 1999 NASA lost a $125 million spacecraft, and the investigators pinned it on one ground software file, named "Small Forces".
+2. Its job was dull: log every tiny thruster puff the probe made on its nine-month trip, and pass the list to the navigators steering it from Pasadena.
+3. Every number on that list was correct. And every one was read as four and a half times too small.
+4. The file counted in pounds of force. The navigation software counted in newtons, so every push went into the plan at under a quarter of its real size.
+5. It wasn't a handful. The probe had a single solar wing on one side, sunlight kept twisting it, and it puffed far more often than planned: nine months of nudges, each one bigger than the ground believed.
+6. Some navigators did. Their tracking kept disagreeing with the model, and they said so, but informally, never on the formal anomaly report. An optional last course correction was talked over and skipped.
+7. On 23 September 1999 it fired its engine to brake into orbit, passed behind Mars, and never called home. It had gone behind the planet 49 seconds early.
+8. 57 kilometres up. The lowest it could survive was about 80. It either broke up in the air or skipped off into orbit round the Sun, and nobody knows which.
+9. Lockheed Martin's team in Colorado wrote the file in pounds. The interface document both teams had agreed already demanded metric. The rule existed; nothing ever held the file up against it.
+10. Read the file's name again: Small Forces. Each push in it was too small to look wrong on any day someone checked, and nine months of them put $125 million of spacecraft 57 kilometres above Mars.
+```
+
+## Output
+Write exactly one JSON object (valid JSON, no code fences, no comments) with the Write tool to this absolute path:
+`/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/evals/r03/T7/run/checks/parser-D4.json`
+ Use the parser schema from `/Users/bhanu/Desktop/Basecamp/code projects/loop-engine/dist/writing-engine/record.md`.
+Then reply with only the word "done". Do not put the JSON in your reply.

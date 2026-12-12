@@ -1,0 +1,14 @@
+{"lines": [
+ {"i": 1, "closes": [], "close_quality": "none", "opens": {"id": "Q1", "question": "Why are plane windows shaped the way they are?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 2, "closes": [], "close_quality": "none", "opens": {"id": "Q2", "question": "Does that outward push wear the metal down over time?", "specificity": "specific"}, "advances": ["Q1"], "label": "open"},
+ {"i": 3, "closes": ["Q2"], "close_quality": "expected", "opens": {"id": "Q3", "question": "Where does that fatigue show up first?", "specificity": "specific"}, "advances": [], "label": "both"},
+ {"i": 4, "closes": ["Q3"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"},
+ {"i": 5, "closes": [], "close_quality": "none", "opens": {"id": "Q4", "question": "What did the Comet's rectangular windows do to the aircraft?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 6, "closes": [], "close_quality": "none", "opens": {"id": "Q5", "question": "What caused the two Comets to break apart?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 7, "closes": [], "close_quality": "none", "opens": {"id": "Q6", "question": "Where would the tank-tested Comet split?", "specificity": "specific"}, "advances": [], "label": "open"},
+ {"i": 8, "closes": ["Q6"], "close_quality": "expected", "opens": {"id": "Q7", "question": "Why would a corner tear when the skin was built to take the load?", "specificity": "specific"}, "advances": ["Q4", "Q5"], "label": "both"},
+ {"i": 9, "closes": ["Q4", "Q5", "Q7"], "close_quality": "unexpected", "opens": null, "advances": [], "label": "close"},
+ {"i": 10, "closes": ["Q1"], "close_quality": "expected", "opens": null, "advances": [], "label": "close"}
+],
+"long_loop": "Q1",
+"open_at_end": []}
