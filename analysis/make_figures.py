@@ -345,7 +345,7 @@ def heat():
     rows = REPORT["lines"]
     keys = [("S", "Suspense", "torn between answers"), ("C", "Payoff", "surprise of the answer"),
             ("P", "Pull", "strength of the new question"), ("G", "Long loop", "on schedule"), ("L", "Line score", "the weighted mix")]
-    w, h = 880, 380
+    w, h = 880, 404
     L, top, cw, ch = 210, 104, 62, 44
     b = [head("Every line, measured", "Five numbers per line, each 0 to 1, computed from what blind forecasters did, not from anyone rating the line.")]
     for i, r in enumerate(rows):
@@ -429,7 +429,7 @@ def functions():
             ent = [(X(p / 100), Y(0 if p in (0, 100) else -((p / 100) * math.log2(p / 100) + (1 - p / 100) * math.log2(1 - p / 100)))) for p in range(0, 101, 2)]
             b.append('<polyline fill="none" class="bases" stroke-width="2" stroke-dasharray="5 4" points="' + " ".join(f"{x:.1f},{y:.1f}" for x, y in ent) + '"/>')
             b.append('<polyline fill="none" class="s1s" stroke-width="2.5" points="' + " ".join(f"{x:.1f},{y:.1f}" for x, y in pts) + '"/>')
-            b.append(f'<circle cx="{X(0.5)}" cy="{Y(1)}" r="5" class="s1"/>' + T(X(0.5), Y(1) + 22, "a coin flip: peak pull", 11, "ink2", "middle"))
+            b.append(f'<circle cx="{X(0.5)}" cy="{Y(1)}" r="5" class="s1"/>' + T(X(0.5) + 12, Y(1) - 6, "a coin flip: peak pull", 11, "ink2"))
             b.append(T(X(0.1), Y(0.04), "sure it's not", 10.5, "ink3") + T(X(0.9), Y(0.04), "sure it is", 10.5, "ink3", "end"))
             b.append(f'<line x1="{L}" y1="{bot + 56}" x2="{L + 22}" y2="{bot + 56}" class="s1s" stroke-width="2.5"/>' + T(L + 28, bot + 60, "suspense", 11, "ink2"))
             b.append(f'<line x1="{L + 110}" y1="{bot + 56}" x2="{L + 132}" y2="{bot + 56}" class="bases" stroke-width="2" stroke-dasharray="5 4"/>' + T(L + 138, bot + 60, "uncertainty, 2 options (entropy)", 11, "ink2"))
