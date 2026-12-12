@@ -75,7 +75,7 @@ The writer chose between 20 pairs of real draft lines. Ten were used to write a 
 
 What the writer picks, in short: stakes over specifications, the person over the date, a concrete ritual over a summary, no moral tag at the end, and a hard short last line over a metaphor. One pair, the writer's pick first:
 
-> ✔ *"Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast."*
+> ✔ *"Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast."*<br>
 > ✘ *"Food and air for a week, and wires radioing her heartbeat back to Earth."*
 
 Ten held-back picks is a small test. It's a direction, not a proof.

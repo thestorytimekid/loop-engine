@@ -25,8 +25,8 @@ It ships as two working tools for Claude Code:
 
 Every line does two jobs. It **answers** the question the last line raised, and it **asks** a new, sharper one. So the reader never reaches a moment with nothing left to wonder about, and never has a natural place to stop.
 
-> **2.** Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.
-> **3.** He wanted it up by the Revolution's fortieth anniversary. *Something had to go.*
+> **2.** Four weeks before launch, her ship didn't exist. Soviet leader Khrushchev wanted one, fast.<br>
+> **3.** He wanted it up by the Revolution's fortieth anniversary. *Something had to go.*<br>
 > **4.** *The way home.* Whoever rode Sputnik 2 up was never coming down.
 
 Line 3 asks *what had to go?* Line 4 answers it with something you didn't see coming, and the answer itself raises a worse question: *who do you put on a ship that can't come back?*
@@ -49,20 +49,16 @@ Here is a whole reel the engine wrote, drawn as a map of its questions. Each arc
 Nobody in the room writes the piece in one go. Each step is a separate AI agent with a short brief, and the agents never see each other's reasoning, only files.
 
 ```mermaid
-flowchart LR
-    B([Brief]) --> P1[Planner<br/>person angle]
-    B --> P2[Planner<br/>object angle]
-    B --> P3[Planner<br/>outcome angle]
-    P1 & P2 & P3 --> J1{{Judges pick<br/>2 best plans}}
-    J1 --> D[4 drafters<br/>line by line]
-    D --> PA[Loop parser<br/>checks structure]
+flowchart TB
+    B([Brief]) --> P[3 planners<br/>person · object · outcome]
+    P --> J1{{Judges keep<br/>the 2 best plans}}
+    J1 --> D[4 drafters<br/>write line by line]
+    D --> PA[Loop parser + stack check<br/>structure pass or fail]
     PA --> J2{{Judges rank<br/>passing drafts}}
     J2 --> R[Blind readers<br/>one line at a time]
-    R --> A[Assemble<br/>best lines]
-    A --> V[One revision]
-    V --> F[Fact-check]
-    F --> OUT([Script + question map])
-    OUT -.math mode.-> M[Forecasters, matcher,<br/>checkers measure every line]
+    R --> A[Assemble best lines<br/>one revision · fact-check]
+    A --> OUT([Script + question map])
+    OUT -. math mode .-> M[Forecasters, matcher, checkers<br/>measure every line]
     M -.-> CH([Tension chart])
 ```
 
@@ -81,7 +77,7 @@ $$
 which combine into one score per line, and a tension curve for the whole piece:
 
 $$
-L = 0.35\,S + 0.30\,C + 0.20\,P + 0.15\,G \qquad\qquad T_t = \sum_{\text{open questions}} w_q \cdot H_q
+L = 0.35\cdot S + 0.30\cdot C + 0.20\cdot P + 0.15\cdot G \qquad\qquad T_t = \sum_{\text{open questions}} w_q \cdot H_q
 $$
 
 <p align="center"><img src="figures/tension.svg" alt="Tension curve" width="880"></p>

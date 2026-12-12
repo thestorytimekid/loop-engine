@@ -48,7 +48,7 @@ $$
 How much pull does an open question have? The research says curiosity peaks when people feel about 50% sure (Kang et al., 2009). The simplest curve with that shape is:
 
 $$
-s(p) = 4\,p\,(1-p)
+s(p) = 4\cdot p\cdot (1-p)
 $$
 
 At p = 0.5 it equals 1, its peak. At p = 0 or p = 1 it's zero. The 4 just stretches the peak up to 1.
@@ -74,7 +74,7 @@ $$
 If readers had put 89% on it, surprise is 0.11. If they'd put 5% on it, surprise is 0.95. The **payoff C** of a line is the surprise of each question it answers, weighted by stakes. A line that answers two questions at once gets a 25% bonus for each extra one (psychologists call a single answer that fills several gaps an *epiphany*), capped at 1:
 
 $$
-C_t = \min\!\Big(1,\ \overline{(1-q)\,w}\ \times\ \big(1 + 0.25\,(n_{\text{closed}}-1)\big)\Big)
+C_t = \min\Big(1,\ \overline{(1-q)\cdot w}\ \times\ \big(1 + 0.25\cdot (n_{\text{closed}}-1)\big)\Big)
 $$
 
 ## Step 5 · Pull of the new question → P
@@ -98,7 +98,7 @@ The long loop (the big question) shouldn't be answered all at once, and shouldn'
 So the forecasters bet on the big question three times: at line 1, a third of the way in, and two-thirds of the way in. **G** measures how close the real uncertainty is to a straight line falling to zero:
 
 $$
-G_t = 1 - \Big|\, H_{\text{long}}(t) - H_{\text{long}}(1)\cdot\Big(1 - \frac{t-1}{n-1}\Big) \Big|
+G_t = 1 - \Big| H_{\text{long}}(t) - H_{\text{long}}(1)\cdot\Big(1 - \frac{t-1}{n-1}\Big) \Big|
 $$
 
 <p align="center"><img src="../figures/long-loop.svg" alt="Long-loop uncertainty" width="880"></p>
@@ -122,7 +122,7 @@ This is nearly the exact formula two behavioural economists proposed for how cur
 ## Step 9 · One score per line → L
 
 $$
-L = 0.35\,S + 0.30\,C + 0.20\,P + 0.15\,G
+L = 0.35\cdot S + 0.30\cdot C + 0.20\cdot P + 0.15\cdot G
 $$
 
 …but only if the line passes every **gate**. Fail one, and L = 0, whatever else it scores.
@@ -141,7 +141,7 @@ The weights (0.35, 0.30, 0.20, 0.15) are starting guesses. Suspense gets the mos
 
 ## Worked example: line 4
 
-> **3.** He wanted it up by the Revolution's fortieth anniversary. *Something had to go.*
+> **3.** He wanted it up by the Revolution's fortieth anniversary. *Something had to go.*<br>
 > **4.** **The way home.** Whoever rode Sputnik 2 up was never coming down.
 
 Line 4 answers two questions (Q3: *what had to go?* and Q2: *how did they build a ship in four weeks?*) and opens one (Q4: *who would be sent on a one-way trip?*).
