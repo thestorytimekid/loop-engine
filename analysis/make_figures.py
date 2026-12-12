@@ -476,7 +476,7 @@ def head_to_head():
     b = [head("Head to head against plain Claude", "Each square is one AI judge's verdict. Every judge saw both pieces in both orders, with the names hidden.")]
     sx, top = 300, 108
     b.append(T(sx, top - 8, "verdicts", 11, "ink3"))
-    b.append(T(sx + 300, top - 8, "result", 11, "ink3"))
+    b.append(T(sx + 270, top - 8, "result", 11, "ink3"))
     for k, (name, fmt, rnd, v, *_ ) in enumerate(ROUNDS):
         y = top + k * 50
         b.append(T(32, y + 20, name, 13.5, "ink", weight=600) + T(32, y + 36, f"{fmt}, {rnd}", 11, "ink2"))
@@ -491,8 +491,8 @@ def head_to_head():
         res = "engine wins" if s * 2 > n else ("tie" if s * 2 == n else "plain wins")
         note = ""
         if s * 2 == n and all(x["first"] for x in v):
-            note = " — every judge picked whichever it read first"
-        b.append(T(sx + 300, y + 26, f"{s}–{n - s}  {res}{note}", 12.5, "ink", weight=600 if res == "engine wins" else 400))
+            note = ": first-read piece won all 4"
+        b.append(T(sx + 270, y + 26, f"{s}–{n - s}  {res}{note}", 12.5, "ink", weight=600 if res == "engine wins" else 400))
     ly = top + len(ROUNDS) * 50 + 14
     b.append(f'<rect x="32" y="{ly}" width="14" height="14" rx="3" class="s1"/>' + T(52, ly + 12, "engine won", 11.5, "ink2"))
     b.append(f'<rect x="140" y="{ly}" width="14" height="14" rx="3" class="base"/>' + T(160, ly + 12, "plain Claude won", 11.5, "ink2"))
